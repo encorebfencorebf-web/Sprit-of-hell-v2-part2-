@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="290" y="280" camx="-34" camy="-24" isPlayer="false" flipX="false" holdTime="4" color="#ED034F" sprite="sunkgf" scale="1" antialiasing="false" icon="sunky-gf">
-    <anim name="cheer" anim="HAPPY" fps="24" loop="false" x="0" y="-9"/>
-    <anim name="sad" anim="SAD" fps="24" loop="false" x="0" y="-9" indices="0,1,2,3,4,5,6,7,8,9,10,11,12"/>
-    <anim name="danceLeft" anim="IDLE" fps="24" loop="false" x="0" y="-9" indices="0,1,2,3,4,5,6,7,8,9"/>
-    <anim name="danceRight" anim="IDLE" fps="24" loop="false" x="0" y="-9" indices="10,11,12,13,14,15,16,17,18,19"/>
-    <anim name="hey" anim="HAPPY" fps="24" loop="false" x="0" y="-9" indices="0,1,2,3,4,5,6,7,8,9,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11"/>
-</character>

@@ -1,7 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="-45" y="340" camx="-60" camy="0" isPlayer="true" flipX="true" holdTime="4" color="#00D3FF" sprite="sunkbfdeath" scale="1.15" antialiasing="false" icon="sunky-bf">
-    <anim name="firstDeath" anim="DEATH" fps="24" loop="false" x="49" y="12"/>
-    <anim name="deathLoop-bop" anim="LOOP" fps="24" loop="false" x="49" y="12"/>
-    <anim name="deathLoop" anim="LOOP" fps="24" loop="true" x="49" y="12" indices="0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,17,17,17,17,17,17,17"/>
-    <anim name="deathConfirm" anim="RETRY" fps="24" loop="false" x="49" y="12"/>
-</character>

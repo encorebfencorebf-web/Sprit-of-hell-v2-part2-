@@ -1,7 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="-50" y="230" camx="-60" camy="0" isPlayer="true" flipX="true" holdTime="4" color="#46B1DB" sprite="bfmaniadeath" scale="1.15" antialiasing="false" icon="rabbit-bf">
-    <anim name="deathConfirm" anim="END" fps="24" loop="false" x="49" y="12"/>
-    <anim name="firstDeath" anim="DEATH" fps="24" loop="false" x="49" y="12"/>
-    <anim name="deathLoop-bop" anim="LOOP" fps="24" loop="false" x="49" y="12"/>
-    <anim name="deathLoop" anim="LOOP" fps="24" loop="true" x="49" y="12" indices="0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,17,17,17,17,17,17,17"/>
-</character>

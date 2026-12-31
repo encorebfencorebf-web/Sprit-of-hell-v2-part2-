@@ -1,7 +1,5 @@
 package funkin.menus;
 
-import funkin.menus.mod.*;
-
 import funkin.backend.MusicBeatGroup;
 import funkin.backend.utils.XMLUtil;
 import flixel.util.typeLimit.OneOfTwo;
@@ -33,15 +31,6 @@ class TitleState extends MusicBeatState
 
 	override public function create():Void
 	{
-		if (SonicMenus.active()) {
-			sonicRedirect = true;
-			MusicBeatState.skipTransIn = true;
-			super.create();
-			if (SonicMenus.splashSeen) FlxG.switchState(new SonicMainMenu());
-			else FlxG.switchState(new SonicSplash());
-			return;
-		}
-
 		#if DEBUG_MENU
 		DebugMenu.instance.closeMenu();
 		DebugMenu.instance.floatingBtn.visible = Options.debugConsole;

@@ -11,12 +11,6 @@ import flixel.graphics.FlxGraphic;
 import funkin.backend.chart.Chart;
 import funkin.backend.chart.ChartData;
 import funkin.game.SplashHandler;
-import funkin.game.mod.ModHUD;
-import funkin.game.mod.ModEvents;
-import funkin.game.mod.ModSplash;
-import funkin.game.mod.stages.ModStage;
-import funkin.menus.mod.SonicMenus;
-import funkin.menus.mod.SonicPause;
 import funkin.backend.scripting.DummyScript;
 import funkin.backend.week.WeekData;
 import funkin.backend.FunkinText;
@@ -279,13 +273,6 @@ class PlayState extends MusicBeatState
 	 */
 	public var healthBarBG:FlxSprite;
 
-	/** HUD mod, null kalau gambarnya tidak ada. **/
-	public var modHud:ModHUD = null;
-
-	/** Stage mod, null untuk stage biasa. **/
-	public var modStage:ModStage = null;
-	public var modEvents:ModEvents = null;
-	public var modSplash:ModSplash = null;
 	/**
 	 * Health bar.
 	 */
@@ -794,19 +781,6 @@ class PlayState extends MusicBeatState
 		for(e in [healthBar, healthBarBG, iconP1, iconP2, scoreTxt, missesTxt, accuracyTxt])
 			e.cameras = [camHUD];
 
-		if (ModHUD.available()) {
-			for(e in [healthBar, healthBarBG, iconP1, iconP2])
-				e.visible = false;
-			insert(members.indexOf(healthBar) + 1, modHud = new ModHUD(this));
-		}
-
-		modStage = ModStage.make(this);
-		if (modStage != null) add(modStage);
-
-		if (ModHUD.available()) {
-			add(modEvents = new ModEvents(this));
-			add(modSplash = new ModSplash(this));
-		}
 		#end
 
 		addButton("P");
@@ -1212,8 +1186,7 @@ class PlayState extends MusicBeatState
 			FlxG.switchState(new GitarooPause());
 		}
 		else {
-			if (SonicMenus.active()) openSubState(new SonicPause());
-			else openSubState(new PauseSubState());
+			openSubState(new PauseSubState());
 		}
 
 		updateDiscordPresence();
@@ -1364,7 +1337,7 @@ class PlayState extends MusicBeatState
 			var data:CamPosData = getStrumlineCamPos(curCameraTarget);
 			if (data.amount > 0) {
 				var event = scripts.event("onCameraMove", EventManager.get(CamMoveEvent).recycle(data.pos, strumLines.members[curCameraTarget], data.amount));
-				if (!event.cancelled && (modEvents == null || !modEvents.forcedCam))
+				if (!event.cancelled)
 					camFollow.setPosition(event.position.x, event.position.y);
 			}
 			data.put();
@@ -1445,9 +1418,6 @@ class PlayState extends MusicBeatState
 		if (event == null) return;
 		if (event.params == null) return;
 
-		if (modHud != null && event.name == "PsychEvent") modHud.psychEvent(event.params);
-		if (modStage != null && event.name == "PsychEvent") modStage.psychEvent(event.params);
-		if (modEvents != null && event.name == "PsychEvent") modEvents.psychEvent(event.params);
 
 		if (scripts.event("onEvent", EventManager.get(EventGameEvent).recycle(event)).cancelled) return;
 
@@ -1529,13 +1499,6 @@ class PlayState extends MusicBeatState
 	 */
 	public function gameOver(?character:Character, ?deathCharID:String, ?gameOverSong:String, ?lossSFX:String, ?retrySFX:String) {
 		var charToUse:Character = character.getDefault(opponentMode ? dad : boyfriend);  // Imma still make it check null later just in case dad or bf are also null for some weird scripts  - Nex
-		// karakter game over mod sesuai lagu
-		if (deathCharID == null && ModHUD.available()) {
-			var modDeath = SONG.meta.name.toLowerCase() == 'party-time' ? 'sunk-bf-dead' : 'rabbit-bf-dead';
-			if (openfl.utils.Assets.exists(Paths.xml('characters/' + modDeath)))
-				deathCharID = modDeath;
-		}
-
 		var event:GameOverEvent = scripts.event("onGameOver", EventManager.get(GameOverEvent).recycle(
 			charToUse == null ? 0 : charToUse.x,
 			charToUse == null ? 0 : charToUse.y,
@@ -1664,7 +1627,7 @@ class PlayState extends MusicBeatState
 			if (chartingMode)
 				FlxG.switchState(new funkin.editors.charter.Charter(SONG.meta.name, difficulty, false));
 			else
-				FlxG.switchState((SonicMenus.active() ? SonicMenus.freeplay() : new FreeplayState()));
+				FlxG.switchState(new FreeplayState());
 		}
 	}
 
@@ -1793,13 +1756,6 @@ class PlayState extends MusicBeatState
 		scripts.event("onNoteHit", event);
 
 		if (!event.cancelled && strumLine != null) {
-			if (strumLine == strumLines.members[0]) {
-				if (modEvents != null) modEvents.opponentHit();
-			} else if (modSplash != null && strumLine == strumLines.members[1]) {
-				@:privateAccess
-				var strum = event.note.__strum;
-				modSplash.playerHit(event, strum);
-			}
 		}
 
 		if (!event.cancelled) {
@@ -1961,9 +1917,6 @@ class PlayState extends MusicBeatState
 				if (icon.bump != null)
 					icon.bump();
 
-		if (modHud != null) modHud.bop();
-		if (modStage != null) modStage.beat(curBeat);
-		if (modEvents != null) modEvents.beat(curBeat);
 
 		scripts.call("beatHit", [curBeat]);
 	}

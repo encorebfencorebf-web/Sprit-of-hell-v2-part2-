@@ -1,7 +1,5 @@
 package funkin.menus;
 
-import funkin.menus.mod.*;
-
 import haxe.Json;
 import funkin.backend.FunkinText;
 import funkin.menus.credits.CreditsMain;
@@ -39,12 +37,6 @@ class MainMenuState extends MusicBeatState
 	override function create()
 	{
 		super.create();
-
-		if (SonicMenus.active()) {
-			sonicRedirect = true;
-			FlxG.switchState(new SonicMainMenu());
-			return;
-		}
 
 		DiscordUtil.call("onMenuLoaded", ["Main Menu"]);
 

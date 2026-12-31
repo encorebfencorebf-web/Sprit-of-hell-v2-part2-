@@ -42,9 +42,7 @@ class Stage extends FlxBasic implements IBeatReceiver {
 		this.state = state;
 
 		stagePath = Paths.xml('stages/$stage');
-		var modXML = funkin.game.mod.ModStageData.get(stage);
-		try if (modXML != null) stageXML = new Access(Xml.parse(modXML).firstElement())
-		else if (Assets.exists(stagePath)) stageXML = new Access(Xml.parse(Assets.getText(stagePath)).firstElement())
+		try if (Assets.exists(stagePath)) stageXML = new Access(Xml.parse(Assets.getText(stagePath)).firstElement())
 		catch(e) Logs.trace('Couldn\'t load stage "$stage": ${e.message}', ERROR);
 
 		if (PlayState.instance != null) {

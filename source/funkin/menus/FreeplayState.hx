@@ -1,7 +1,5 @@
 package funkin.menus;
 
-import funkin.menus.mod.*;
-
 import funkin.backend.chart.Chart;
 import funkin.backend.chart.ChartData.ChartMetaData;
 import funkin.backend.system.Conductor;
@@ -104,12 +102,6 @@ class FreeplayState extends MusicBeatState
 
 	override function create()
 	{
-		if (SonicMenus.active()) {
-			sonicRedirect = true;
-			super.create();
-			FlxG.switchState(new SonicFreeplay());
-			return;
-		}
 		CoolUtil.playMenuSong();
 		songList = FreeplaySonglist.get();
 		songs = songList.songs;

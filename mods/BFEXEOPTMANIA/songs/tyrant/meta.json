@@ -1,0 +1,11 @@
+{
+  "name": "tyrant",
+  "displayName": "Tyrant",
+  "bpm": 180,
+  "beatsPerMeasure": 4,
+  "stepsPerBeat": 4,
+  "needsVoices": true,
+  "difficulties": [
+    "normal"
+  ]
+}

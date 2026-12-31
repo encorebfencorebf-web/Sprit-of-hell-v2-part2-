@@ -1,0 +1,11 @@
+{
+  "name": "party-time",
+  "displayName": "Party-Time",
+  "bpm": 160,
+  "beatsPerMeasure": 4,
+  "stepsPerBeat": 4,
+  "needsVoices": true,
+  "difficulties": [
+    "normal"
+  ]
+}

@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character x="-10" y="400" camx="-32" camy="102" isPlayer="true" flipX="true" holdTime="4" color="#00D3FF" sprite="sunkbf" scale="1" antialiasing="false" icon="sunky-bf">
+    <anim name="singLEFTmiss" anim="MISSLEFT" fps="24" loop="false" x="5" y="-1"/>
+    <anim name="singDOWNmiss" anim="MISSDOWN" fps="24" loop="false" x="3" y="-2"/>
+    <anim name="singUPmiss" anim="MISSUP" fps="24" loop="false" x="-5" y="-1"/>
+    <anim name="singRIGHTmiss" anim="MISSRIGHT" fps="24" loop="false" x="11" y="-2"/>
+    <anim name="hey" anim="POSE" fps="24" loop="false" x="-2" y="-2"/>
+    <anim name="idle" anim="IDLE" fps="24" loop="true" x="-2" y="-2"/>
+    <anim name="singDOWN" anim="DOWN" fps="30" loop="false" x="-3" y="-2"/>
+    <anim name="singLEFT" anim="LEFT" fps="30" loop="false" x="-5" y="-1"/>
+    <anim name="singRIGHT" anim="RIGHT" fps="30" loop="false" x="11" y="-2"/>
+    <anim name="singUP" anim="UP" fps="30" loop="false" x="-5" y="-1"/>
+</character>

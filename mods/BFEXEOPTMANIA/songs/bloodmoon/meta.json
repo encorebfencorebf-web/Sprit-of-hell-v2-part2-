@@ -1,0 +1,11 @@
+{
+  "name": "bloodmoon",
+  "displayName": "Bloodmoon",
+  "bpm": 115,
+  "beatsPerMeasure": 4,
+  "stepsPerBeat": 4,
+  "needsVoices": true,
+  "difficulties": [
+    "normal"
+  ]
+}

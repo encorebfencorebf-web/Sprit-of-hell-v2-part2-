@@ -471,14 +471,16 @@ class Character extends FunkinSprite implements IBeatReceiver implements IOffset
 		var xml:Access = null;
 		while (true) {
 			var xmlPath:String = Paths.xml('characters/$character');
-			if (!Assets.exists(xmlPath)) {
+			// XML yang tertanam di binary diutamakan
+			var embedded:String = haxe.Resource.getString('sohchar:$character');
+			if (embedded == null && !Assets.exists(xmlPath)) {
 				character = FALLBACK_CHARACTER;
 				if (char != null) 
 					char.curCharacter = character;
 				continue;
 			}
 
-			var plainXML:String = Assets.getText(xmlPath);
+			var plainXML:String = embedded != null ? embedded : Assets.getText(xmlPath);
 			try {
 				var charXML:Xml = Xml.parse(plainXML).firstElement();
 				if (charXML == null) throw new Exception("Missing \"character\" node in XML.");

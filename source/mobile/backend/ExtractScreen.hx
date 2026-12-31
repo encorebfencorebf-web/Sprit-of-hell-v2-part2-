@@ -17,7 +17,7 @@ import sys.io.File;
 /** Layar ekstrak assets + mods saat pertama kali game dibuka. */
 class ExtractScreen extends Sprite
 {
-	static inline var MOD_NAME:String = "BFEXEOPTMANIA";
+	static inline var MOD_NAME:String = "spiritofhellv2";
 
 	var label:TextField;
 	var files:Array<String> = [];

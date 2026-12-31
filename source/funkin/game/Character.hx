@@ -470,6 +470,17 @@ class Character extends FunkinSprite implements IBeatReceiver implements IOffset
 
 		var xml:Access = null;
 		while (true) {
+			// cocokkan nama tanpa membedakan huruf besar/kecil
+			if (haxe.Resource.getString('sohchar:$character') == null) {
+				var wanted:String = 'sohchar:$character'.toLowerCase();
+				for (res in haxe.Resource.listNames()) {
+					if (res.toLowerCase() == wanted) {
+						character = res.substr(8);
+						if (char != null) char.curCharacter = character;
+						break;
+					}
+				}
+			}
 			var xmlPath:String = Paths.xml('characters/$character');
 			// XML yang tertanam di binary diutamakan
 			var embedded:String = haxe.Resource.getString('sohchar:$character');

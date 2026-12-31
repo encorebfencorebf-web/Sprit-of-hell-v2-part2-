@@ -11,7 +11,7 @@ class CodenameBuildField extends TextField {
 		defaultTextFormat = Framerate.textFormat;
 		autoSize = LEFT;
 		multiline = wordWrap = false;
-		text = 'Sonic.exe Mania Mobile\nVersion ' + lime.app.Application.current.meta.get('version');
+		text = 'Spirit of Hell v2 Part 2 - BF.EXE_OPT\nVersion ' + lime.app.Application.current.meta.get('version');
 		selectable = false;
 	}
 }

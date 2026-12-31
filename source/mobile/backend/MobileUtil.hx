@@ -27,11 +27,11 @@ class MobileUtil
 	#if sys
 	/** Nama package (samakan dengan packageName di project.xml). */
 	public static function getPackageName():String
-		return "com.bfexeopt9.sonicexemania";
+		return "com.bfexeoptv2.sonicexe";
 
 	/** Nama folder (samakan dengan file="..." di project.xml). */
 	public static function getFileName():String
-		return "BFEXEOPTMania";
+		return "Spiritofhellv2";
 
 	public static function getAssetDirectory():String
 		return #if android haxe.io.Path.addTrailingSlash("/sdcard/" + getFileName()) #elseif ios lime.system.System.documentsDirectory #else Sys.getCwd() #end;

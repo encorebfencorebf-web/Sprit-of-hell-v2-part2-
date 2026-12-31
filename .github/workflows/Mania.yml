@@ -128,8 +128,8 @@ jobs:
       - name: Publish The Release
         uses: softprops/action-gh-release@v2
         with:
-          name: "Sonic Mania Port"
-          tag_name: "sonic-mania-port"
+          name: "Spirit of Hell v2 Part 2 Port"
+          tag_name: "spirit-of-hell-v2-part2"
           prerelease: false
           files: |
             export/**/*.apk

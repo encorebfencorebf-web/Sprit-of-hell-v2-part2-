@@ -1,6 +1,7 @@
 package funkin.game;
 
 import funkin.editors.charter.CharterSelection;
+import flixel.FlxCamera;
 import flixel.FlxState;
 import funkin.editors.SaveWarning;
 import funkin.backend.chart.EventsData;
@@ -830,7 +831,27 @@ class PlayState extends MusicBeatState
 				addButtonCamera();
 		}
 
+		addPortCredit();
+
 		scripts.call("postCreate");
+	}
+
+	/**
+	 * Credit port, tampil di atas tengah layar pada semua lagu.
+	 */
+	function addPortCredit():Void {
+		var camCredit = new FlxCamera();
+		camCredit.bgColor = FlxColor.TRANSPARENT;
+		FlxG.cameras.add(camCredit, false);
+
+		var credit = new FlxText(0, 2, FlxG.width, "Port Optimized By BF.EXE_OPT", 14);
+		credit.alignment = "center";
+		credit.borderStyle = FlxTextBorderStyle.OUTLINE;
+		credit.borderColor = 0xFF000000;
+		credit.borderSize = 1.5;
+		credit.scrollFactor.set();
+		credit.cameras = [camCredit];
+		add(credit);
 	}
 
 	/**

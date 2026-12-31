@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character y="172.23" x="464.98" scale="2.500229" sprite="tails" icon="tails" color="#F05D00" holdTime="6.1">
+	<anim name="idle" anim="Tail_neutral idle " x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="Tail_neutral NOTE DOWN" x="11.6" y="-34.79" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="Tail_neutral NOTE LEFT" x="0" y="-8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Tail_neutral NOTE RIGHT" x="-9.6" y="2" fps="24" loop="false"/>
+	<anim name="singUP" anim="Tail_neutral NOTE UP" x="-2.4" y="2" fps="24" loop="false"/>
+	<anim name="fly" anim="Tails Fly" x="166.41" y="104.77" fps="24" loop="false"/>
+	<anim name="LOL" anim="Tail_neutral idle" x="674.44" y="0" fps="24" loop="true"/>
+</character>

@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character y="-220" sprite="ExecunPixel" scale="8" antialiasing="false" icon="execun" color="#0044DC" holdTime="6.1">
+<character y="-220" sprite="Execunpixel" scale="8" antialiasing="false" icon="execun" color="#0044DC" holdTime="6.1">
 	<anim name="idle" anim="Execunpixel Idle" x="0" y="0" fps="10" loop="false"/>
 	<anim name="singDOWN" anim="Execunpixel Down" x="6" y="0" fps="10" loop="false"/>
 	<anim name="singLEFT" anim="Execunpixel Left" x="3" y="-2" fps="10" loop="false"/>

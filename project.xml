@@ -2,10 +2,10 @@
 <project>
 	<!-- _________________________ Application Settings _________________________ -->
 	<app
-		title="Sonic.Exe Mania - BFEXEOPT" main="funkin.backend.system.Main"
-		file="BFEXEOPTMania" packageName="com.bfexeopt9.sonicexemania"
-		package="com.bfexeopt9.sonicexemania"
-		version="0.9.0" company="bfexeopt9" />
+		title="Sonic.Exe Spirit Of Hell V2 Part 2 - BFEXEOPT" main="funkin.backend.system.Main"
+		file="spiritofhellv2" packageName="com.spiritofhellv2.sonicexe"
+		package="com.spiritofhellv2.sonicexe"
+		version="0.9.0" company="bfexeopt67" />
 
 	<!--
 		CHANGE THE SAVE PATH & NAME FOR YOUR MOD HERE!
@@ -207,6 +207,9 @@
 	</section>
 
 	<haxeflag name="--macro" value="funkin.backend.system.macros.Macros.initMacros()" />
+
+	<!-- Tanam states + HUD dari source/soh_scripts -->
+	<haxeflag name="--macro" value="funkin.backend.system.macros.EmbedScripts.add()" />
 
 	<!-- It's cool to see -->
 	<icon path="art/teaser.png" if="mobile" />

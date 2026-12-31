@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@main
+        uses: actions/checkout@v4
         with:
           fetch-depth: 1
 
@@ -23,12 +23,6 @@ jobs:
         uses: krdlab/setup-haxe@v2
         with:
           haxe-version: 4.3.7
-
-      - name: Setup Android NDK
-        id: setup-ndk
-        uses: nttld/setup-ndk@main
-        with:
-          ndk-version: r25c
 
       # Key hanya bergantung pada libs.xml (BUKAN file workflow).
       # restore-keys: kalau key persis tidak ada, pakai cache lama dengan libs.xml yang sama.
@@ -110,6 +104,22 @@ jobs:
           set -o pipefail
           haxelib run lime build android -final -arm64 -armv7 2>&1 | tee build.log
 
+      - name: Cek APK
+        run: |
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          if [ -z "$(find export -name '*.apk')" ]; then
+            echo "APK tidak ditemukan"
+            exit 1
+          fi
+          find export -name "*.apk" | while read -r APK; do
+            echo "== $APK"
+            ls -l "$APK"
+            sha256sum "$APK"
+            unzip -tq "$APK"
+            $BT/apksigner verify --verbose "$APK"
+            $BT/aapt dump badging "$APK" | grep -E "^package|sdkVersion|native-code"
+          done
+
       - name: Upload log
         if: always()
         uses: actions/upload-artifact@v4
@@ -123,6 +133,7 @@ jobs:
         with:
           name: Codename Engine Android
           path: export/**/*.apk
+          if-no-files-found: error
 
       # APK dirilis di repo ini sendiri (tanpa repository/token)
       - name: Publish The Release

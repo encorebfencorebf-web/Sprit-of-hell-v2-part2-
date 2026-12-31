@@ -461,12 +461,6 @@ class Character extends FunkinSprite implements IBeatReceiver implements IOffset
 
 	public static var FALLBACK_CHARACTER:String = "bf";
 	public static var FALLBACK_DEAD_CHARACTER:String = "bf-dead";
-	static var sohWarned:Array<String> = [];
-	static function sohWarn(name:String, reason:String) {
-		if (sohWarned.contains(name)) return;
-		sohWarned.push(name);
-		lime.app.Application.current.window.alert('"' + name + '" -> ' + reason, 'Karakter gagal');
-	}
 	public static function getXMLFromCharName(character:OneOfTwo<String, Character>):Access {
 		var char:Character = null;
 		if (character is Character) {
@@ -476,22 +470,10 @@ class Character extends FunkinSprite implements IBeatReceiver implements IOffset
 
 		var xml:Access = null;
 		while (true) {
-			// cocokkan nama tanpa membedakan huruf besar/kecil
-			if (haxe.Resource.getString('sohchar:$character') == null) {
-				var wanted:String = 'sohchar:$character'.toLowerCase();
-				for (res in haxe.Resource.listNames()) {
-					if (res.toLowerCase() == wanted) {
-						character = res.substr(8);
-						if (char != null) char.curCharacter = character;
-						break;
-					}
-				}
-			}
 			var xmlPath:String = Paths.xml('characters/$character');
 			// XML yang tertanam di binary diutamakan
 			var embedded:String = haxe.Resource.getString('sohchar:$character');
 			if (embedded == null && !Assets.exists(xmlPath)) {
-				sohWarn(Std.string(character), "XML tidak ditemukan");
 				character = FALLBACK_CHARACTER;
 				if (char != null) 
 					char.curCharacter = character;
@@ -506,7 +488,6 @@ class Character extends FunkinSprite implements IBeatReceiver implements IOffset
 			} catch (e) {
 				Logs.trace('Error while loading character ${character}: ${e}', ERROR);
 
-				sohWarn(Std.string(character), "XML rusak: " + e);
 				character = FALLBACK_CHARACTER;
 				if (char != null)
 					char.curCharacter = character;

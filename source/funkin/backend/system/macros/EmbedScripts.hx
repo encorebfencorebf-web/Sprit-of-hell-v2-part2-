@@ -12,6 +12,10 @@ class EmbedScripts {
 	public static function add() {
 		var found = false;
 		for (classPath in Context.getClassPath()) {
+			var chars = (classPath == "" ? "./" : classPath) + "soh_chars";
+			if (FileSystem.exists(chars) && FileSystem.isDirectory(chars))
+				addCharacters(chars);
+
 			var root = (classPath == "" ? "./" : classPath) + "soh_scripts";
 			if (FileSystem.exists(root) && FileSystem.isDirectory(root)) {
 				found = true;
@@ -20,6 +24,12 @@ class EmbedScripts {
 		}
 		if (!found)
 			Context.warning("Folder source/soh_scripts tidak ditemukan!", Context.currentPos());
+	}
+
+	static function addCharacters(folder:String) {
+		for (name in FileSystem.readDirectory(folder))
+			if (StringTools.endsWith(name, ".xml"))
+				Context.addResource("sohchar:" + name.substr(0, name.length - 4), File.getBytes(folder + "/" + name));
 	}
 
 	static function addFolder(root:String, relative:String) {

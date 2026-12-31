@@ -214,6 +214,7 @@ class Main extends Sprite
 		#end
 
 		initTransition();
+		SohGlobal.init(); // pengganti data/global.hx mod
 	}
 
 	public static function refreshAssets() {

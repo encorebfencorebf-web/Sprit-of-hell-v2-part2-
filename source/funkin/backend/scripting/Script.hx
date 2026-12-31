@@ -145,6 +145,9 @@ class Script extends FlxBasic implements IFlxDestroyable {
 	 * @param path Path in assets
 	 */
 	public static function create(path:String):Script {
+		var embedded = SohScripts.create(path);
+		if (embedded != null) return embedded;
+
 		if (Assets.exists(path)) {
 			return switch(Path.extension(path).toLowerCase()) {
 				case "hx" | "hscript" | "hsc" | "hxs":

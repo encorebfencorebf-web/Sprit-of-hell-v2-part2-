@@ -1573,6 +1573,7 @@ class PlayState extends MusicBeatState
 	{
 		endingSong = true;
 		scripts.call("onSongEnd");
+		funkin.backend.system.SohGlobal.onSongEnd(this);
 		for (hitbox in mobileManager.hitboxes) {
 			hitbox.visible = false;
 		}

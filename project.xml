@@ -2,10 +2,10 @@
 <project>
 	<!-- _________________________ Application Settings _________________________ -->
 	<app
-		title="Sonic.Exe Spirit Of Hell V2 Part 2 - BFEXEOPT" main="funkin.backend.system.Main"
-		file="spiritofhellv2" packageName="com.spiritofhellv2.sonicexe"
-		package="com.spiritofhellv2.sonicexe"
-		version="0.9.0" company="bfexeopt67" />
+		title="Sonic.Exe Mania - BFEXEOPT" main="funkin.backend.system.Main"
+		file="BFEXEOPTMania" packageName="com.bfexeopt9.sonicexemania"
+		package="com.bfexeopt9.sonicexemania"
+		version="0.9.0" company="bfexeopt9" />
 
 	<!--
 		CHANGE THE SAVE PATH & NAME FOR YOUR MOD HERE!

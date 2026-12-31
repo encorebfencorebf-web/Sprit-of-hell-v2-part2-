@@ -61,7 +61,7 @@ function postCreate() {
     newIconP1.animation.addByPrefix("trans", "icons amy tran", 9, false);
     newIconP1.playAnim("idle");
     newIconP1.camera = camHUD;
-    newIconP1.scale.set(0.2, 0.2);
+    newIconP1.scale.set(0.5, 0.5);
     newIconP1.updateHitbox();
     newIconP1.antialiasing = false;
     insert(members.indexOf(healthBar), newIconP1);
@@ -73,7 +73,7 @@ function postCreate() {
     newIconP2.animation.addByPrefix("trans", "icons execun tran", 9, false);
     newIconP2.playAnim("idle");
     newIconP2.camera = camHUD;
-    newIconP2.scale.set(0.2, 0.2);
+    newIconP2.scale.set(0.5, 0.5);
     newIconP2.updateHitbox();
     newIconP2.antialiasing = false;
     insert(members.indexOf(healthBar), newIconP2);

@@ -4,7 +4,7 @@ void main()
 {
     vec2 uv = openfl_TextureCoordv;
     vec4 tex0 = flixel_texture2D(bitmap, uv);
-    float H = mod(daHue, 3);
+    float H = mod(daHue, 3.0);
     float S = 1.;       // Saturation scale 0-1
     float V = 1.0;                          // Value scale      0-1
 

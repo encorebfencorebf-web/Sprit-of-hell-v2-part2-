@@ -233,7 +233,7 @@ class MobileUtil
 		var marker = modsTarget + ".extracted_" + version;
 
 		// sudah pernah di-extract untuk versi ini, lewati
-		if (FileSystem.exists(marker) && FileSystem.exists(modsTarget + "BFEXEOPTMANIA")) return;
+		if (FileSystem.exists(marker) && FileSystem.exists(modsTarget + "spiritofhellv2")) return;
 
 		try {
 			if (!FileSystem.exists(modsTarget)) FileSystem.createDirectory(modsTarget);

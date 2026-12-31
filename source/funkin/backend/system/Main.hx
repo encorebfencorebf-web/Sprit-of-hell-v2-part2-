@@ -198,7 +198,7 @@ class Main extends Sprite
 		ModsFolder.init();
 		#if MOD_SUPPORT
 		// Paksa load mod langsung
-		var modName = "BFEXEOPTMANIA";
+		var modName = "spiritofhellv2";
 		var modsDir = ModsFolder.modsPath;
 
 		if (sys.FileSystem.exists(modsDir + modName)) {

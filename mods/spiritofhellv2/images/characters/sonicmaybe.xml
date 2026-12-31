@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sonicmaybe.png">
+<SubTexture name="sonicmaybe idle0000" x="351.153242" y="1109.402077" width="351.953135" height="548.499909" frameX="-221.570497" frameY="-218.839862" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe idle0001" x="0" y="1109.402077" width="351.153242" height="549.300055" frameX="-221.17055" frameY="-218.439789" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe idle0002" x="1419.01105" y="0" width="347.953668" height="550.900346" frameX="-215.971242" frameY="-217.23957" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe idle0003" x="347.153774" y="556.901439" width="347.553721" height="552.100565" frameX="-213.571562" frameY="-216.039351" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe idle0004" x="1071.457329" y="0" width="347.553721" height="552.900711" frameX="-212.771668" frameY="-215.239206" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe right0000" x="470.337372" y="1658.702132" width="456.739183" height="531.696848" frameX="-236.768473" frameY="-234.442704" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe right0001" x="2177.310079" y="0" width="448.340301" height="539.698306" frameX="-233.168952" frameY="-226.441246" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe left0000" x="927.076554" y="1658.702132" width="477.536413" height="526.895974" frameX="-118.384236" frameY="-240.84387" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe left0001" x="0" y="1658.702132" width="470.337372" height="537.297868" frameX="-122.783651" frameY="-230.441975" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe up0000" x="0" y="0" width="367.551058" height="556.901439" frameX="-188.374917" frameY="-212.838768" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe up0001" x="694.707496" y="556.901439" width="369.150845" height="551.300419" frameX="-188.774864" frameY="-218.439789" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe down0000" x="2625.650379" y="0" width="378.349621" height="486.488614" frameX="-233.968846" frameY="-280.851157" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe down0001" x="1741.368127" y="1658.702132" width="375.549993" height="487.288759" frameX="-221.970443" frameY="-279.650938" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe turn0000" x="1404.612968" y="1658.702132" width="336.755159" height="496.090363" frameX="-293.160964" frameY="-209.638185" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe turn0001" x="2116.91812" y="1658.702132" width="327.156437" height="487.288759" frameX="-296.760485" frameY="-222.440517" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe turn0002" x="2177.310079" y="1072.1953" width="320.757289" height="509.292767" frameX="-296.360538" frameY="-216.039351" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe turn0003" x="2177.310079" y="539.698306" width="291.16123" height="532.496994" frameX="-258.365597" frameY="-219.640007" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe turn0004" x="1063.858341" y="556.901439" width="333.955532" height="551.300419" frameX="-226.769804" frameY="-216.839497" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe turn0005" x="1419.01105" y="550.900346" width="347.553721" height="550.1002" frameX="-215.971242" frameY="-217.639643" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe turn0006" x="0" y="556.901439" width="347.153774" height="552.500638" frameX="-212.771668" frameY="-215.239206" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0000" x="703.106377" y="1109.402077" width="417.144455" height="548.499909" frameX="-209.572094" frameY="-221.240299" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0001" x="1120.250832" y="1109.402077" width="409.545467" height="542.498816" frameX="-210.371988" frameY="-227.241392" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0002" x="1766.964718" y="0" width="410.34536" height="542.098743" frameX="-209.172148" frameY="-227.641465" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0003" x="703.106377" y="1109.402077" width="417.144455" height="548.499909" frameX="-209.572094" frameY="-221.240299" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0004" x="1120.250832" y="1109.402077" width="409.545467" height="542.498816" frameX="-210.371988" frameY="-227.241392" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0005" x="1766.964718" y="0" width="410.34536" height="542.098743" frameX="-209.172148" frameY="-227.641465" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0006" x="703.106377" y="1109.402077" width="417.144455" height="548.499909" frameX="-209.572094" frameY="-221.240299" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0007" x="1120.250832" y="1109.402077" width="409.545467" height="542.498816" frameX="-210.371988" frameY="-227.241392" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0008" x="1766.964718" y="0" width="410.34536" height="542.098743" frameX="-209.172148" frameY="-227.641465" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0009" x="1766.964718" y="0" width="410.34536" height="542.098743" frameX="-209.172148" frameY="-227.641465" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0010" x="1766.964718" y="0" width="410.34536" height="542.098743" frameX="-209.172148" frameY="-227.641465" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0011" x="1766.964718" y="542.098743" width="410.34536" height="541.298597" frameX="-209.172148" frameY="-228.44161" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0012" x="1766.964718" y="1083.39734" width="409.14552" height="540.498451" frameX="-209.572094" frameY="-229.241756" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0013" x="367.551058" y="0" width="354.752763" height="554.901075" frameX="-205.17268" frameY="-213.238841" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0014" x="722.303821" y="0" width="349.153508" height="553.700856" frameX="-210.771934" frameY="-214.43906" frameWidth="819.090933" frameHeight="819.349244" />
+<SubTexture name="sonicmaybe heyheyhey0015" x="0" y="556.901439" width="347.153774" height="552.500638" frameX="-212.771668" frameY="-215.239206" frameWidth="819.090933" frameHeight="819.349244" />
+</TextureAtlas>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="amyassets.png">
+	
+	
+	<SubTexture name="amydown0000" x="4.000244" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amydown0001" x="4.000244" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amydown0002" x="458.027954" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amydown0003" x="458.027954" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amydown0004" x="458.027954" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amydown0005" x="458.027954" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amydown0006" x="458.027954" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amydown0007" x="458.027954" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amydown0008" x="458.027954" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0000" x="912.055664" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0001" x="912.055664" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0002" x="1366.083374" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0003" x="1366.083374" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0004" x="1820.111084" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0005" x="1820.111084" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0006" x="2274.138794" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0007" x="2274.138794" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0008" x="2728.166504" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0009" x="2728.166504" y="3.999023" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0010" x="4.000244" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0011" x="4.000244" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0012" x="458.027954" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyidle0013" x="458.027954" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0000" x="912.055664" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0001" x="912.055664" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0002" x="1366.083374" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0003" x="1366.083374" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0004" x="1366.083374" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0005" x="1366.083374" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0006" x="1366.083374" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0007" x="1366.083374" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyleft0008" x="1366.083374" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0000" x="1820.111084" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0001" x="1820.111084" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0002" x="2274.138794" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0003" x="2274.138794" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0004" x="2274.138794" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0005" x="2274.138794" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0006" x="2274.138794" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0007" x="2274.138794" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyright0008" x="2274.138794" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0000" x="2728.166504" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0001" x="2728.166504" y="359.912109" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0002" x="4.000244" y="715.825195" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0003" x="4.000244" y="715.825195" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0004" x="4.000244" y="715.825195" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0005" x="4.000244" y="715.825195" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0006" x="4.000244" y="715.825195" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0007" x="4.000244" y="715.825195" width="450.027466" height="351.914062" />
+	<SubTexture name="amyup0008" x="4.000244" y="715.825195" width="450.027466" height="351.914062" />
+</TextureAtlas>

@@ -1,0 +1,38 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/" zoom="0.43">
+    <ext script="hud"/>
+	<gf alpha="0"/>
+	<combo/>
+
+
+	<sprite scrolly="0.7" x="-652" sprite="forest/black tree" y="-62" scale="2" scrollx="0.7" name="black tree"/>
+	<sprite scrolly="0.75" x="-570" sprite="forest/blacks trees" y="-141" scale="2" scrollx="0.75" name="blacks trees"/>
+	<sprite x="-590" scrolly="0.8" sprite="forest/b tree" y="-144" scale="2" name="b tree" scrollx="0.8"/>
+	<sprite x="-573" scrolly="0.98" sprite="forest/trees" y="-184" scale="2" name="trees" scrollx="0.95"/>
+	<sprite x="-565" sprite="forest/tree ground" y="-158" scale="2" name="tree ground"/>
+	<sprite x="-560" sprite="forest/plant_2" y="535" scale="0.8" name="plant_2">
+		<anim loop="false" x="0" anim="plant" fps="24" y="0" type="beat" name="idle"/>
+	</sprite>
+	<sprite x="590" sprite="forest/plant_1" y="563" scale="0.7" name="plant_1">
+		<anim loop="true" x="0" anim="plant " fps="24" y="0" type="beat" name="idle"/>
+	</sprite>
+
+	<sprite x="-1530" scrolly="0.7" sprite="green hill/gback" y="-972" scale="1.1" name="gback" scrollx="0.7">
+		<anim loop="true" x="0" anim="lall" fps="24" y="0" type="beat" name="idle"/>
+	</sprite>
+	<sprite x="-93" scrolly="0.8" sprite="green hill/water" y="293" scale="2.05" name="water" scrollx="0.8"/>
+	<sprite x="-1506" scrolly="0.98" sprite="green hill/gwall" y="-572" scale="1.2" name="gwall" scrollx="0.95"/>
+	<sprite x="-1869" sprite="green hill/oground" y="-569" scale="1.2" name="oground"/>
+	<sprite x="-9.82" sprite="green hill/flowers" y="346.32" scale="5.376313" name="flowers">
+		<anim loop="true" x="0" anim="lall" fps="24" y="0" type="beat" name="idle"/>
+	</sprite>
+
+
+	<bf camxoffset="-300" x="-305" y="-318" scale="0.71" alpha="0.7"/>
+	<dad x="-759" camxoffset="125" y="346" camyoffset="0"/>
+	
+	
+	<sprite x="-686" scrolly="1.5" sprite="forest/plants" y="-9" scale="2.25" name="plants" scrollx="1.5"/>
+	<sprite x="-899" scrolly="1.65" sprite="forest/tree" y="52" scale="2" name="tree" scrollx="1.65"/>
+	<sprite x="-1442" sprite="forest/blacksonk" y="-613" scale="1.15" type="none" name="blacksonk"/>
+</stage>

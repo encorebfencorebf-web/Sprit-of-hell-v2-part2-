@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tailspixel.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="tailsdown0000" x="10" y="10" width="58" height="45"/>
+	<SubTexture name="tailsdown0001" x="10" y="10" width="58" height="45"/>
+	<SubTexture name="tailsdown0002" x="120" y="10" width="58" height="45"/>
+	<SubTexture name="tailsdown0003" x="120" y="10" width="58" height="45"/>
+	<SubTexture name="tailsidle0000" x="230" y="10" width="58" height="45"/>
+	<SubTexture name="tailsidle0001" x="230" y="10" width="58" height="45"/>
+	<SubTexture name="tailsidle0002" x="340" y="10" width="58" height="45"/>
+	<SubTexture name="tailsidle0003" x="340" y="10" width="58" height="45"/>
+	<SubTexture name="tailsidle0004" x="10" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0005" x="10" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0006" x="120" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0007" x="120" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0008" x="230" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0009" x="230" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0010" x="230" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0011" x="230" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0012" x="230" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0013" x="230" y="107" width="58" height="45"/>
+	<SubTexture name="tailsidle0014" x="230" y="107" width="58" height="45"/>
+	<SubTexture name="tailsleft0000" x="340" y="107" width="58" height="45"/>
+	<SubTexture name="tailsleft0001" x="340" y="107" width="58" height="45"/>
+	<SubTexture name="tailsleft0002" x="10" y="204" width="58" height="45"/>
+	<SubTexture name="tailsleft0003" x="10" y="204" width="58" height="45"/>
+	<SubTexture name="tailsright0000" x="120" y="204" width="58" height="45"/>
+	<SubTexture name="tailsright0001" x="120" y="204" width="58" height="45"/>
+	<SubTexture name="tailsright0002" x="230" y="204" width="58" height="45"/>
+	<SubTexture name="tailsright0003" x="230" y="204" width="58" height="45"/>
+	<SubTexture name="tailsup0000" x="340" y="204" width="58" height="45"/>
+	<SubTexture name="tailsup0001" x="340" y="204" width="58" height="45"/>
+	<SubTexture name="tailsup0002" x="10" y="301" width="58" height="45"/>
+	<SubTexture name="tailsup0003" x="10" y="301" width="58" height="45"/>
+</TextureAtlas>

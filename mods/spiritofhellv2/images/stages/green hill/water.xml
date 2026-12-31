@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="water.png" width="3459" height="3004">
+	<SubTexture name="lall0000" x="1" y="1" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0001" x="1" y="1" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0002" x="1" y="602" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0003" x="1" y="602" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0004" x="1" y="1203" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0005" x="1" y="1203" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0006" x="1658" y="1" width="598" height="1654" rotated="true" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0007" x="1658" y="1" width="598" height="1654" rotated="true" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0008" x="1" y="1804" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0009" x="1" y="1804" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0010" x="2259" y="1" width="598" height="1654" rotated="true" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0011" x="2259" y="1" width="598" height="1654" rotated="true" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0012" x="1" y="2405" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0013" x="1" y="2405" width="1654" height="598" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0014" x="2860" y="1" width="598" height="1654" rotated="true" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0015" x="2860" y="1" width="598" height="1654" rotated="true" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="598"/>
+	<SubTexture name="lall0016" x="1658" y="1658" width="1654" height="597" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="597"/>
+	<SubTexture name="lall0017" x="1658" y="1658" width="1654" height="597" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="597"/>
+	<SubTexture name="lall0018" x="1658" y="2258" width="1654" height="597" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="597"/>
+	<SubTexture name="lall0019" x="1658" y="2258" width="1654" height="597" frameX="-0" frameY="-0" frameWidth="1654" frameHeight="597"/>
+</TextureAtlas>

@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character y="614.37" x="614.34" sprite="creamtailsdoll" scale="1.499824" flipX="true" isPlayer="true" icon="cream" color="#3DA6EC" holdTime="6.1">
+	<anim name="idle" anim="creamtails idle" x="0" y="0" fps="14" loop="false"/>
+	<anim name="singDOWN" anim="creamtails down" x="-2.4" y="-2.4" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="creamtails left" x="-2.4" y="-2" fps="24" loop="false"/>
+	<anim name="singUP" anim="creamtails up" x="-2" y="-1.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="creamtails right" x="-2.4" y="-1.6" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="creamtails miss down" x="-2.4" y="-2.4" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="creamtails miss left" x="-2.4" y="-2" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="creamtails miss right" x="-2.4" y="-1.6" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="creamtails miss up" x="-2" y="-1.2" fps="24" loop="false"/>
+</character>

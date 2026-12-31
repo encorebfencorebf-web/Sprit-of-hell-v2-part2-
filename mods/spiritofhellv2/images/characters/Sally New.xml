@@ -1,0 +1,410 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Sally New.png">
+	
+	
+	<SubTexture name="SALLY 1 DOWN0000" x="0" y="0" width="176.810791" height="218.013306" frameX="0" frameY="-9.200562" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0001" x="0" y="0" width="176.810791" height="218.013306" frameX="0" frameY="-9.200562" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0002" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0003" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0004" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0005" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0006" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0007" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0008" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0009" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0010" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0011" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0012" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0013" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0014" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0015" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0016" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0017" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0018" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0019" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0020" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0021" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0022" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0023" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0024" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0025" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0026" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0027" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 DOWN0028" x="176.810791" y="0" width="176.010742" height="227.213867" frameX="-2.000122" frameY="0" frameWidth="178.010864" frameHeight="227.213867" />
+	<SubTexture name="SALLY 1 LEFT0000" x="352.821533" y="0" width="180.811035" height="299.618286" frameX="0" frameY="-4.400269" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0001" x="352.821533" y="0" width="180.811035" height="299.618286" frameX="0" frameY="-4.400269" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0002" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0003" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0004" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0005" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0006" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0007" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0008" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0009" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0010" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0011" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0012" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0013" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0014" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0015" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0016" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0017" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0018" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0019" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0020" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0021" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0022" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0023" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0024" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0025" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0026" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0027" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 LEFT0028" x="533.632568" y="0" width="180.010986" height="304.018555" frameX="-1.600098" frameY="0" frameWidth="181.611084" frameHeight="304.018555" />
+	<SubTexture name="SALLY 1 RIGHT0000" x="713.643555" y="0" width="155.209473" height="301.218384" frameX="-10.800659" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0001" x="713.643555" y="0" width="155.209473" height="301.218384" frameX="-10.800659" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0002" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0003" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0004" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0005" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0006" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0007" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0008" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0009" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0010" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0011" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0012" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0013" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0014" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0015" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0016" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0017" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0018" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0019" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0020" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0021" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0022" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0023" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0024" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0025" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0026" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0027" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0028" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 RIGHT0029" x="868.853027" y="0" width="161.609863" height="301.218384" frameX="0" frameY="0" frameWidth="166.010132" frameHeight="301.218384" />
+	<SubTexture name="SALLY 1 UP0000" x="1030.462891" y="0" width="155.609497" height="318.019409" frameX="-3.60022" frameY="0" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0001" x="1030.462891" y="0" width="155.609497" height="318.019409" frameX="-3.60022" frameY="0" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0002" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0003" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0004" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0005" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0006" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0007" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0008" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0009" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0010" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0011" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0012" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0013" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0014" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0015" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0016" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0017" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0018" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0019" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0020" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0021" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0022" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0023" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0024" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0025" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0026" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0027" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0028" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0029" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0030" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY 1 UP0031" x="1186.072388" y="0" width="164.810059" height="314.019165" frameX="0" frameY="-4.000244" frameWidth="164.810059" frameHeight="318.019409" />
+	<SubTexture name="SALLY DOWN0000" x="1350.882446" y="0" width="342.020874" height="236.414429" frameX="0" frameY="-8.800537" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0001" x="1350.882446" y="0" width="342.020874" height="236.414429" frameX="0" frameY="-8.800537" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0002" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0003" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0004" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0005" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0006" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0007" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0008" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0009" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0010" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0011" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0012" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0013" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0014" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0015" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0016" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0017" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0018" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0019" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0020" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0021" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0022" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0023" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0024" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0025" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0026" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY DOWN0027" x="1692.90332" y="0" width="336.420532" height="238.414551" frameX="-2.400146" frameY="0" frameWidth="342.020874" frameHeight="245.214966" />
+	<SubTexture name="SALLY LEFT0000" x="2029.323853" y="0" width="285.617432" height="324.4198" frameX="0" frameY="0" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0001" x="2029.323853" y="0" width="285.617432" height="324.4198" frameX="0" frameY="0" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0002" x="2314.941284" y="0" width="275.616821" height="314.819214" frameX="-16.801025" frameY="-9.600586" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0003" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0004" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0005" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0006" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0007" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0008" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0009" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0010" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0011" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0012" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0013" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0014" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0015" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0016" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0017" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0018" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0019" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0020" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0021" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0022" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0023" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY LEFT0024" x="2590.558105" y="0" width="276.816895" height="314.019165" frameX="-15.600952" frameY="-10.400635" frameWidth="292.417847" frameHeight="324.4198" />
+	<SubTexture name="SALLY RIGHT0000" x="2867.375" y="0" width="332.020264" height="287.617554" frameX="-18.401123" frameY="0" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0001" x="2867.375" y="0" width="332.020264" height="287.617554" frameX="-18.401123" frameY="0" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0002" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0003" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0004" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0005" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0006" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0007" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0008" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0009" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0010" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0011" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0012" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0013" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0014" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0015" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0016" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0017" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0018" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0019" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0020" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0021" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0022" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0023" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0024" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0025" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0026" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0027" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0028" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0029" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0030" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0031" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0032" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0033" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0034" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY RIGHT0035" x="0" y="324.4198" width="337.220581" height="286.817505" frameX="0" frameY="-0.800049" frameWidth="350.421387" frameHeight="287.617554" />
+	<SubTexture name="SALLY UP0000" x="337.220581" y="324.4198" width="259.21582" height="324.4198" frameX="-6.400391" frameY="0" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0001" x="337.220581" y="324.4198" width="259.21582" height="324.4198" frameX="-6.400391" frameY="0" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0002" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0003" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0004" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0005" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0006" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0007" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0008" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0009" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0010" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0011" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0012" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0013" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0014" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0015" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0016" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0017" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0018" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0019" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0020" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0021" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0022" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0023" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY UP0024" x="596.436401" y="324.4198" width="270.416504" height="317.21936" frameX="0" frameY="-5.200317" frameWidth="270.416504" frameHeight="324.4198" />
+	<SubTexture name="SALLY angry0000" x="866.852905" y="324.4198" width="311.619019" height="291.217773" frameX="-4.000244" frameY="-0.800049" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0001" x="866.852905" y="324.4198" width="311.619019" height="291.217773" frameX="-4.000244" frameY="-0.800049" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0002" x="1178.471924" y="324.4198" width="307.618774" height="290.817749" frameX="-5.600342" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0003" x="1178.471924" y="324.4198" width="307.618774" height="290.817749" frameX="-5.600342" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0004" x="1486.090698" y="324.4198" width="306.818726" height="290.417725" frameX="-5.600342" frameY="-1.600098" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0005" x="1486.090698" y="324.4198" width="306.818726" height="290.417725" frameX="-5.600342" frameY="-1.600098" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0006" x="1792.909424" y="324.4198" width="307.21875" height="290.817749" frameX="-3.60022" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0007" x="1792.909424" y="324.4198" width="307.21875" height="290.817749" frameX="-3.60022" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0008" x="2100.128174" y="324.4198" width="308.018799" height="291.217773" frameX="-2.800171" frameY="-0.800049" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0009" x="2100.128174" y="324.4198" width="308.018799" height="291.217773" frameX="-2.800171" frameY="-0.800049" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0010" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0011" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0012" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0013" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0014" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0015" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0016" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0017" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0018" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0019" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0020" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0021" x="2408.146973" y="324.4198" width="307.21875" height="290.817749" frameX="-2.800171" frameY="-1.200073" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0022" x="2715.365723" y="324.4198" width="307.618774" height="289.217651" frameX="-1.600098" frameY="-2.800171" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0023" x="2715.365723" y="324.4198" width="307.618774" height="289.217651" frameX="-1.600098" frameY="-2.800171" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0024" x="0" y="648.8396" width="307.618774" height="285.217407" frameX="-1.600098" frameY="-6.800415" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0025" x="0" y="648.8396" width="307.618774" height="285.217407" frameX="-1.600098" frameY="-6.800415" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0026" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0027" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0028" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0029" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0030" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0031" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0032" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0033" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0034" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0035" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0036" x="307.618774" y="648.8396" width="307.618774" height="286.017456" frameX="-1.600098" frameY="-6.000366" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0037" x="615.237549" y="648.8396" width="308.818848" height="286.817505" frameX="-1.200073" frameY="-5.200317" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0038" x="615.237549" y="648.8396" width="308.818848" height="286.817505" frameX="-1.200073" frameY="-5.200317" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0039" x="924.056396" y="648.8396" width="310.418945" height="286.817505" frameX="0" frameY="-5.200317" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0040" x="924.056396" y="648.8396" width="310.418945" height="286.817505" frameX="0" frameY="-5.200317" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0041" x="1234.475342" y="648.8396" width="312.419067" height="286.817505" frameX="-1.600098" frameY="-5.200317" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0042" x="1234.475342" y="648.8396" width="312.419067" height="286.817505" frameX="-1.600098" frameY="-5.200317" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0043" x="1546.894409" y="648.8396" width="312.019043" height="291.617798" frameX="-3.200195" frameY="-0.400024" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0044" x="1546.894409" y="648.8396" width="312.019043" height="291.617798" frameX="-3.200195" frameY="-0.400024" frameWidth="316.019287" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0045" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.60022" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0046" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.60022" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0047" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.60022" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0048" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.60022" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="SALLY angry0049" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.60022" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="SALLY entrace alt0000" x="1858.913452" y="648.8396" width="157.609619" height="307.618774" frameX="-99.606079" frameY="0" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0001" x="1858.913452" y="648.8396" width="157.609619" height="307.618774" frameX="-99.606079" frameY="0" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0002" x="2016.523071" y="648.8396" width="160.009766" height="300.818359" frameX="-99.206055" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0003" x="2016.523071" y="648.8396" width="160.009766" height="300.818359" frameX="-99.206055" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0004" x="2176.532837" y="648.8396" width="160.009766" height="300.818359" frameX="-99.206055" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0005" x="2176.532837" y="648.8396" width="160.009766" height="300.818359" frameX="-99.206055" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0006" x="2176.532837" y="648.8396" width="160.009766" height="300.818359" frameX="-99.206055" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0007" x="2176.532837" y="648.8396" width="160.009766" height="300.818359" frameX="-99.206055" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0008" x="2176.532837" y="648.8396" width="160.009766" height="300.818359" frameX="-99.206055" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0009" x="2336.542603" y="648.8396" width="148.809082" height="300.818359" frameX="-99.606079" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0010" x="2336.542603" y="648.8396" width="148.809082" height="300.818359" frameX="-99.606079" frameY="-6.800415" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0011" x="2485.351685" y="648.8396" width="152.809326" height="300.018311" frameX="-94.405762" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0012" x="2485.351685" y="648.8396" width="152.809326" height="300.018311" frameX="-94.405762" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0013" x="2638.161011" y="648.8396" width="152.809326" height="300.018311" frameX="-94.405762" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0014" x="2638.161011" y="648.8396" width="152.809326" height="300.018311" frameX="-94.405762" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0015" x="2790.970337" y="648.8396" width="153.209351" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0016" x="2944.179688" y="648.8396" width="161.209839" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0017" x="2944.179688" y="648.8396" width="161.209839" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0018" x="3105.389526" y="648.8396" width="164.810059" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0019" x="3105.389526" y="648.8396" width="164.810059" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0020" x="0" y="956.458374" width="164.810059" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0021" x="0" y="956.458374" width="164.810059" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0022" x="0" y="956.458374" width="164.810059" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0023" x="0" y="956.458374" width="164.810059" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0024" x="0" y="956.458374" width="164.810059" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0025" x="0" y="956.458374" width="164.810059" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0026" x="164.810059" y="956.458374" width="205.612549" height="301.218384" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0027" x="164.810059" y="956.458374" width="205.612549" height="301.218384" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0028" x="370.422607" y="956.458374" width="234.014282" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0029" x="370.422607" y="956.458374" width="234.014282" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0030" x="604.43689" y="956.458374" width="236.014404" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0031" x="604.43689" y="956.458374" width="236.014404" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0032" x="604.43689" y="956.458374" width="236.014404" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0033" x="604.43689" y="956.458374" width="236.014404" height="300.018311" frameX="-93.605713" frameY="-7.600464" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0034" x="840.451294" y="956.458374" width="237.214478" height="299.218262" frameX="-94.005737" frameY="-12.800781" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0035" x="840.451294" y="956.458374" width="237.214478" height="299.218262" frameX="-94.005737" frameY="-12.800781" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0036" x="1077.665771" y="956.458374" width="240.814697" height="292.817871" frameX="-88.80542" frameY="-21.601318" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0037" x="1077.665771" y="956.458374" width="240.814697" height="292.817871" frameX="-88.80542" frameY="-21.601318" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0038" x="1318.480469" y="956.458374" width="240.414673" height="292.017822" frameX="-88.80542" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0039" x="1318.480469" y="956.458374" width="240.414673" height="292.017822" frameX="-88.80542" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0040" x="1558.895142" y="956.458374" width="309.618896" height="292.017822" frameX="-20.401245" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0041" x="1558.895142" y="956.458374" width="309.618896" height="292.017822" frameX="-20.401245" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0042" x="1868.514038" y="956.458374" width="306.018677" height="292.017822" frameX="-23.201416" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0043" x="1868.514038" y="956.458374" width="306.018677" height="292.017822" frameX="-23.201416" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0044" x="2174.532715" y="956.458374" width="311.619019" height="292.017822" frameX="-17.601074" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0045" x="2174.532715" y="956.458374" width="311.619019" height="292.017822" frameX="-17.601074" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0046" x="2486.151733" y="956.458374" width="312.419067" height="298.018188" frameX="-16.000977" frameY="-16.401001" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0047" x="2486.151733" y="956.458374" width="312.419067" height="298.018188" frameX="-16.000977" frameY="-16.401001" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0048" x="2798.570801" y="956.458374" width="331.220215" height="296.418091" frameX="0" frameY="-18.001099" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0049" x="2798.570801" y="956.458374" width="331.220215" height="296.418091" frameX="0" frameY="-18.001099" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0050" x="0" y="1257.676758" width="330.420166" height="297.21814" frameX="-0.800049" frameY="-17.20105" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0051" x="0" y="1257.676758" width="330.420166" height="297.21814" frameX="-0.800049" frameY="-17.20105" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0052" x="0" y="1257.676758" width="330.420166" height="297.21814" frameX="-0.800049" frameY="-17.20105" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0053" x="330.420166" y="1257.676758" width="328.420044" height="295.218018" frameX="-1.200073" frameY="-19.201172" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0054" x="330.420166" y="1257.676758" width="328.420044" height="295.218018" frameX="-1.200073" frameY="-19.201172" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0055" x="658.84021" y="1257.676758" width="312.819092" height="290.417725" frameX="-17.20105" frameY="-24.001465" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0056" x="658.84021" y="1257.676758" width="312.819092" height="290.417725" frameX="-17.20105" frameY="-24.001465" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0057" x="971.659302" y="1257.676758" width="312.019043" height="292.017822" frameX="-17.601074" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0058" x="971.659302" y="1257.676758" width="312.019043" height="292.017822" frameX="-17.601074" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0059" x="971.659302" y="1257.676758" width="312.019043" height="292.017822" frameX="-17.601074" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY entrace alt0060" x="971.659302" y="1257.676758" width="312.019043" height="292.017822" frameX="-17.601074" frameY="-22.401367" frameWidth="331.220215" frameHeight="314.419189" />
+	<SubTexture name="SALLY look sides0000" x="1283.678345" y="1257.676758" width="161.609863" height="298.818237" frameX="-2.000122" frameY="-7.200439" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0001" x="1283.678345" y="1257.676758" width="161.609863" height="298.818237" frameX="-2.000122" frameY="-7.200439" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0002" x="1445.288208" y="1257.676758" width="159.209717" height="304.018555" frameX="-8.000488" frameY="-2.400146" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0003" x="1445.288208" y="1257.676758" width="159.209717" height="304.018555" frameX="-8.000488" frameY="-2.400146" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0004" x="1604.497925" y="1257.676758" width="158.409668" height="306.418701" frameX="-10.800659" frameY="0" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0005" x="1604.497925" y="1257.676758" width="158.409668" height="306.418701" frameX="-10.800659" frameY="0" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0006" x="1762.907593" y="1257.676758" width="158.809692" height="306.018677" frameX="-10.400635" frameY="-0.400024" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0007" x="1762.907593" y="1257.676758" width="158.809692" height="306.018677" frameX="-10.400635" frameY="-0.400024" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0008" x="1921.717285" y="1257.676758" width="158.809692" height="305.218628" frameX="-9.600586" frameY="-1.200073" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0009" x="1921.717285" y="1257.676758" width="158.809692" height="305.218628" frameX="-9.600586" frameY="-1.200073" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0010" x="2080.526978" y="1257.676758" width="159.209717" height="302.418457" frameX="-4.800293" frameY="-4.000244" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0011" x="2080.526978" y="1257.676758" width="159.209717" height="302.418457" frameX="-4.800293" frameY="-4.000244" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0012" x="2239.736694" y="1257.676758" width="154.409424" height="298.418213" frameX="-10.800659" frameY="-8.000488" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0013" x="2394.146118" y="1257.676758" width="155.209473" height="296.818115" frameX="-10.400635" frameY="-9.600586" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0014" x="2549.355591" y="1257.676758" width="162.409912" height="302.418457" frameX="-4.400269" frameY="-3.60022" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0015" x="2549.355591" y="1257.676758" width="162.409912" height="302.418457" frameX="-4.400269" frameY="-3.60022" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0016" x="2711.765503" y="1257.676758" width="162.809937" height="302.418457" frameX="-3.200195" frameY="-3.60022" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0017" x="2874.575439" y="1257.676758" width="162.809937" height="302.818481" frameX="-3.200195" frameY="-3.200195" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0018" x="2874.575439" y="1257.676758" width="162.809937" height="302.818481" frameX="-3.200195" frameY="-3.200195" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0019" x="3037.385376" y="1257.676758" width="162.809937" height="302.418457" frameX="-3.200195" frameY="-3.60022" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0020" x="3037.385376" y="1257.676758" width="162.809937" height="302.418457" frameX="-3.200195" frameY="-3.60022" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0021" x="0" y="1564.095459" width="162.409912" height="302.018433" frameX="-4.000244" frameY="-4.000244" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0022" x="0" y="1564.095459" width="162.409912" height="302.018433" frameX="-4.000244" frameY="-4.000244" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0023" x="162.409912" y="1564.095459" width="161.209839" height="301.218384" frameX="-3.60022" frameY="-4.800293" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0024" x="162.409912" y="1564.095459" width="161.209839" height="301.218384" frameX="-3.60022" frameY="-4.800293" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0025" x="323.619751" y="1564.095459" width="164.410034" height="300.818359" frameX="0" frameY="-5.200317" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0026" x="323.619751" y="1564.095459" width="164.410034" height="300.818359" frameX="0" frameY="-5.200317" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0027" x="488.029785" y="1564.095459" width="162.009888" height="300.818359" frameX="-0.800049" frameY="-5.200317" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0028" x="488.029785" y="1564.095459" width="162.009888" height="300.818359" frameX="-0.800049" frameY="-5.200317" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0029" x="488.029785" y="1564.095459" width="162.009888" height="300.818359" frameX="-0.800049" frameY="-5.200317" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="SALLY look sides0030" x="488.029785" y="1564.095459" width="162.009888" height="300.818359" frameX="-0.800049" frameY="-5.200317" frameWidth="169.210327" frameHeight="306.418701" />
+	<SubTexture name="Sally 1 idle0000" x="650.039673" y="1564.095459" width="158.009644" height="299.218262" frameX="-2.400146" frameY="-1.600098" frameWidth="162.009888" frameHeight="300.818359" />
+	<SubTexture name="Sally 1 idle0001" x="650.039673" y="1564.095459" width="158.009644" height="299.218262" frameX="-2.400146" frameY="-1.600098" frameWidth="162.009888" frameHeight="300.818359" />
+	<SubTexture name="Sally 1 idle0002" x="808.049316" y="1564.095459" width="155.209473" height="297.618164" frameX="-3.60022" frameY="-3.200195" frameWidth="162.009888" frameHeight="300.818359" />
+	<SubTexture name="Sally 1 idle0003" x="808.049316" y="1564.095459" width="155.209473" height="297.618164" frameX="-3.60022" frameY="-3.200195" frameWidth="162.009888" frameHeight="300.818359" />
+	<SubTexture name="Sally 1 idle0004" x="963.258789" y="1564.095459" width="156.009521" height="298.018188" frameX="-3.60022" frameY="-2.800171" frameWidth="162.009888" frameHeight="300.818359" />
+	<SubTexture name="Sally 1 idle0005" x="963.258789" y="1564.095459" width="156.009521" height="298.018188" frameX="-3.60022" frameY="-2.800171" frameWidth="162.009888" frameHeight="300.818359" />
+	<SubTexture name="Sally 1 idle0006" x="1119.268311" y="1564.095459" width="160.809814" height="300.818359" frameX="-0.800049" frameY="0" frameWidth="162.009888" frameHeight="300.818359" />
+	<SubTexture name="Sally 1 idle0007" x="1119.268311" y="1564.095459" width="160.809814" height="300.818359" frameX="-0.800049" frameY="0" frameWidth="162.009888" frameHeight="300.818359" />
+	<SubTexture name="Sally 1 idle0008" x="1280.078125" y="1564.095459" width="162.009888" height="300.818359" />
+	<SubTexture name="Sally 1 idle0009" x="1280.078125" y="1564.095459" width="162.009888" height="300.818359" />
+	<SubTexture name="Sally 1 idle0010" x="1280.078125" y="1564.095459" width="162.009888" height="300.818359" />
+	<SubTexture name="Sally 1 idle0011" x="1280.078125" y="1564.095459" width="162.009888" height="300.818359" />
+	<SubTexture name="Sally 1 idle0012" x="1280.078125" y="1564.095459" width="162.009888" height="300.818359" />
+	<SubTexture name="Sally 1 idle0013" x="1280.078125" y="1564.095459" width="162.009888" height="300.818359" />
+	<SubTexture name="Sally idle0000" x="1442.088013" y="1564.095459" width="313.619141" height="287.217529" frameX="-1.600098" frameY="-4.800293" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0001" x="1442.088013" y="1564.095459" width="313.619141" height="287.217529" frameX="-1.600098" frameY="-4.800293" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0002" x="1755.707153" y="1564.095459" width="314.819214" height="286.41748" frameX="-0.400024" frameY="-5.200317" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0003" x="1755.707153" y="1564.095459" width="314.819214" height="286.41748" frameX="-0.400024" frameY="-5.200317" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0004" x="2070.526367" y="1564.095459" width="315.219238" height="289.217651" frameX="0" frameY="-2.800171" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0005" x="2070.526367" y="1564.095459" width="315.219238" height="289.217651" frameX="0" frameY="-2.800171" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0006" x="2385.745605" y="1564.095459" width="313.619141" height="291.617798" frameX="-2.000122" frameY="-0.400024" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0007" x="2385.745605" y="1564.095459" width="313.619141" height="291.617798" frameX="-2.000122" frameY="-0.400024" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0008" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.200195" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0009" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.200195" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0010" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.200195" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0011" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.200195" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0012" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.200195" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0013" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.200195" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+	<SubTexture name="Sally idle0014" x="2699.364746" y="1564.095459" width="312.419067" height="292.017822" frameX="-3.200195" frameY="0" frameWidth="315.619263" frameHeight="292.017822" />
+</TextureAtlas>

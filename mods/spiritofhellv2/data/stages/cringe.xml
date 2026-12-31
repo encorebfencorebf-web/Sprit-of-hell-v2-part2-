@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/" zoom="0.3">
+	<gf x="3000" y="2000"/>
+	<sprite x="-1680" sprite="cringe" y="-960" updateHitbox="true" scale="3.1" type="none" name="cringe"/>
+	<dad x="550" y="733"/>
+	<bf x="1770" scale="0.95" camyoffset="-50" y="765"/>
+	<combo x="1615" y="647"/>
+</stage>

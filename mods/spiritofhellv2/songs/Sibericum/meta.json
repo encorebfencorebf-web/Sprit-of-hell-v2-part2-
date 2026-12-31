@@ -1,0 +1,16 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"bpm": 110,
+	"difficulties": [
+		"Hard"
+	],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "Sibericum",
+	"icon": "Icon",
+	"name": "Sibericum",
+	"color": "#FFFFFF"
+}

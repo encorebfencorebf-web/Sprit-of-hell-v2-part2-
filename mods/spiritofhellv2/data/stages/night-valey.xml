@@ -1,0 +1,36 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/night-valey/" zoom="0.5" startCamPosX="250">
+	<ext script="hud"/>
+	<gf alpha="0"/>
+    
+    <sprite scale="2.5" x="1259" y="390" sprite="nightback" zoomfactor="0.93" scrollx="0.45" scrolly="0.45" name="nightback"/>
+
+	<sprite scale="2.5" x="1259" y="590" sprite="nightforest" zoomfactor="0.95" scrollx="0.75" scrolly="0.75" name="nightforest"/>
+	<sprite scale="2.5" x="1448" y="831" sprite="nightground" name="nightground"/>
+
+
+	<solid name="effect"  color="#391974" width="7000" height="3000" scroll="0" x= "0" y="500">
+		<property name="blend" type="int" value="9"></property>
+		<property type="Float" name="alpha" value="0"/>
+	</solid>
+
+	<dad x="850" y="1601"/>
+
+	<sprite x="1556.88" sprite="light" y="1646" scale="7.499542" name="light">
+		<anim loop="true" x="0" anim="light" fps="24" y="0" type="beat" name="idle"/>
+		<property type="int" name="blend" value="0"/>
+	</sprite>
+
+	<sprite x="1556.88" sprite="light" y="146" scale="8.749466" name="light2" scroll="1.5">
+		<anim loop="true" x="0" anim="light" fps="24" y="0" type="beat" name="idle"/>
+		<property type="int" name="blend" value="0"/>
+	</sprite>
+
+	<bf x="3916" y="1990" camyoffset="-250" camxoffset="-1250" scrollx="1.7" scrolly="1.2" />
+	<combo/>
+
+    <solid name="black" x="-1600" y="-600" width="7560" height="7440" color="0x000000">
+		<property name="alpha" type="float" value="1" />
+		
+	</solid>
+</stage>

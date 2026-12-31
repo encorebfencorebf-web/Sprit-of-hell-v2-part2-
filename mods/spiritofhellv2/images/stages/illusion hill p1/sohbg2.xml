@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sohbg2.png">
+	
+	
+	<SubTexture name="Occurrence water 10000" x="0" y="0" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10001" x="0" y="0" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10002" x="0" y="0" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10003" x="0" y="0" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10004" x="0" y="307" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10005" x="0" y="307" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10006" x="0" y="307" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10007" x="0" y="307" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10008" x="0" y="614" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10009" x="0" y="614" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10010" x="0" y="614" width="1053" height="307" />
+	<SubTexture name="Occurrence water 10011" x="0" y="614" width="1053" height="307" />
+</TextureAtlas>

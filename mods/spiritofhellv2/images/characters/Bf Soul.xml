@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Bf Soul.png">
+<SubTexture name="Bf Soul Idle0000" x="155" y="164" width="116" height="137" frameX="-61" frameY="-48" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Idle0001" x="232" y="303" width="118" height="129" frameX="-60" frameY="-56" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Idle0002" x="116" y="303" width="116" height="132" frameX="-61" frameY="-53" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Idle0003" x="0" y="303" width="116" height="135" frameX="-61" frameY="-50" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Idle0004" x="155" y="164" width="116" height="137" frameX="-61" frameY="-48" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Idle0005" x="155" y="164" width="116" height="137" frameX="-61" frameY="-48" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Up0000" x="116" y="0" width="116" height="161" frameX="-61" frameY="-22" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Up0001" x="0" y="0" width="116" height="164" frameX="-61" frameY="-19" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Up0002" x="116" y="0" width="116" height="161" frameX="-61" frameY="-22" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Up0003" x="232" y="0" width="116" height="156" frameX="-61" frameY="-28" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Down0000" x="291" y="438" width="147" height="103" frameX="-57" frameY="-82" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Down0001" x="438" y="438" width="145" height="100" frameX="-58" frameY="-86" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Down0002" x="291" y="438" width="147" height="103" frameX="-57" frameY="-82" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Down0003" x="145" y="438" width="146" height="108" frameX="-57" frameY="-76" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Right0000" x="0" y="164" width="155" height="139" frameX="-65" frameY="-46" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Right0001" x="348" y="0" width="160" height="137" frameX="-65" frameY="-48" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Right0002" x="0" y="164" width="155" height="139" frameX="-65" frameY="-46" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Right0003" x="348" y="137" width="149" height="137" frameX="-65" frameY="-48" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Left0000" x="0" y="438" width="145" height="123" frameX="-28" frameY="-62" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Left0001" x="350" y="303" width="152" height="124" frameX="-21" frameY="-64" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Left0002" x="0" y="438" width="145" height="123" frameX="-28" frameY="-62" frameWidth="238" frameHeight="206" />
+<SubTexture name="Bf Soul Left0003" x="508" y="0" width="141" height="124" frameX="-32" frameY="-61" frameWidth="238" frameHeight="206" />
+</TextureAtlas>

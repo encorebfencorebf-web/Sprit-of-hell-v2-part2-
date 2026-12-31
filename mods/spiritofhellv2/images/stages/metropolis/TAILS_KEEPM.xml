@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TAILS_KEEPM.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Tails KEEP MOVING0000" x="0" y="0" width="466" height="616" frameX="-5" frameY="-9" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0001" x="0" y="0" width="466" height="616" frameX="-5" frameY="-9" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0002" x="466" y="0" width="467" height="612" frameX="-2" frameY="-13" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0003" x="466" y="0" width="467" height="612" frameX="-2" frameY="-13" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0004" x="933" y="0" width="463" height="612" frameX="-1" frameY="-13" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0005" x="933" y="0" width="463" height="612" frameX="-1" frameY="-13" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0006" x="1396" y="0" width="463" height="617" frameX="0" frameY="-8" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0007" x="1396" y="0" width="463" height="617" frameX="0" frameY="-8" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0008" x="0" y="617" width="461" height="625" frameX="0" frameY="0" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0009" x="0" y="617" width="461" height="625" frameX="0" frameY="0" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0010" x="0" y="617" width="461" height="625" frameX="0" frameY="0" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0011" x="0" y="617" width="461" height="625" frameX="0" frameY="0" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0012" x="0" y="617" width="461" height="625" frameX="0" frameY="0" frameWidth="471" frameHeight="625"/>
+	<SubTexture name="Tails KEEP MOVING0013" x="0" y="617" width="461" height="625" frameX="0" frameY="0" frameWidth="471" frameHeight="625"/>
+</TextureAtlas>

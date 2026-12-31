@@ -1,0 +1,550 @@
+{
+    "credits": [
+        {
+            "name": "SMV5",
+            "desc": "Mod Director and Coder! Was it worth the wait?",
+            "role": "director",
+            "icon": "smv5",
+            "link": null
+        },
+        {
+            "name": "Whisp",
+            "desc": "Main Spriter - GOAT who made Tails/Amy/Sally",
+            "role": "artist",
+            "icon": "wisp",
+            "link": null
+        },
+        {
+            "name": "The Reda Show",
+            "desc": "Boule Boule Boule Boule Boule Boule Boule Boule Boule Boule Boule",
+            "role": "artist",
+            "icon": "reda",
+            "link": null
+        },
+        {
+            "name": "Jr_Deijin",
+            "desc": "Global Artist (bro made A LOT) - Biggest Tails Hater",
+            "role": "artist",
+            "icon": "junin",
+            "link": null
+        },
+        {
+            "name": "MoonyExclipsy",
+            "desc": "Main Pixel Artist",
+            "role": "artist",
+            "icon": "moony",
+            "link": null
+        },
+        {
+            "name": "Ighby",
+            "desc": "Background Artist - Kind And Fair/Dishonor/Mountain Peak",
+            "role": "artist",
+            "icon": "ighby",
+            "link": null
+        },
+        {
+            "name": "DeltalyxArts",
+            "desc": "Cutscene Artist - Poor Girl/Arch Soul",
+            "role": "artist",
+            "icon": "delta",
+            "link": null
+        },
+        {
+            "name": "Cassy",
+            "desc": "Made Cream.Exe Sprite in Illusion Hill -> Go Play FNF BADDIES!!!",
+            "role": "artist",
+            "icon": "casanova",
+            "link": null
+        },
+        {
+            "name": "Mr_Gandy",
+            "desc": "Helped on some Give Up Screens!",
+            "role": "artist",
+            "icon": "gandy",
+            "link": null
+        },
+        {
+            "name": "Brands",
+            "desc": "Made Cream Sprite's Sketch",
+            "role": "artist",
+            "icon": "brands",
+            "link": null
+        },
+        {
+            "name": "Xnic",
+            "desc": "Global Artist - Latent Train Artist",
+            "role": "artist",
+            "icon": "xnic",
+            "link": null
+        },
+        {
+            "name": "Luckyluclego",
+            "desc": "Spriter - Exeller/Crazy Exeller/Exetior/Cheese.Exe And Much More!",
+            "role": "artist",
+            "icon": "bob",
+            "link": null
+        },
+        {
+            "name": "DaveGG",
+            "desc": "Old Sprite Artist!!",
+            "role": "artist",
+            "icon": "dave",
+            "link": null
+        },
+        {
+            "name": "EmeraldZ_One",
+            "desc": "Background Artist - Made The Background You're Seeing Right Now!",
+            "role": "artist",
+            "icon": "emerald",
+            "link": null
+        },
+        {
+            "name": "Explo",
+            "desc": "INCREDIBLE Illustrator - Made Many Concepts And Promotional Arts",
+            "role": "artist",
+            "icon": "explo",
+            "link": null
+        },
+        {
+            "name": "FlorianDX",
+            "desc": "Spriter of Eggman -> Go Play FNF Voyage Musclé!!",
+            "role": "artist",
+            "icon": "florian",
+            "link": null
+        },
+        {
+            "name": "KaiGrasoso",
+            "desc": "Illustrator - Promotional Art + Freeplay's Visuals",
+            "role": "artist",
+            "icon": "kal",
+            "link": null
+        },
+        {
+            "name": "I Coming For U",
+            "desc": "Spriter for Illusion Hill - Tails/Amy.Exe",
+            "role": "artist",
+            "icon": "coming",
+            "link": null
+        },
+        {
+            "name": "Magrootoo",
+            "desc": "Global Artist - Bg for Sibericum/Sewer Hall/Poor Girl/Arch Soul + Promotional Art etc..",
+            "role": "artist",
+            "icon": "magroto",
+            "link": null
+        },
+        {
+            "name": "Stevens.mei",
+            "desc": "Main Artist - Interstellar's Artist + Cutscene Artist + HUD Artist",
+            "role": "artist",
+            "icon": "steven",
+            "link": null
+        },
+        {
+            "name": "Duxt",
+            "desc": "Background Artist - Volcano Valley/Foggy Volcano/Stormy Volcano/Snowy Volcano",
+            "role": "artist",
+            "icon": "duxt",
+            "link": null
+        },
+        {
+            "name": "IncGlass",
+            "desc": "Spriter - Unwarp/Arch Soul/Poor Girl/Dishonor",
+            "role": "artist",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "Mario10071",
+            "desc": "Concept Artist - Biggest Fan Of 'JDG'",
+            "role": "artist",
+            "icon": "mariooo",
+            "link": null
+        },
+        {
+            "name": "Daviddoesthingz",
+            "desc": "Menu Artist - Title Screen Exeller + Main Menu Portraits",
+            "role": "artist",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "NooberDX",
+            "desc": "Illustrator - Unless Spirit + Promotional Art",
+            "role": "artist",
+            "icon": "nooberdx",
+            "link": null
+        },
+        {
+            "name": "iWantThatChair",
+            "desc": "Illustrator - Title Cards",
+            "role": "artist",
+            "icon": "chair",
+            "link": null
+        },
+        {
+            "name": "Mr.RandomUser",
+            "desc": "AMAZING Artist - Cutscene Artist For Critical Soul + Tails.Exe Flying Sprite + Knuckles etc..",
+            "role": "artist",
+            "icon": "random",
+            "link": null
+        },
+        {
+            "name": "IHateThisBody",
+            "desc": "Spriter - Majin + Scared Amy",
+            "role": "artist",
+            "icon": "hate",
+            "link": null
+        },
+        {
+            "name": "Mr Pixel",
+            "desc": "Peak Pixel Artist - Too High/Lethal Prevails",
+            "role": "artist",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "SebaHat430",
+            "desc": "Background Artist - Critical Soul + Sewer Hall Concept",
+            "role": "artist",
+            "icon": "seba",
+            "link": null
+        },
+        {
+            "name": "BrimmStonie",
+            "desc": "Spriter - Night Valley/Doll",
+            "role": "artist",
+            "icon": "brimm",
+            "link": null
+        },
+        {
+            "name": "Cylore",
+            "desc": "Illustrator - Stormy Volcano/Lethal Prevails",
+            "role": "artist",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "MonoCell",
+            "desc": "Sprite Artist - Unless Spirit/Doll/Arch Soul/God Killer -> Go Play Come Out To Play!!",
+            "role": "artist",
+            "icon": "mono",
+            "link": null
+        },
+        {
+            "name": "Aless_2A",
+            "desc": "Spriter - Kind And Fair/Dishonor",
+            "role": "artist",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "xx_ultrasigmaboss999_xx",
+            "desc": "Background Artist - Illusion Hill/Dishonor",
+            "role": "artist",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "Mr.Alf",
+            "desc": "Background Artist - Illusion Hill/Festival Parade/Unwarp",
+            "role": "artist",
+            "icon": "alf",
+            "link": null
+        },
+        {
+            "name": "Mike.Pt",
+            "desc": "Background Artist - Lethal Prevails",
+            "role": "artist",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "Pepfur",
+            "desc": "Spriter - Cream's Sprite In Critical Soul + Pico's Sprite",
+            "role": "artist",
+            "icon": "pep",
+            "link": null
+        },
+        {
+            "name": "BOLT",
+            "desc": "Pixel Artist - Normal Pixel Section In Lethal Prevails",
+            "role": "artist",
+            "icon": "BOLT",
+            "link": null
+        },
+        {
+            "name": "Kroolking",
+            "desc": "Main Musician (My Man) - Creator Of A LOT Of Songs Such As Night Valley Or Lethal Prevails",
+            "role": "musician",
+            "icon": "fellow",
+            "link": null
+        },
+        {
+            "name": "Just A Robot Idk",
+            "desc": "Musician - Kind And Fair/Critical Soul/Stormy Volcano/Volcano Valley/Unless Spirit etc..",
+            "role": "musician",
+            "icon": "robot",
+            "link": null
+        },
+        {
+            "name": "JuicePress",
+            "desc": "Musician - Illusion Hill/Poor Girl/Unwarp/Too High/Snowy Volcano etc..",
+            "role": "musician",
+            "icon": "juice",
+            "link": null
+        },
+        {
+            "name": "Krizana",
+            "desc": "Funny Musician - God Killer/Mountain Peak/Too High/Ice Cap + Gallery",
+            "role": "musician",
+            "icon": "krispy",
+            "link": null
+        },
+        {
+            "name": "MiiniStar",
+            "desc": "Guest Musician - Dishonor",
+            "role": "musician",
+            "icon": "kirbo",
+            "link": null
+        },
+        {
+            "name": "RazorDaMusician",
+            "desc": "Freeplay Song Compositor",
+            "role": "musician",
+            "icon": "razor",
+            "link": null
+        },
+        {
+            "name": "Mr Moustache",
+            "desc": "Chromatic Maker! Really Cool Guy Aswell Haha",
+            "role": "musician",
+            "icon": "moustache",
+            "link": null
+        },
+        {
+            "name": "Coolivg",
+            "desc": "Upcoming Musician - ???",
+            "role": "musician",
+            "icon": "coolio",
+            "link": null
+        },
+        {
+            "name": "Zaeifuu",
+            "desc": "Fire Musician - Interstellar + Title Screen",
+            "role": "musician",
+            "icon": "zaeifuu",
+            "link": null
+        },
+        {
+            "name": "Keptilian",
+            "desc": "Musician - Latent Train",
+            "role": "musician",
+            "icon": "gf",
+            "link": null
+        },
+        {
+            "name": "BMO",
+            "desc": "Peak Charter - Bingo Forest/Festival Parade/God Killer/Illusion Hill etc..",
+            "role": "charter",
+            "icon": "BMO",
+            "link": null
+        },
+            {
+            "name": "Josephjr05",
+            "desc": "Charter (QUITE A PRO) - Sibericum/Latent Train/Critical Soul",
+            "role": "charter",
+            "icon": "joseph",
+            "link": null
+        },
+            {
+            "name": "Synthetic",
+            "desc": "Charter - Mountain Peak/Bingo Forest/Whisper etc..",
+            "role": "charter",
+            "icon": "synthetic",
+            "link": null
+        },
+            {
+            "name": "JuanPotato",
+            "desc": "Old Charter - Unless Spirit/Night Valley/Doll etc..",
+            "role": "charter",
+            "icon": "juan",
+            "link": null
+        },
+            {
+            "name": "Fimbulveter",
+            "desc": "Super Peak Charter - Stormy Volcano/South Tropics/Foggy Volcano",
+            "role": "charter",
+            "icon": "fimbul",
+            "link": null
+        },
+            {
+            "name": "CopeByDayLight",
+            "desc": "Charter - Mountain Peak",
+            "role": "charter",
+            "icon": "cope",
+            "link": null
+        },
+            {
+            "name": "ByzaFyre",
+            "desc": "Charter - Too High/Lethal Prevails",
+            "role": "charter",
+            "icon": "byza",
+            "link": null
+        },
+        {
+            "name": "FuroYt",
+            "desc": "EXCELLENT Coder - Freeplay/Pause Menu + Alliance But Cringe",
+            "role": "coder",
+            "icon": "furo",
+            "link": null
+        },
+          {
+            "name": "Playeah",
+            "desc": "Main Coder - Worked on Menus and Gameplay Features",
+            "role": "coder",
+            "icon": "playeah",
+            "link": null
+        },
+        {
+            "name": "hypsk8r",
+            "desc": "Bro Revived The Mod - Credit Coder + Gameplay Coder",
+            "role": "coder",
+            "icon": "hyp",
+            "link": null
+        },
+          {
+            "name": "Syrup",
+            "desc": "Coder - Gallery Contribution + DropShadow + Freeplay Fixes",
+            "role": "coder",
+            "icon": "dad",
+            "link": null
+        },
+          {
+            "name": "FunkyFanta",
+            "desc": "Coder - Title Screen Contribution",
+            "role": "coder",
+            "icon": "dad",
+            "link": null
+        },
+        {
+            "name": "File.101",
+            "desc": "Execun Sprite Animation",
+            "role": "misc",
+            "icon": "file",
+            "link": null
+        },
+        {
+            "name": "Le_Foolish_Omi",
+            "desc": "Icon Artist + Illustrations",
+            "role": "misc",
+            "icon": "monaka",
+            "link": null
+        },
+        {
+            "name": "Senkey",
+            "desc": "Background Characters + Illustrations",
+            "role": "misc",
+            "icon": "senkey",
+            "link": null
+        },
+        {
+            "name": "Funni",
+            "desc": "Exetior Sprite Animation",
+            "role": "misc",
+            "icon": "funni",
+            "link": null
+        },
+        {
+            "name": "Kofi_Arts",
+            "desc": "Phase 1 Amy Sprite Animation In Night Valley",
+            "role": "misc",
+            "icon": "kofi",
+            "link": null
+        },
+        {
+            "name": "Sanic",
+            "desc": "Illustration Contribution - Freeplay Icons + Credit Portraits",
+            "role": "misc",
+            "icon": "sanic",
+            "link": null
+        },
+        {
+            "name": "BonoanAnything",
+            "desc": "THE GOAT - Video Editor For Trailers",
+            "role": "misc",
+            "icon": "bonoan",
+            "link": null
+        },
+        {
+            "name": "JustAnto",
+            "desc": "Ena - Contribution In Code + Beta Tester + Musician",
+            "role": "misc",
+            "icon": "anto",
+            "link": null
+        },
+        {
+            "name": "AnimatingPianist",
+            "desc": "Voice Actress - Vanilla's Voice In Critical Soul",
+            "role": "misc",
+            "icon": "pianist",
+            "link": null
+        },
+        {
+            "name": "sunFIRE",
+            "desc": "Showcaser + Beta Tester -> Go Check Their Channel!!!!",
+            "role": "misc",
+            "icon": "sunfire",
+            "link": null
+        },
+        {
+            "name": "LittleB0b",
+            "desc": "Sprite Animator - Too Many To List LMAOO",
+            "role": "misc",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "Nayk",
+            "desc": "Sprite Animator - Arch Soul/Lethal Prevails",
+            "role": "misc",
+            "icon": "nayk",
+            "link": null
+        },
+        {
+            "name": "EyG8MR",
+            "desc": "Biggest Fan Of The Mod (Peak Person) - Beta Tester",
+            "role": "misc",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "CilSillyy",
+            "desc": "???",
+            "role": "misc",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "Phantom_Fut",
+            "desc": "HUD - Health Bar",
+            "role": "misc",
+            "icon": "bf",
+            "link": null
+        },
+        {
+            "name": "Gur0906",
+            "desc": "Playtester!",
+            "role": "misc",
+            "icon": "gur",
+            "link": null
+        },
+        {
+            "name": "Cl0wnZ",
+            "desc": "GF Spriter",
+            "role": "misc",
+            "icon": "clown",
+            "link": null
+        }
+    ]
+}

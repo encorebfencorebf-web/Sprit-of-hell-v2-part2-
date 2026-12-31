@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Tails EXE.png">
+<SubTexture name="Tails EXE Idle0000" x="32" y="38" width="32" height="31" frameX="-21" frameY="-22" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Idle0001" x="53" y="0" width="32" height="32" frameX="-21" frameY="-22" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Idle0002" x="0" y="38" width="32" height="32" frameX="-21" frameY="-22" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Idle0003" x="85" y="0" width="32" height="31" frameX="-21" frameY="-22" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Idle0004" x="85" y="31" width="32" height="31" frameX="-21" frameY="-22" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Left0000" x="35" y="70" width="31" height="30" frameX="-17" frameY="-22" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Left0001" x="66" y="70" width="29" height="30" frameX="-18" frameY="-22" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Down0000" x="117" y="0" width="35" height="30" frameX="-19" frameY="-26" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Down0001" x="117" y="30" width="35" height="29" frameX="-19" frameY="-26" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Right0000" x="0" y="101" width="36" height="30" frameX="-20" frameY="-20" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Right0001" x="0" y="70" width="35" height="31" frameX="-20" frameY="-20" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Up0000" x="0" y="0" width="27" height="38" frameX="-21" frameY="-7" frameWidth="63" frameHeight="59" />
+<SubTexture name="Tails EXE Up0001" x="27" y="0" width="26" height="38" frameX="-22" frameY="-8" frameWidth="63" frameHeight="59" />
+</TextureAtlas>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="soulsonic.png">
+<SubTexture name="soulsonic idle0000" x="457.6" y="687.149788" width="458.4" height="532.76107" frameX="-173.2" frameY="-185.186468" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic idle0001" x="0" y="687.149788" width="457.6" height="533.16104" frameX="-173.6" frameY="-184.786497" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic idle0002" x="0" y="1220.310829" width="453.6" height="523.561742" frameX="-173.2" frameY="-182.786643" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic idle0003" x="446.8" y="0" width="450.8" height="536.360807" frameX="-174" frameY="-182.386673" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic idle0004" x="897.6" y="0" width="450.8" height="536.360807" frameX="-174" frameY="-182.386673" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic right0000" x="0" y="1743.872571" width="456.8" height="506.362999" frameX="-260.4" frameY="-208.384773" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic right0001" x="453.6" y="1220.310829" width="452.8" height="521.961859" frameX="-244.4" frameY="-200.785328" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic right0002" x="906.4" y="1220.310829" width="455.2" height="521.161917" frameX="-245.2" frameY="-200.785328" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic left0000" x="2563.6" y="487.164402" width="425.6" height="475.96522" frameX="-128.8" frameY="-204.785036" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic left0001" x="0" y="2250.235569" width="450" height="486.764431" frameX="-125.2" frameY="-201.185299" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic left0002" x="450" y="2250.235569" width="448.4" height="486.764431" frameX="-125.6" frameY="-201.185299" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic up0000" x="916" y="687.149788" width="372" height="527.96142" frameX="-240.4" frameY="-152.788835" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic up0001" x="1806.4" y="0" width="378.4" height="514.762385" frameX="-234.4" frameY="-147.989186" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic up0002" x="2184.8" y="0" width="378.8" height="512.762531" frameX="-233.2" frameY="-148.389157" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic down0000" x="897.2" y="1743.872571" width="441.2" height="492.763992" frameX="-177.6" frameY="-221.983779" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic down0001" x="0" y="0" width="446.8" height="687.149788" frameX="-177.2" frameY="-21.598422" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic down0002" x="1338.4" y="1743.872571" width="447.2" height="491.56408" frameX="-176.8" frameY="-217.18413" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic miss right0000" x="1348.4" y="0" width="458" height="531.161187" frameX="-245.6" frameY="-191.586" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic miss right0001" x="1348.4" y="531.161187" width="452.8" height="530.361245" frameX="-244.4" frameY="-192.385942" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic miss left0000" x="2563.6" y="0" width="444.4" height="487.164402" frameX="-123.6" frameY="-201.185299" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic miss left0001" x="898.4" y="2250.235569" width="450" height="486.764431" frameX="-125.2" frameY="-201.185299" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic miss up0000" x="1361.6" y="1220.310829" width="369.2" height="515.162356" frameX="-239.2" frameY="-143.189537" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic miss up0001" x="1806.4" y="514.762385" width="378.4" height="514.762385" frameX="-234.4" frameY="-147.989186" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic miss down0000" x="456.8" y="1743.872571" width="440.4" height="494.363875" frameX="-180.8" frameY="-218.784013" frameWidth="819.2" frameHeight="819.140143" />
+<SubTexture name="soulsonic miss down0001" x="1785.6" y="1743.872571" width="446.8" height="491.164109" frameX="-177.2" frameY="-217.584101" frameWidth="819.2" frameHeight="819.140143" />
+</TextureAtlas>

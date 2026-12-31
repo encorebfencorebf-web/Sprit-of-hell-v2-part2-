@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-696.11" y="-54.86" sprite="Crazy_Exeller" scale="3.000275" icon="exeller" color="#220C8E" holdTime="6.1">
+	<anim name="idle" anim="IDLECRAZY instance " x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down instance" x="-12" y="-47.99" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="LEFT instance" x="80" y="12.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Right instance " x="-21.2" y="-34.39" fps="24" loop="false"/>
+	<anim name="singUP" anim="UP instance" x="62.8" y="41.19" fps="24" loop="false"/>
+</character>

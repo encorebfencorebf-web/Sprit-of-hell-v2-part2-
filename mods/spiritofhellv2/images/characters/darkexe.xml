@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="darkexe.png">
+<SubTexture name="darkexe idle0000" x="398" y="638" width="361" height="620" frameX="-210" frameY="-146" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe idle0001" x="759" y="638" width="358" height="614" frameX="-212" frameY="-148" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe idle0002" x="1090" y="0" width="351" height="622" frameX="-215" frameY="-138" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe idle0003" x="745" y="0" width="345" height="630" frameX="-219" frameY="-130" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe idle0004" x="400" y="0" width="345" height="631" frameX="-219" frameY="-129" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe up0000" x="0" y="0" width="400" height="638" frameX="-200" frameY="-101" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe up0001" x="0" y="638" width="398" height="621" frameX="-201" frameY="-116" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe left0000" x="397" y="1259" width="437" height="576" frameX="-12" frameY="-166" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe left0001" x="0" y="1259" width="397" height="585" frameX="-66" frameY="-160" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe right0000" x="1441" y="0" width="471" height="614" frameX="-314" frameY="-129" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe right0001" x="1441" y="614" width="435" height="600" frameX="-286" frameY="-143" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe down0000" x="1196" y="1259" width="375" height="486" frameX="-183" frameY="-265" frameWidth="800" frameHeight="800" />
+<SubTexture name="darkexe down0001" x="834" y="1259" width="362" height="509" frameX="-193" frameY="-255" frameWidth="800" frameHeight="800" />
+</TextureAtlas>

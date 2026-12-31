@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="knux.png" width="1491" height="1382">
+	<SubTexture name="knux 20000" x="0" y="0" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20001" x="0" y="0" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20002" x="0" y="345.5" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20003" x="0" y="345.5" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20004" x="454.5" y="0" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20005" x="454.5" y="0" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20006" x="454.5" y="454.5" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20007" x="0" y="691" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20008" x="0" y="691" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20009" x="800" y="0" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20010" x="800" y="0" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20011" x="800" y="0" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20012" x="800" y="454.5" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20013" x="800" y="454.5" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20014" x="0" y="1036.5" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20015" x="454.5" y="909" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20016" x="454.5" y="909" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20017" x="800" y="909" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20018" x="1145.5" y="0" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20019" x="1145.5" y="0" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20020" x="1145.5" y="454.5" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20021" x="1145.5" y="454.5" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20022" x="1145.5" y="909" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20023" x="1145.5" y="909" width="345.5" height="454.5" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20024" x="0" y="0" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20025" x="0" y="0" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20026" x="0" y="0" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20027" x="0" y="0" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20028" x="0" y="0" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+	<SubTexture name="knux 20029" x="0" y="0" width="454.5" height="345.5" rotated="true" frameX="-0" frameY="-0" frameWidth="345.5" frameHeight="454.5"/>
+</TextureAtlas>

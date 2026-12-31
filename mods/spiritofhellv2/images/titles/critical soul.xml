@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="critical soul.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="anim0000" x="0" y="0" width="874" height="116"/>
+	<SubTexture name="anim0001" x="0" y="0" width="874" height="116"/>
+	<SubTexture name="anim0002" x="0" y="0" width="874" height="116"/>
+	<SubTexture name="anim0003" x="0" y="116" width="874" height="116"/>
+	<SubTexture name="anim0004" x="0" y="116" width="874" height="116"/>
+	<SubTexture name="anim0005" x="0" y="116" width="874" height="116"/>
+</TextureAtlas>

@@ -1,0 +1,33 @@
+{
+	"params": [
+        {
+            "name": "enable",
+            "type": "Bool",
+            "defaultValue": ""
+        },
+        {
+            "name": "bfColor",
+            "type": "ColorWheel",
+            "defaultValue": "#FFFFFF"
+        },
+
+        {
+            "name": "dadColor",
+            "type": "ColorWheel",
+            "defaultValue": "#FFFFFF"
+        },
+
+        {
+            "name": "bgColo",
+            "type": "ColorWheel",
+            "defaultValue": "#FFFFFF"
+        },
+
+        {
+            "name": "gfColor",
+            "type": "ColorWheel",
+            "defaultValue": "#FFFFFF"
+        }
+        
+	]
+}

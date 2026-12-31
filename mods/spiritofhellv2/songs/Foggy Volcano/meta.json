@@ -1,0 +1,14 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 113,
+	"difficulties":["","hard"],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "Foggy Volcano",
+	"icon": "Icon",
+	"name": "Foggy Volcano",
+	"color": "#FFFFFF"
+}

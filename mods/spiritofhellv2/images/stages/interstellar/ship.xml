@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="ship.png">
+<SubTexture name="ship idle0000" x="0" y="0" width="248" height="104" frameX="-51" frameY="-66" frameWidth="364" frameHeight="236" />
+<SubTexture name="ship idle0001" x="0" y="104" width="236" height="104" frameX="-63" frameY="-66" frameWidth="364" frameHeight="236" />
+<SubTexture name="ship idle0002" x="248" y="0" width="254" height="104" frameX="-45" frameY="-66" frameWidth="364" frameHeight="236" />
+<SubTexture name="ship idle0003" x="248" y="104" width="240" height="104" frameX="-59" frameY="-66" frameWidth="364" frameHeight="236" />
+<SubTexture name="ship idle0004" x="0" y="208" width="261" height="104" frameX="-38" frameY="-66" frameWidth="364" frameHeight="236" />
+<SubTexture name="ship idle0005" x="0" y="312" width="272" height="104" frameX="-27" frameY="-66" frameWidth="364" frameHeight="236" />
+</TextureAtlas>

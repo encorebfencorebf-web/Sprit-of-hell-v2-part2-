@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="deadwaterxd.png">
+<SubTexture name="death0000" x="0" y="0" width="252" height="175" frameX="0" frameY="0" frameWidth="252" frameHeight="175" />
+<SubTexture name="death0001" x="252" y="0" width="252" height="175" frameX="0" frameY="0" frameWidth="252" frameHeight="175" />
+<SubTexture name="death0002" x="0" y="175" width="252" height="175" frameX="0" frameY="0" frameWidth="252" frameHeight="175" />
+<SubTexture name="death0003" x="252" y="175" width="252" height="175" frameX="0" frameY="0" frameWidth="252" frameHeight="175" />
+</TextureAtlas>

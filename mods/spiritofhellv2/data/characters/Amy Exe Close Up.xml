@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="334.43" y="-305.53" sprite="amyexe" scale="1.250156" icon="amyexe" color="#5F3D3F">
+	<anim name="idle" anim="amyexe idle" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="amyexe down" x="-10.4" y="0" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="amyexe left" x="-4.8" y="-0.8" fps="12" loop="false"/>
+	<anim name="singRIGHT" anim="amyexe right" x="4.4" y="0" fps="12" loop="false"/>
+	<anim name="singUP" anim="amyexe up" x="-8" y="0" fps="12" loop="false"/>
+</character>

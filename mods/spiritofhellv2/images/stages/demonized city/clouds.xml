@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="clouds.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Occurrence clouds 10000" x="0" y="0" width="3123" height="649"/>
+	<SubTexture name="Occurrence clouds 10001" x="0" y="0" width="3123" height="649"/>
+	<SubTexture name="Occurrence clouds 10002" x="0" y="0" width="3123" height="649"/>
+	<SubTexture name="Occurrence clouds 10003" x="0" y="649" width="3123" height="649"/>
+	<SubTexture name="Occurrence clouds 10004" x="0" y="649" width="3123" height="649"/>
+	<SubTexture name="Occurrence clouds 10005" x="0" y="649" width="3123" height="649"/>
+</TextureAtlas>

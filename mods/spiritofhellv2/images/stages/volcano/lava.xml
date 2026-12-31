@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="lava.png">
+	
+	
+	<SubTexture name="Occurrence lave 10000" x="0" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10001" x="0" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10002" x="0" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10003" x="0" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10004" x="0" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10005" x="512" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10006" x="512" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10007" x="512" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10008" x="512" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10009" x="512" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10010" x="1024" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10011" x="1024" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10012" x="1024" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10013" x="1024" y="0" width="512" height="288" />
+	<SubTexture name="Occurrence lave 10014" x="1024" y="0" width="512" height="288" />
+</TextureAtlas>

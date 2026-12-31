@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/sonic iso/" zoom="0.26">
+	<combo/>
+	<gf scale="2.5" x="-1300" y="388" camyoffset="200"/>
+	<sprite x="778.5" sprite="darkground" y="678" scale="3.750343" name="darkground"/>
+	<sprite x="359.5" sprite="darkbg" y="1194" scale="3.750343" name="darkbg"/>
+	<bf x="392" camxoffset="-300" y="1333" camyoffset="-275" scale="3"/>
+	<dad x="-1504" camxoffset="85" y="1154" camyoffset="-200" scale="1.6"/>
+</stage>

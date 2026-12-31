@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character y="614.43" x="614.4" sprite="soulsonic" scale="1.750064" flipX="true" camx="40" isPlayer="true" icon="soul sonic" color="#484848" holdTime="6.1">
+	<anim name="idle" anim="soulsonic idle" x="0" y="0" fps="12" loop="false"/>
+	<anim name="singDOWN" anim="soulsonic down" x="-9.2" y="2.8" fps="12" loop="false"/>
+	<anim name="singLEFT" anim="soulsonic left" x="36.4" y="-18.8" fps="12" loop="false"/>
+	<anim name="singUP" anim="soulsonic up" x="-15.6" y="-26.8" fps="12" loop="false"/>
+	<anim name="singRIGHT" anim="soulsonic right" x="8.4" y="16.4" fps="12" loop="false"/>
+	<anim name="singDOWNmiss" anim="soulsonic miss down" x="-9.2" y="2.8" fps="12" loop="false"/>
+	<anim name="singLEFTmiss" anim="soulsonic miss left" x="36.4" y="-18.8" fps="12" loop="false"/>
+	<anim name="singRIGHTmiss" anim="soulsonic miss right" x="8.4" y="16.4" fps="12" loop="false"/>
+	<anim name="singUPmiss" anim="soulsonic miss up" x="-15.6" y="-26.8" fps="12" loop="false"/>
+</character>

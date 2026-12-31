@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="850" y="-100" sprite="Exeller2Formas" scale="14" antialiasing="false" icon="exeller sprite" color="#304982" holdTime="6.1">
+	<anim name="idle" anim="Exeller2Formas Idle" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singDOWN" anim="Exeller2Formas Down" x="0" y="5" fps="10" loop="false"/>
+	<anim name="singLEFT" anim="Exeller2Formas Left" x="0" y="-1" fps="10" loop="false"/>
+	<anim name="singRIGHT" anim="Exeller2Formas Right" x="-7" y="-1" fps="10" loop="false"/>
+	<anim name="singUP" anim="Exeller2Formas Up" x="0" y="-2" fps="10" loop="false"/>
+</character>

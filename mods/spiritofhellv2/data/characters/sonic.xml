@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character y="614.33" x="614.45" sprite="sonicmaybe" scale="1.62496" icon="sonic1" color="#6F95EE" holdTime="6.1">
+	<anim name="singDOWN" anim="sonicmaybe down" x="0" y="0" fps="24" loop="false"/>
+	<anim name="idle" anim="sonicmaybe idle" x="0" y="0" fps="10" loop="false"/>
+	<anim name="hey" anim="sonicmaybe heyheyhey" x="0" y="0" fps="13" loop="false"/>
+	<anim name="singLEFT" anim="sonicmaybe left" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="sonicmaybe right" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="sonicmaybe up" x="0" y="0" fps="24" loop="false"/>
+	<anim name="turn" anim="sonicmaybe turn" x="0" y="0" fps="10" loop="false"/>
+	<anim name="intro" anim="sonicmaybe turn" x="0" y="0" fps="24" loop="true" indices="0"/>
+</character>

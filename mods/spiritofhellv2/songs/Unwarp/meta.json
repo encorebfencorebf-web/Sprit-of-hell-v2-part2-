@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "Icon",
+	"difficulties": [
+		"hard"
+	],
+	"parsedColor": -1,
+	"customValues": {},
+	"color": "#FFFFFF",
+	"name": "Unwarp",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Unwarp",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 190
+}

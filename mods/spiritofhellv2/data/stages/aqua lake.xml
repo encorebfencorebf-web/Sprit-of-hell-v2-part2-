@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/aqua lake/" zoom="0.22">
+	<combo/>
+	<gf scale="2.5" x="-1300" camxoffset="700" y="388"/>
+	<sprite scrolly="0.4" x="-1332" y="-399" sprite="skyy" scale="2.75" scrollx="0.4" name="skyy"/>
+	<sprite scrolly="0.6" x="-1390" y="-441" sprite="mountain 1" scale="2.6" scrollx="0.6" name="mountain 1"/>
+	<sprite scrolly="0.7" x="-1374" y="-514" sprite="mountain 2" scale="2.6" scrollx="0.7" name="mountain 2"/>
+	<sprite scrolly="0.8" x="-1360" y="-853" sprite="city" scale="2.6" scrollx="0.8" name="city"/>
+	<sprite x="-1374" sprite="ground" y="-433" scale="2.6" name="ground"/>
+	<bf x="-214" camxoffset="-400" flip="false" y="764" camyoffset="-300" scale="5.5"/>
+	<dad x="-1269" camxoffset="455" y="394" camyoffset="50" scale="3.6"/>
+</stage>

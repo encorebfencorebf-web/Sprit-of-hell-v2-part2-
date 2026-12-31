@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="give up touls.png">
+	
+	
+	<SubTexture name="lal0000" x="0" y="0" width="270" height="240" frameX="-8" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0001" x="272" y="0" width="248" height="240" frameX="-8" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0002" x="522" y="0" width="251" height="240" frameX="-6" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0003" x="775" y="0" width="252" height="240" frameX="-6" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0004" x="1029" y="0" width="252" height="240" frameX="-6" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0005" x="0" y="242" width="274" height="240" frameX="-6" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0006" x="276" y="242" width="274" height="240" frameX="-5" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0007" x="552" y="242" width="275" height="240" frameX="-5" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0008" x="829" y="242" width="275" height="240" frameX="-5" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0009" x="1106" y="242" width="290" height="240" frameX="-5" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0010" x="0" y="484" width="290" height="240" frameX="-4" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0011" x="292" y="484" width="290" height="240" frameX="-4" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0012" x="584" y="484" width="294" height="240" frameX="0" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0013" x="880" y="484" width="279" height="240" frameX="0" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0014" x="0" y="726" width="277" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0015" x="279" y="726" width="276" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0016" x="557" y="726" width="276" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0017" x="835" y="726" width="254" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0018" x="1091" y="726" width="254" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0019" x="0" y="968" width="255" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0020" x="257" y="968" width="255" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0021" x="514" y="968" width="277" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0022" x="514" y="968" width="277" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0023" x="793" y="968" width="278" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0024" x="1073" y="968" width="278" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lal0025" x="0" y="1210" width="292" height="240" frameX="-2" frameY="0" frameWidth="295" frameHeight="240" />
+	<SubTexture name="lol0000" x="294" y="1210" width="161" height="240" frameX="0" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0001" x="294" y="1210" width="161" height="240" frameX="0" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0002" x="457" y="1210" width="161" height="240" frameX="0" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0003" x="620" y="1210" width="154" height="240" frameX="-7" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0004" x="776" y="1210" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0005" x="776" y="1210" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0006" x="933" y="1210" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0007" x="933" y="1210" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0008" x="1090" y="1210" width="155" height="240" frameX="-7" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0009" x="1247" y="1210" width="160" height="240" frameX="-1" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0010" x="1247" y="1210" width="160" height="240" frameX="-1" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0011" x="1247" y="1210" width="160" height="240" frameX="-1" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0012" x="0" y="1452" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0013" x="0" y="1452" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0014" x="0" y="1452" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0015" x="157" y="1452" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0016" x="314" y="1452" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+	<SubTexture name="lol0017" x="314" y="1452" width="155" height="240" frameX="-6" frameY="0" frameWidth="162" frameHeight="240" />
+</TextureAtlas>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="178.53" x="178.49" sprite="Tailsexe" scale="1.75016" icon="tails exe" color="#302639" holdTime="6.1">
+	<anim name="idle" anim="Idle" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singDOWN" anim="Down" x="8.4" y="0.4" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="Left" x="160.01" y="56.79" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Right" x="-39.6" y="-20" fps="24" loop="false"/>
+	<anim name="singUP" anim="Up" x="-0.8" y="82.38" fps="24" loop="false"/>
+</character>

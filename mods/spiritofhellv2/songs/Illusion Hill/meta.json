@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"",
+		"hard"
+	],
+	"icon": "Icon",
+	"parsedColor": -1,
+	"coopAllowed": true,
+	"name": "Illusion Hill",
+	"color": "#FFFFFF",
+	"stepsPerBeat": 4,
+	"displayName": "Illusion Hill",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 180
+}

@@ -1,0 +1,14 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 195,
+	"difficulties":["","hard"],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "Weak Power",
+	"icon": "Icon",
+	"name": "Weak Power",
+	"color": "#FFFFFF"
+}

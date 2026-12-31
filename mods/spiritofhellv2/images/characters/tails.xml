@@ -1,0 +1,403 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Tail.png">
+	
+	
+	<SubTexture name="Tail spindash0000" x="0" y="0" width="178.410889" height="210.748535" frameX="-378.82312" frameY="-17.595703" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0001" x="178.410889" y="0" width="175.210693" height="210.748535" frameX="-382.023315" frameY="-17.595703" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0002" x="353.621582" y="0" width="187.61145" height="228.744141" frameX="-354.421631" frameY="0" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0003" x="353.621582" y="0" width="187.61145" height="228.744141" frameX="-354.421631" frameY="0" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0004" x="541.233032" y="0" width="207.612671" height="222.345703" frameX="-361.62207" frameY="-6.398438" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0005" x="541.233032" y="0" width="207.612671" height="222.345703" frameX="-361.62207" frameY="-6.398438" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0006" x="748.845703" y="0" width="206.012573" height="221.145996" frameX="-361.62207" frameY="-7.598145" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0007" x="954.858276" y="0" width="216.413208" height="221.145996" frameX="-351.221436" frameY="-7.598145" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0008" x="1171.271484" y="0" width="182.811157" height="221.145996" frameX="-351.221436" frameY="-7.598145" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0009" x="1171.271484" y="0" width="182.811157" height="221.145996" frameX="-351.221436" frameY="-7.598145" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0010" x="1354.082642" y="0" width="187.211426" height="221.145996" frameX="-346.821167" frameY="-7.598145" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0011" x="1541.294067" y="0" width="186.811401" height="221.545898" frameX="-354.021606" frameY="-6.79834" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0012" x="1728.105469" y="0" width="185.611328" height="221.545898" frameX="-354.021606" frameY="-6.79834" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0013" x="1728.105469" y="0" width="185.611328" height="221.545898" frameX="-354.021606" frameY="-6.79834" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0014" x="1913.716797" y="0" width="171.610474" height="177.556641" frameX="-361.222046" frameY="-51.987305" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0015" x="2085.327271" y="0" width="121.207397" height="169.558594" frameX="-390.823853" frameY="-59.185547" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0016" x="2206.534668" y="0" width="238.814575" height="112.772461" frameX="-379.623169" frameY="-109.973145" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0017" x="2445.349243" y="0" width="240.014648" height="133.567383" frameX="-380.023193" frameY="-88.77832" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0018" x="2685.363892" y="0" width="239.614624" height="136.766602" frameX="-380.023193" frameY="-86.778809" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0019" x="2924.978516" y="0" width="238.414551" height="115.571777" frameX="-380.023193" frameY="-109.973145" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0020" x="0" y="228.744141" width="240.014648" height="135.566895" frameX="-380.023193" frameY="-88.77832" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0021" x="240.014648" y="228.744141" width="359.221924" height="108.373535" frameX="-256.815674" frameY="-119.570801" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0022" x="599.236572" y="228.744141" width="572.434937" height="115.571777" frameX="-46.002808" frameY="-109.17334" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0023" x="1171.671509" y="228.744141" width="601.236694" height="107.973633" frameX="0" frameY="-114.771973" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0024" x="1772.908203" y="228.744141" width="603.236816" height="105.174316" frameX="0" frameY="-114.771973" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0025" x="1772.908203" y="228.744141" width="603.236816" height="105.174316" frameX="0" frameY="-114.771973" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0026" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0027" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0028" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0029" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0030" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0031" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0032" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0033" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0034" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0035" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0036" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0037" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0038" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail spindash0039" x="2376.14502" y="228.744141" width="0" height="0" frameX="-724.444214" frameY="-186.754395" frameWidth="620.037842" frameHeight="229.543945" />
+	<SubTexture name="Tail_Sad NOTE DOWN0000" x="2376.14502" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0001" x="2376.14502" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0002" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0003" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0004" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0005" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0006" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0007" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0008" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0009" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0010" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0011" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0012" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0013" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0014" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0015" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0016" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0017" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0018" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0019" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0020" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0021" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0022" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0023" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0024" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0025" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0026" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0027" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0028" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0029" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0030" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0031" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0032" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0033" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE DOWN0034" x="2618.15979" y="228.744141" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_Sad NOTE LEFT0000" x="2860.174561" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0001" x="2860.174561" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0002" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0003" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0004" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0005" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0006" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0007" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0008" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0009" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0010" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0011" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0012" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0013" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0014" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0015" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0016" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0017" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0018" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0019" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0020" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0021" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0022" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0023" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0024" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0025" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0026" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0027" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0028" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0029" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0030" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0031" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0032" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0033" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE LEFT0034" x="3050.186157" y="228.744141" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0000" x="0" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0001" x="0" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0002" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0003" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0004" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0005" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0006" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0007" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0008" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0009" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0010" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0011" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0012" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0013" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0014" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0015" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0016" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0017" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0018" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0019" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0020" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0021" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0022" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0023" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0024" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0025" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0026" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0027" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0028" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0029" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0030" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0031" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0032" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0033" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE RIGHT0034" x="203.612427" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0000" x="407.224854" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0001" x="407.224854" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0002" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0003" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0004" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0005" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0006" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0007" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0008" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0009" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0010" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0011" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0012" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0013" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0014" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0015" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0016" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0017" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0018" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0019" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0020" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0021" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0022" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0023" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0024" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0025" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0026" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0027" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0028" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0029" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0030" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0031" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0032" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0033" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0034" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad NOTE UP0035" x="596.436401" y="451.089844" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0000" x="785.647949" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0001" x="785.647949" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0002" x="989.260376" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0003" x="1192.872803" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0004" x="1396.485229" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0005" x="1396.485229" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0006" x="1600.097656" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0007" x="1600.097656" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0008" x="1803.710083" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0009" x="2007.32251" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0010" x="2007.32251" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0011" x="2007.32251" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0012" x="2210.934937" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0013" x="2210.934937" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0014" x="2210.934937" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0015" x="2414.547363" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0016" x="2414.547363" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_Sad idle 0017" x="2414.547363" y="451.089844" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE DOWN0000" x="2618.15979" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0001" x="2618.15979" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0002" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0003" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0004" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0005" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0006" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0007" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0008" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0009" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0010" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0011" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0012" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0013" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0014" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0015" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0016" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0017" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0018" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0019" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0020" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0021" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0022" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0023" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0024" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0025" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0026" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0027" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0028" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0029" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0030" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0031" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0032" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0033" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE DOWN0034" x="2860.174561" y="451.089844" width="242.014771" height="196.352051" />
+	<SubTexture name="Tail_neutral NOTE LEFT0000" x="0" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0001" x="0" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0002" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0003" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0004" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0005" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0006" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0007" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0008" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0009" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0010" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0011" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0012" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0013" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0014" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0015" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0016" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0017" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0018" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0019" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0020" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0021" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0022" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0023" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0024" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0025" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0026" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0027" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0028" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0029" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0030" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0031" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0032" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0033" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE LEFT0034" x="190.011597" y="683.833008" width="190.011597" height="222.345703" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0000" x="380.023193" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0001" x="380.023193" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0002" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0003" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0004" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0005" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0006" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0007" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0008" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0009" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0010" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0011" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0012" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0013" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0014" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0015" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0016" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0017" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0018" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0019" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0020" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0021" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0022" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0023" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0024" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0025" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0026" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0027" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0028" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0029" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0030" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0031" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0032" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0033" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE RIGHT0034" x="583.63562" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0000" x="787.248047" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0001" x="787.248047" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0002" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0003" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0004" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0005" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0006" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0007" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0008" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0009" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0010" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0011" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0012" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0013" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0014" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0015" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0016" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0017" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0018" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0019" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0020" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0021" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0022" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0023" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0024" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0025" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0026" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0027" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0028" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0029" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0030" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0031" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0032" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0033" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0034" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral NOTE UP0035" x="976.459595" y="683.833008" width="189.211548" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0000" x="1165.671143" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0001" x="1165.671143" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0002" x="1369.283569" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0003" x="1572.895996" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0004" x="1776.508423" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0005" x="1776.508423" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0006" x="1980.12085" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0007" x="1980.12085" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0008" x="2183.733276" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0009" x="2387.345703" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0010" x="2387.345703" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0011" x="2387.345703" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0012" x="2590.95813" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0013" x="2590.95813" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0014" x="2590.95813" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0015" x="2794.570557" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0016" x="2794.570557" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tail_neutral idle 0017" x="2794.570557" y="683.833008" width="203.612427" height="232.743164" />
+	<SubTexture name="Tails Fly0000" x="0" y="916.576172" width="289.217651" height="195.552246" frameX="0" frameY="-43.589355" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0001" x="0" y="916.576172" width="289.217651" height="195.552246" frameX="0" frameY="-43.589355" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0002" x="289.217651" y="916.576172" width="212.012939" height="193.552734" frameX="-164.410034" frameY="-12.796875" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0003" x="501.230591" y="916.576172" width="215.213135" height="190.353516" frameX="-161.209839" frameY="-15.996094" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0004" x="716.443726" y="916.576172" width="242.414795" height="204.350098" frameX="-176.010742" frameY="-7.198242" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0005" x="716.443726" y="916.576172" width="242.414795" height="204.350098" frameX="-176.010742" frameY="-7.198242" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0006" x="958.858521" y="916.576172" width="239.2146" height="217.546875" frameX="-180.811035" frameY="0" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0007" x="1198.07312" y="916.576172" width="242.814819" height="214.747559" frameX="-177.210815" frameY="-2.799316" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0008" x="1440.887939" y="916.576172" width="228.41394" height="209.94873" frameX="-166.010132" frameY="-24.793945" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0009" x="1440.887939" y="916.576172" width="228.41394" height="209.94873" frameX="-166.010132" frameY="-24.793945" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0010" x="1669.30188" y="916.576172" width="230.414062" height="211.54834" frameX="-166.010132" frameY="-25.193848" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0011" x="1899.715942" y="916.576172" width="234.414307" height="207.149414" frameX="-162.009888" frameY="-29.992676" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0012" x="2134.130249" y="916.576172" width="233.614258" height="209.548828" frameX="-162.809937" frameY="-27.593262" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0013" x="2367.744507" y="916.576172" width="233.214233" height="208.749023" frameX="-162.809937" frameY="-28.393066" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0014" x="2600.95874" y="916.576172" width="230.014038" height="211.148438" frameX="-166.010132" frameY="-25.993652" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0015" x="2830.972778" y="916.576172" width="234.414307" height="205.549805" frameX="-162.009888" frameY="-30.79248" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0016" x="0" y="1134.123047" width="233.614258" height="208.349121" frameX="-162.809937" frameY="-27.993164" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0017" x="233.614258" y="1134.123047" width="233.614258" height="209.548828" frameX="-162.809937" frameY="-27.593262" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0018" x="467.228516" y="1134.123047" width="230.414062" height="211.948242" frameX="-166.010132" frameY="-25.193848" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0019" x="697.642578" y="1134.123047" width="234.414307" height="206.349609" frameX="-162.009888" frameY="-30.392578" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0020" x="932.056885" y="1134.123047" width="233.614258" height="209.148926" frameX="-162.809937" frameY="-27.593262" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0021" x="1165.671143" y="1134.123047" width="233.614258" height="209.548828" frameX="-162.809937" frameY="-27.593262" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0022" x="1399.2854" y="1134.123047" width="230.414062" height="211.948242" frameX="-166.010132" frameY="-25.193848" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0023" x="1629.699463" y="1134.123047" width="233.614258" height="205.949707" frameX="-162.009888" frameY="-30.392578" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0024" x="1863.313721" y="1134.123047" width="232.814209" height="208.749023" frameX="-162.809937" frameY="-27.593262" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0025" x="2096.12793" y="1134.123047" width="211.212891" height="208.349121" frameX="-154.409424" frameY="-7.598145" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0026" x="2307.34082" y="1134.123047" width="214.013062" height="202.750488" frameX="-151.609253" frameY="-13.196777" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0027" x="2521.353882" y="1134.123047" width="210.812866" height="210.348633" frameX="-154.409424" frameY="-4.398926" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0028" x="2732.166748" y="1134.123047" width="209.212769" height="212.348145" frameX="-156.009521" frameY="-2.399414" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0029" x="2941.379517" y="1134.123047" width="190.811646" height="239.541504" frameX="-178.410889" frameY="-12.796875" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0030" x="2941.379517" y="1134.123047" width="190.811646" height="239.541504" frameX="-178.410889" frameY="-12.796875" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0031" x="0" y="1373.664551" width="176.410767" height="231.943359" frameX="-192.411743" frameY="-43.189453" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0032" x="176.410767" y="1373.664551" width="186.811401" height="217.946777" frameX="-192.811768" frameY="-117.571289" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0033" x="176.410767" y="1373.664551" width="186.811401" height="217.946777" frameX="-192.811768" frameY="-117.571289" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0034" x="363.222168" y="1373.664551" width="199.612183" height="220.346191" frameX="-181.611084" frameY="-115.171875" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0035" x="363.222168" y="1373.664551" width="199.612183" height="220.346191" frameX="-181.611084" frameY="-115.171875" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0036" x="562.834351" y="1373.664551" width="201.21228" height="203.550293" frameX="-171.210449" frameY="-130.368164" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0037" x="764.046631" y="1373.664551" width="199.212158" height="203.550293" frameX="-173.210571" frameY="-130.368164" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0038" x="963.258789" y="1373.664551" width="186.011353" height="220.346191" frameX="-173.210571" frameY="-113.572266" frameWidth="420.025635" frameHeight="335.518066" />
+	<SubTexture name="Tails Fly0039" x="1149.270142" y="1373.664551" width="188.011475" height="220.346191" frameX="-171.210449" frameY="-113.572266" frameWidth="420.025635" frameHeight="335.518066" />
+</TextureAtlas>

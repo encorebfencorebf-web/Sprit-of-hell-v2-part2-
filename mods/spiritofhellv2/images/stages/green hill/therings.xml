@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="therings.png" width="285" height="274">
+	<SubTexture name="aring0000" x="1" y="1" width="205" height="88" frameX="-0" frameY="-0" frameWidth="205" frameHeight="88"/>
+	<SubTexture name="aring0001" x="1" y="1" width="205" height="88" frameX="-0" frameY="-0" frameWidth="205" frameHeight="88"/>
+	<SubTexture name="aring0002" x="1" y="92" width="191" height="89" frameX="-0" frameY="-0" frameWidth="191" frameHeight="89"/>
+	<SubTexture name="aring0003" x="1" y="92" width="191" height="89" frameX="-0" frameY="-0" frameWidth="191" frameHeight="89"/>
+	<SubTexture name="aring0004" x="195" y="92" width="89" height="169" rotated="true" frameX="-0" frameY="-0" frameWidth="169" frameHeight="89"/>
+	<SubTexture name="aring0005" x="195" y="92" width="89" height="169" rotated="true" frameX="-0" frameY="-0" frameWidth="169" frameHeight="89"/>
+	<SubTexture name="aring0006" x="1" y="184" width="191" height="89" frameX="-0" frameY="-0" frameWidth="191" frameHeight="89"/>
+	<SubTexture name="aring0007" x="1" y="184" width="191" height="89" frameX="-0" frameY="-0" frameWidth="191" frameHeight="89"/>
+	<SubTexture name="aring0008" x="1" y="1" width="205" height="88" frameX="-0" frameY="-0" frameWidth="205" frameHeight="88"/>
+	<SubTexture name="aring0009" x="1" y="1" width="205" height="88" frameX="-0" frameY="-0" frameWidth="205" frameHeight="88"/>
+	<SubTexture name="aring0010" x="1" y="1" width="205" height="88" frameX="-0" frameY="-0" frameWidth="205" frameHeight="88"/>
+	<SubTexture name="aring0011" x="1" y="1" width="205" height="88" frameX="-0" frameY="-0" frameWidth="205" frameHeight="88"/>
+	<SubTexture name="aring0012" x="1" y="92" width="191" height="89" frameX="-0" frameY="-0" frameWidth="191" frameHeight="89"/>
+	<SubTexture name="aring0013" x="1" y="92" width="191" height="89" frameX="-0" frameY="-0" frameWidth="191" frameHeight="89"/>
+	<SubTexture name="aring0014" x="195" y="92" width="89" height="169" rotated="true" frameX="-0" frameY="-0" frameWidth="169" frameHeight="89"/>
+	<SubTexture name="aring0015" x="195" y="92" width="89" height="169" rotated="true" frameX="-0" frameY="-0" frameWidth="169" frameHeight="89"/>
+	<SubTexture name="aring0016" x="1" y="184" width="191" height="89" frameX="-0" frameY="-0" frameWidth="191" frameHeight="89"/>
+	<SubTexture name="aring0017" x="1" y="184" width="191" height="89" frameX="-0" frameY="-0" frameWidth="191" frameHeight="89"/>
+	<SubTexture name="aring0018" x="1" y="1" width="205" height="88" frameX="-0" frameY="-0" frameWidth="205" frameHeight="88"/>
+	<SubTexture name="aring0019" x="1" y="1" width="205" height="88" frameX="-0" frameY="-0" frameWidth="205" frameHeight="88"/>
+</TextureAtlas>

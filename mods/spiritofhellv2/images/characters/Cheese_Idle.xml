@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Cheese_Idle.png">
+	<!-- Created with Adobe Animate version 24.0.7.61 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Cheeseidle instance 10000" x="0" y="0" width="222" height="294" frameX="0" frameY="-4" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10001" x="0" y="0" width="222" height="294" frameX="0" frameY="-4" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10002" x="222" y="0" width="222" height="291" frameX="0" frameY="-5" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10003" x="222" y="0" width="222" height="291" frameX="0" frameY="-5" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10004" x="444" y="0" width="219" height="291" frameX="-1" frameY="-3" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10005" x="444" y="0" width="219" height="291" frameX="-1" frameY="-3" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10006" x="663" y="0" width="218" height="288" frameX="-2" frameY="-2" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10007" x="663" y="0" width="218" height="288" frameX="-2" frameY="-2" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10008" x="0" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10009" x="0" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10010" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10011" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10012" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10013" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10014" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10015" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10016" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10017" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+	<SubTexture name="Cheeseidle instance 10018" x="217" y="294" width="217" height="288" frameX="-3" frameY="0" frameWidth="222" frameHeight="298"/>
+</TextureAtlas>

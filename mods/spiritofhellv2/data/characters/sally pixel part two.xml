@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="1450" sprite="Sally_Pixel" scale="8" antialiasing="false" flipX="true" camx="-2850" camy="50" icon="sally" color="#E65900" holdTime="6.1">
+	<anim name="idle" anim="Sally Pixel Idle" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singDOWN" anim="Sally Pixel down" x="1" y="1" fps="10" loop="false"/>
+	<anim name="singRIGHT" anim="Sally Pixel Left" x="0" y="1" fps="10" loop="false"/>
+	<anim name="singLEFT" anim="Sally Pixel right" x="2" y="-1" fps="10" loop="false"/>
+	<anim name="singUP" anim="Sally Pixel up" x="-1" y="-3" fps="10" loop="false"/>
+</character>

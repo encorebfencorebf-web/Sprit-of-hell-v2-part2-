@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Majin_sprites_PHASE_1" icon="majin" color="#0000C2" holdTime="6.1">
+	<anim name="idle" anim="IDLE" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="DOWN" x="-33" y="-101" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="LEFT" x="37" y="5" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="RIGHT" x="45" y="15" fps="24" loop="false"/>
+	<anim name="singUP" anim="UP" x="-33" y="107" fps="24" loop="false"/>
+</character>

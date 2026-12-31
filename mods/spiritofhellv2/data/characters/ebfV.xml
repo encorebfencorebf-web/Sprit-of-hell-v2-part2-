@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character y="169.23" x="138.89" sprite="bfv" scale="1.250114" flipX="true" isPlayer="true" icon="ebf" color="#3DA9EE" holdTime="6.1">
+	<anim name="idle" anim="idle0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down0" x="10" y="-37.59" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left0" x="45.2" y="-8.8" fps="24" loop="false"/>
+	<anim name="singUP" anim="up0" x="-4.4" y="18" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right0" x="-14" y="-4" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="miss down0" x="36" y="-33.99" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="miss left0" x="48" y="-4" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="miss right0" x="-18" y="-6" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="miss up0" x="-0.8" y="25.99" fps="24" loop="false"/>
+	<anim name="Confirm Dead Bf" anim="Confirm Dead Bf0" x="8.4" y="6" fps="24" loop="false"/>
+	<anim name="Dead Bf" anim="Dead Bf0" x="8" y="3.2" fps="24" loop="false"/>
+</character>

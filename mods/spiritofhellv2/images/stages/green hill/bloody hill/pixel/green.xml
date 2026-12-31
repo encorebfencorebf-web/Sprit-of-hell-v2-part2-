@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="green.png">
+<SubTexture name="green lol0000" x="0" y="0" width="252" height="175" frameX="0" frameY="0" frameWidth="252" frameHeight="175" />
+<SubTexture name="green lol0001" x="252" y="0" width="252" height="175" frameX="0" frameY="0" frameWidth="252" frameHeight="175" />
+<SubTexture name="green lol0002" x="0" y="175" width="252" height="175" frameX="0" frameY="0" frameWidth="252" frameHeight="175" />
+<SubTexture name="green lol0003" x="252" y="175" width="252" height="175" frameX="0" frameY="0" frameWidth="252" frameHeight="175" />
+</TextureAtlas>

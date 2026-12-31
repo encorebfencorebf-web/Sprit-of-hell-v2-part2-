@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="472.29" y="105.89" sprite="Exetior_Assets" scale="1.999878" icon="exetior" color="#0A0B48" holdTime="6.1">
+	<anim name="idle" anim="idle instance " x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down instance" x="58" y="-20.8" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left instance" x="187.21" y="39.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right instance" x="-14" y="-8" fps="24" loop="false"/>
+	<anim name="singUP" anim="up instance" x="64.4" y="45.2" fps="24" loop="false"/>
+	<anim name="laugh" anim="Laugh instance" x="-22.8" y="-15.6" fps="40" loop="true"/>
+</character>

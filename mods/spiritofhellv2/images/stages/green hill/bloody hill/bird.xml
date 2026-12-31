@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="bird.png" width="450" height="385">
+	<SubTexture name="Occurrence bird 10000" x="134" y="248" width="101" height="103" frameX="-0" frameY="-0" frameWidth="101" frameHeight="103"/>
+	<SubTexture name="Occurrence bird 10001" x="134" y="248" width="101" height="103" frameX="-0" frameY="-0" frameWidth="101" frameHeight="103"/>
+	<SubTexture name="Occurrence bird 10002" x="124" y="1" width="103" height="110" rotated="true" frameX="-0" frameY="-0" frameWidth="110" frameHeight="103"/>
+	<SubTexture name="Occurrence bird 10003" x="124" y="1" width="103" height="110" rotated="true" frameX="-0" frameY="-0" frameWidth="110" frameHeight="103"/>
+	<SubTexture name="Occurrence bird 10004" x="1" y="300" width="121" height="84" frameX="-0" frameY="-0" frameWidth="121" frameHeight="84"/>
+	<SubTexture name="Occurrence bird 10005" x="1" y="300" width="121" height="84" frameX="-0" frameY="-0" frameWidth="121" frameHeight="84"/>
+	<SubTexture name="Occurrence bird 10006" x="1" y="1" width="120" height="125" frameX="-0" frameY="-0" frameWidth="120" frameHeight="125"/>
+	<SubTexture name="Occurrence bird 10007" x="1" y="1" width="120" height="125" frameX="-0" frameY="-0" frameWidth="120" frameHeight="125"/>
+	<SubTexture name="Occurrence bird 10008" x="230" y="1" width="131" height="78" frameX="-0" frameY="-0" frameWidth="131" frameHeight="78"/>
+	<SubTexture name="Occurrence bird 10009" x="230" y="1" width="131" height="78" frameX="-0" frameY="-0" frameWidth="131" frameHeight="78"/>
+	<SubTexture name="Occurrence bird 10010" x="220" y="114" width="81" height="130" rotated="true" frameX="-0" frameY="-0" frameWidth="130" frameHeight="81"/>
+	<SubTexture name="Occurrence bird 10011" x="220" y="114" width="81" height="130" rotated="true" frameX="-0" frameY="-0" frameWidth="130" frameHeight="81"/>
+	<SubTexture name="Occurrence bird 10012" x="1" y="129" width="131" height="83" frameX="-0" frameY="-0" frameWidth="131" frameHeight="83"/>
+	<SubTexture name="Occurrence bird 10013" x="1" y="129" width="131" height="83" frameX="-0" frameY="-0" frameWidth="131" frameHeight="83"/>
+	<SubTexture name="Occurrence bird 10014" x="1" y="129" width="131" height="83" frameX="-0" frameY="-0" frameWidth="131" frameHeight="83"/>
+	<SubTexture name="Occurrence bird 10015" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10016" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10017" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10018" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10019" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10020" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10021" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10022" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10023" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10024" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10025" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10026" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10027" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10028" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10029" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10030" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10031" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10032" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10033" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10034" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10035" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10036" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10037" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10038" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10039" x="1" y="215" width="130" height="82" frameX="-0" frameY="-0" frameWidth="130" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10040" x="135" y="114" width="82" height="131" rotated="true" frameX="-0" frameY="-0" frameWidth="131" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10041" x="135" y="114" width="82" height="131" rotated="true" frameX="-0" frameY="-0" frameWidth="131" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10042" x="135" y="114" width="82" height="131" rotated="true" frameX="-0" frameY="-0" frameWidth="131" frameHeight="82"/>
+	<SubTexture name="Occurrence bird 10043" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10044" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10045" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10046" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10047" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10048" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10049" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10050" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10051" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10052" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10053" x="304" y="82" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10054" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10055" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10056" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10057" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10058" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10059" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10060" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10061" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10062" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10063" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10064" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10065" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10066" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10067" x="238" y="247" width="132" height="76" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10068" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10069" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10070" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10071" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10072" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10073" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10074" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10075" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10076" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10077" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10078" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10079" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10080" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10081" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10082" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10083" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10084" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10085" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10086" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10087" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10088" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10089" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+	<SubTexture name="Occurrence bird 10090" x="373" y="217" width="76" height="132" rotated="true" frameX="-0" frameY="-0" frameWidth="132" frameHeight="76"/>
+</TextureAtlas>

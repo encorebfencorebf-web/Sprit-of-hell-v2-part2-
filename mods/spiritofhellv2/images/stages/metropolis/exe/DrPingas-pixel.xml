@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="DrPingas-pixel.png">
+<SubTexture name="DrPingas-pixel idle0000" x="0" y="0" width="44" height="52" frameX="-30" frameY="-18" frameWidth="103" frameHeight="81" />
+<SubTexture name="DrPingas-pixel idle0001" x="0" y="52" width="44" height="47" frameX="-30" frameY="-23" frameWidth="103" frameHeight="81" />
+<SubTexture name="DrPingas-pixel idle0002" x="88" y="0" width="44" height="49" frameX="-30" frameY="-21" frameWidth="103" frameHeight="81" />
+<SubTexture name="DrPingas-pixel idle0003" x="44" y="0" width="44" height="51" frameX="-30" frameY="-19" frameWidth="103" frameHeight="81" />
+<SubTexture name="DrPingas-pixel idle0004" x="0" y="0" width="44" height="52" frameX="-30" frameY="-18" frameWidth="103" frameHeight="81" />
+</TextureAtlas>

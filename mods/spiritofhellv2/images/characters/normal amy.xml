@@ -1,0 +1,344 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="normal amy.png">
+	
+	
+	<SubTexture name="Amy NOTE DOWN0000" x="0" y="0" width="231.214111" height="271.933594" frameX="-1.600098" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0001" x="0" y="0" width="231.214111" height="271.933594" frameX="-1.600098" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0002" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0003" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0004" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0005" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0006" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0007" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0008" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0009" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0010" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0011" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0012" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0013" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0014" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0015" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0016" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0017" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0018" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0019" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0020" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0021" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0022" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0023" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE DOWN0024" x="231.214111" y="0" width="231.214111" height="271.933594" frameX="0" frameY="0" frameWidth="232.814209" frameHeight="271.933594" />
+	<SubTexture name="Amy NOTE LEFT0000" x="462.428223" y="0" width="279.617065" height="292.328613" frameX="0" frameY="0" frameWidth="282.417236" frameHeight="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0001" x="462.428223" y="0" width="279.617065" height="292.328613" frameX="0" frameY="0" frameWidth="282.417236" frameHeight="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0002" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0003" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0004" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0005" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0006" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0007" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0008" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0009" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0010" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0011" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0012" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0013" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0014" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0015" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0016" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0017" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0018" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0019" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0020" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0021" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0022" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0023" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE LEFT0024" x="742.045288" y="0" width="282.417236" height="292.328613" />
+	<SubTexture name="Amy NOTE RIGHT0000" x="1024.462524" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0001" x="1024.462524" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0002" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0003" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0004" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0005" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0006" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0007" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0008" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0009" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0010" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0011" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0012" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0013" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0014" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0015" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0016" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0017" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0018" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0019" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0020" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0021" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0022" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0023" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE RIGHT0024" x="1271.277588" y="0" width="246.815063" height="291.528809" />
+	<SubTexture name="Amy NOTE UP0000" x="1518.092651" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0001" x="1518.092651" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0002" x="1759.707397" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0003" x="2001.322144" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0004" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0005" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0006" x="2484.551636" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0007" x="2726.166382" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0008" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0009" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0010" x="2484.551636" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0011" x="2726.166382" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0012" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0013" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0014" x="2484.551636" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0015" x="2726.166382" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0016" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0017" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0018" x="2484.551636" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0019" x="2726.166382" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0020" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0021" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0022" x="2484.551636" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0023" x="2726.166382" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy NOTE UP0024" x="2242.93689" y="0" width="241.614746" height="297.127441" />
+	<SubTexture name="Amy extra0000" x="2967.781128" y="0" width="236.414429" height="279.531738" frameX="-18.401123" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0001" x="0" y="297.127441" width="236.414429" height="279.531738" frameX="-18.401123" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0002" x="0" y="297.127441" width="236.414429" height="279.531738" frameX="-18.401123" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0003" x="236.414429" y="297.127441" width="186.411377" height="258.736816" frameX="-48.402954" frameY="-38.790527" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0004" x="236.414429" y="297.127441" width="186.411377" height="258.736816" frameX="-48.402954" frameY="-38.790527" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0005" x="422.825806" y="297.127441" width="199.612183" height="277.932129" frameX="-38.002319" frameY="-19.595215" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0006" x="422.825806" y="297.127441" width="199.612183" height="277.932129" frameX="-38.002319" frameY="-19.595215" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0007" x="622.437988" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0008" x="622.437988" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0009" x="827.250488" y="297.127441" width="205.212524" height="280.731445" frameX="-36.802246" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0010" x="827.250488" y="297.127441" width="205.212524" height="280.731445" frameX="-36.802246" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0011" x="1032.463013" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0012" x="1032.463013" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0013" x="827.250488" y="297.127441" width="205.212524" height="280.731445" frameX="-36.802246" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0014" x="827.250488" y="297.127441" width="205.212524" height="280.731445" frameX="-36.802246" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0015" x="1032.463013" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0016" x="1032.463013" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0017" x="827.250488" y="297.127441" width="205.212524" height="280.731445" frameX="-36.802246" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0018" x="827.250488" y="297.127441" width="205.212524" height="280.731445" frameX="-36.802246" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0019" x="1032.463013" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0020" x="1032.463013" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0021" x="827.250488" y="297.127441" width="205.212524" height="280.731445" frameX="-36.802246" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0022" x="827.250488" y="297.127441" width="205.212524" height="280.731445" frameX="-36.802246" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0023" x="1032.463013" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0024" x="1032.463013" y="297.127441" width="204.8125" height="280.331543" frameX="-37.202271" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0025" x="1237.275513" y="297.127441" width="203.612427" height="279.931641" frameX="-36.802246" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0026" x="1237.275513" y="297.127441" width="203.612427" height="279.931641" frameX="-36.802246" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0027" x="1237.275513" y="297.127441" width="203.612427" height="279.931641" frameX="-36.802246" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0028" x="1440.887939" y="297.127441" width="198.812134" height="278.332031" frameX="-38.802368" frameY="-19.195312" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0029" x="1440.887939" y="297.127441" width="198.812134" height="278.332031" frameX="-38.802368" frameY="-19.195312" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0030" x="1639.700073" y="297.127441" width="186.811401" height="281.131348" frameX="-50.003052" frameY="-15.996094" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0031" x="1639.700073" y="297.127441" width="186.811401" height="281.131348" frameX="-50.003052" frameY="-15.996094" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0032" x="1826.511475" y="297.127441" width="188.811523" height="280.731445" frameX="-48.00293" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0033" x="1826.511475" y="297.127441" width="188.811523" height="280.731445" frameX="-48.00293" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0034" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0035" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0036" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0037" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0038" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0039" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0040" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0041" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0042" x="2015.322998" y="297.127441" width="189.211548" height="280.731445" frameX="-48.402954" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0043" x="2204.534546" y="297.127441" width="186.411377" height="280.731445" frameX="-51.203125" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0044" x="2204.534546" y="297.127441" width="186.411377" height="280.731445" frameX="-51.203125" frameY="-16.395996" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0045" x="2390.945923" y="297.127441" width="177.210815" height="280.331543" frameX="-60.403687" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0046" x="2390.945923" y="297.127441" width="177.210815" height="280.331543" frameX="-60.403687" frameY="-16.795898" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0047" x="2568.156738" y="297.127441" width="237.614502" height="279.931641" frameX="0" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0048" x="2568.156738" y="297.127441" width="237.614502" height="279.931641" frameX="0" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0049" x="2805.77124" y="297.127441" width="231.614136" height="279.931641" frameX="-6.000366" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0050" x="2805.77124" y="297.127441" width="231.614136" height="279.931641" frameX="-6.000366" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0051" x="3037.385376" y="297.127441" width="220.413452" height="279.931641" frameX="-17.20105" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0052" x="0" y="578.258789" width="200.012207" height="279.931641" frameX="-36.802246" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0053" x="0" y="578.258789" width="200.012207" height="279.931641" frameX="-36.802246" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0054" x="200.012207" y="578.258789" width="201.612305" height="279.931641" frameX="-36.002197" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0055" x="200.012207" y="578.258789" width="201.612305" height="279.931641" frameX="-36.002197" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0056" x="401.624512" y="578.258789" width="200.412231" height="279.531738" frameX="-37.202271" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0057" x="401.624512" y="578.258789" width="200.412231" height="279.531738" frameX="-37.202271" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0058" x="401.624512" y="578.258789" width="200.412231" height="279.531738" frameX="-37.202271" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0059" x="602.036743" y="578.258789" width="200.012207" height="279.531738" frameX="-37.602295" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0060" x="602.036743" y="578.258789" width="200.012207" height="279.531738" frameX="-37.602295" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0061" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0062" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0063" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0064" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0065" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0066" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0067" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0068" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0069" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0070" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0071" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0072" x="802.04895" y="578.258789" width="200.012207" height="279.931641" frameX="-37.602295" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0073" x="1002.061157" y="578.258789" width="199.212158" height="279.931641" frameX="-38.402344" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0074" x="1002.061157" y="578.258789" width="199.212158" height="279.931641" frameX="-38.402344" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0075" x="1201.273315" y="578.258789" width="192.011719" height="279.931641" frameX="-45.602783" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0076" x="1201.273315" y="578.258789" width="192.011719" height="279.931641" frameX="-45.602783" frameY="-17.195801" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0077" x="1393.285034" y="578.258789" width="146.80896" height="279.531738" frameX="-62.003784" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0078" x="1393.285034" y="578.258789" width="146.80896" height="279.531738" frameX="-62.003784" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0079" x="1540.093994" y="578.258789" width="147.609009" height="279.131836" frameX="-61.60376" frameY="-17.995605" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0080" x="1540.093994" y="578.258789" width="147.609009" height="279.131836" frameX="-61.60376" frameY="-17.995605" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0081" x="1687.703003" y="578.258789" width="147.609009" height="279.531738" frameX="-61.60376" frameY="-17.595703" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0082" x="1835.312012" y="578.258789" width="135.208252" height="278.332031" frameX="-61.203735" frameY="-19.195312" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0083" x="1970.520264" y="578.258789" width="134.408203" height="281.53125" frameX="-58.403564" frameY="-15.996094" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0084" x="2104.928467" y="578.258789" width="136.008301" height="291.128906" frameX="-49.603027" frameY="-5.598633" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0085" x="2104.928467" y="578.258789" width="136.008301" height="291.128906" frameX="-49.603027" frameY="-5.598633" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0086" x="2240.936768" y="578.258789" width="136.008301" height="291.128906" frameX="-50.003052" frameY="-5.598633" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0087" x="2240.936768" y="578.258789" width="136.008301" height="291.128906" frameX="-50.003052" frameY="-5.598633" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0088" x="2240.936768" y="578.258789" width="136.008301" height="291.128906" frameX="-50.003052" frameY="-5.598633" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0089" x="2376.945068" y="578.258789" width="137.208374" height="296.727539" frameX="-49.603027" frameY="0" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy extra0090" x="2376.945068" y="578.258789" width="137.208374" height="296.727539" frameX="-49.603027" frameY="0" frameWidth="254.815552" frameHeight="297.527344" />
+	<SubTexture name="Amy idle0000" x="2514.153442" y="578.258789" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0001" x="2514.153442" y="578.258789" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0002" x="2769.769043" y="578.258789" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0003" x="2769.769043" y="578.258789" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0004" x="0" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0005" x="0" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0006" x="255.615601" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0007" x="255.615601" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0008" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0009" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0010" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0011" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0012" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0013" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0014" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0015" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0016" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy idle0017" x="511.231201" y="875.786133" width="255.615601" height="297.527344" />
+	<SubTexture name="Amy sad NOTE DOWN0000" x="766.846802" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0001" x="766.846802" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0002" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0003" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0004" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0005" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0006" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0007" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0008" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0009" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0010" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0011" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0012" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0013" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0014" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0015" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0016" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0017" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0018" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0019" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0020" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0021" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0022" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0023" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0024" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0025" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0026" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0027" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0028" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE DOWN0029" x="937.657227" y="875.786133" width="170.810425" height="264.335449" />
+	<SubTexture name="Amy sad NOTE LEFT0000" x="1108.467651" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0001" x="1108.467651" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0002" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0003" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0004" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0005" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0006" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0007" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0008" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0009" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0010" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0011" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0012" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0013" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0014" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0015" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0016" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0017" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0018" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0019" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0020" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0021" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0022" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0023" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0024" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE LEFT0025" x="1268.077393" y="875.786133" width="159.609741" height="288.32959" />
+	<SubTexture name="Amy sad NOTE RIGHT0000" x="1427.687134" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0001" x="1427.687134" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0002" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0003" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0004" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0005" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0006" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0007" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0008" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0009" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0010" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0011" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0012" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0013" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0014" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0015" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0016" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0017" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0018" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0019" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0020" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0021" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0022" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0023" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0024" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0025" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0026" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0027" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0028" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE RIGHT0029" x="1598.497559" y="875.786133" width="170.810425" height="287.929688" />
+	<SubTexture name="Amy sad NOTE UP0000" x="1769.307983" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0001" x="1769.307983" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0002" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0003" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0004" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0005" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0006" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0007" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0008" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0009" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0010" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0011" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0012" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0013" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0014" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0015" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0016" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0017" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0018" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0019" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0020" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0021" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0022" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0023" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0024" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0025" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0026" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0027" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0028" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad NOTE UP0029" x="1929.317749" y="875.786133" width="160.009766" height="300.32666" />
+	<SubTexture name="Amy sad idle0000" x="2089.327515" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0001" x="2089.327515" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0002" x="2244.136963" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0003" x="2244.136963" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0004" x="2398.946411" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0005" x="2398.946411" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0006" x="2553.755859" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0007" x="2553.755859" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0008" x="2708.565308" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0009" x="2708.565308" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0010" x="2708.565308" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0011" x="2708.565308" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0012" x="2708.565308" y="875.786133" width="154.809448" height="291.928711" />
+	<SubTexture name="Amy sad idle0013" x="2708.565308" y="875.786133" width="154.809448" height="291.928711" />
+</TextureAtlas>

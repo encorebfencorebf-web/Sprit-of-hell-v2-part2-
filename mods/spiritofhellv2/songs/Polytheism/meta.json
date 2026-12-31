@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "Icon",
+	"difficulties": [
+		"",
+		"hard"
+	],
+	"parsedColor": -1,
+	"color": "#FFFFFF",
+	"name": "Polytheism",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Polytheism",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 215
+}

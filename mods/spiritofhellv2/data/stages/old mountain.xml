@@ -1,0 +1,20 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/mountain/old/" zoom="0.7">
+	<gf/>
+	<combo/>
+	<sprite x="759" scrolly="0.5" sprite="mountain bg" y="780.5" scale="8.752137" name="mountain bg" scrollx="0.5"/>
+	<sprite scrolly="0.6" x="-218" y="-1472" sprite="mountain behind sky" scale="6.997439" scrollx="0.6" name="mountain behind sky"/>
+	<sprite x="-1053.5" scrolly="0.75" sprite="mountain water" y="394" scale="8.677118" name="mountain water" scrollx="0.75"/>
+	<sprite x="641" scrolly="0.9" sprite="mountain mountain" y="623" scale="8.671826" name="mountain mountain" scrollx="0.9"/>
+	<sprite x="698" sprite="mountain ground" y="2110" scale="8.671826" name="mountain ground"/>
+	<bf x="852" camxoffset="-210" y="140" camyoffset="-570" scale="3.5"/>
+	<dad camxoffset="500" x="-3304" camyoffset="-200" y="308" scale="3"/>
+	<solid x="-6866" y="-4774" width="13000" height="13000" color="#000000" name="black">
+		
+		
+		<property type="float" value="1" name="alpha"/>
+		
+		
+	
+	</solid>
+</stage>

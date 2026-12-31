@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="tails.png" width="2464" height="1839">
+	<SubTexture name="tails0000" x="1642.5" y="907.5" width="393.5" height="462.5" frameX="-5.5" frameY="-0.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0001" x="2036" y="907.5" width="393.5" height="462.5" frameX="-5.5" frameY="-0.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0002" x="1644.5" y="1370" width="399" height="469" frameX="-5.5" frameY="-0.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0003" x="2043.5" y="1370" width="399" height="469" frameX="-5.5" frameY="-0.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0004" x="401.5" y="1366" width="422" height="466.5" frameX="-5.5" frameY="-0.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0005" x="823.5" y="1368.5" width="422" height="466.5" frameX="-5.5" frameY="-0.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0006" x="1245.5" y="1370" width="399" height="467" frameX="-3.5" frameY="-0" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0007" x="0" y="1362" width="401.5" height="465" frameX="-0.5" frameY="-2" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0008" x="1210" y="907.5" width="432.5" height="461" frameX="-0.5" frameY="-2" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0009" x="777" y="906" width="433" height="460" frameX="-0" frameY="-3" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0010" x="1592" y="0" width="436" height="453.5" frameX="-0" frameY="-3" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0011" x="2028" y="0" width="436" height="453.5" frameX="-0" frameY="-3" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0012" x="755" y="0" width="418.5" height="452" frameX="-0" frameY="-3" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0013" x="1173.5" y="0" width="418.5" height="452" frameX="-0" frameY="-3" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0014" x="0" y="447.5" width="376" height="453.5" frameX="-0" frameY="-3" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0015" x="376" y="448.5" width="376" height="453.5" frameX="-0" frameY="-3" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0016" x="377" y="0" width="378" height="448.5" frameX="-0.5" frameY="-2.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0017" x="0" y="0" width="377" height="447.5" frameX="-1.5" frameY="-4" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0018" x="752" y="452" width="386" height="454" frameX="-1" frameY="-4.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0019" x="393" y="906" width="384" height="456" frameX="-3.5" frameY="-1.5" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0020" x="1138" y="452" width="391.5" height="454" frameX="-5" frameY="-1" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0021" x="1529.5" y="453.5" width="391.5" height="454" frameX="-5" frameY="-1" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0022" x="1921" y="453.5" width="393" height="454" frameX="-5" frameY="-1" frameWidth="436" frameHeight="469.5"/>
+	<SubTexture name="tails0023" x="0" y="902" width="393" height="454" frameX="-5" frameY="-1" frameWidth="436" frameHeight="469.5"/>
+</TextureAtlas>

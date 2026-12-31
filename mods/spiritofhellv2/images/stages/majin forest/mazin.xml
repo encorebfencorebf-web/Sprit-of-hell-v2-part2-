@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="mazin.png">
+<SubTexture name="mazin cookagain0000" x="0" y="0" width="500" height="530" frameX="0" frameY="0" frameWidth="500" frameHeight="530" />
+<SubTexture name="mazin cookagain0001" x="500" y="0" width="500" height="530" frameX="0" frameY="0" frameWidth="500" frameHeight="530" />
+<SubTexture name="mazin cookagain0002" x="0" y="0" width="500" height="530" frameX="0" frameY="0" frameWidth="500" frameHeight="530" />
+<SubTexture name="mazin cookagain0003" x="1000" y="0" width="500" height="530" frameX="0" frameY="0" frameWidth="500" frameHeight="530" />
+</TextureAtlas>

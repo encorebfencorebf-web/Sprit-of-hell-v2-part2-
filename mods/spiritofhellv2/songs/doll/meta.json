@@ -1,0 +1,17 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 175,
+	"difficulties": [
+		"normal",
+		"hard"
+	],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "doll",
+	"icon": "execun",
+	"name": "doll",
+	"color": "#FFFFFF"
+}

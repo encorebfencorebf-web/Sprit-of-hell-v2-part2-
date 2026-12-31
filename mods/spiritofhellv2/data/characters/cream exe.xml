@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-800.51" y="-66.38" sprite="creamexe" scale="3.750343" icon="creamexe" color="#5B0080" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="75.2" y="-70.38" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="239.21" y="102.77" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="330.02" y="143.96" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="26.4" y="2.4" fps="24" loop="false"/>
+</character>

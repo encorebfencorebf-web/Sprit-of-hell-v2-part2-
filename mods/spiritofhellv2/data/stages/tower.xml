@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/freedom tower/" zoom="0.35">
+	<gf alpha="0"/>
+	<combo/>
+	<bf x="1047" camxoffset="-250" flip="false" y="192" camyoffset="-125" scale="2.8"/>
+	<dad x="-780" camxoffset="-150" y="-137" camyoffset="100" scale="2.5"/>
+</stage>

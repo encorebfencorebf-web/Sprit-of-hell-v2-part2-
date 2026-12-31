@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/sewer/" zoom="0.22">
+	<combo/>
+	<sprite scrolly="0.7" x="-1442" y="-288" sprite="background" scale="2.8" scrollx="0.7" name="background"/>
+	<sprite scrolly="0.9" x="-1230" y="-270" sprite="stuff" scale="2.8" scrollx="0.9" name="stuff"/>
+	<sprite x="-1442" y="-289" sprite="forground" scale="2.8" name="forground"/>
+	<bf x="976" camxoffset="-850" y="402" camyoffset="-50"/>
+	<gf x="-1300" scale="2.5" y="388"/>
+	<dad camxoffset="-500" x="-1271" camyoffset="50" y="195" scale="3"/>
+</stage>

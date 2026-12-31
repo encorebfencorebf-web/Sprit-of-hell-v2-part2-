@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Sally_Pixel.png">
+<SubTexture name="Sally Pixel Idle0000" x="0" y="0" width="37" height="55" frameX="-38" frameY="-19" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel Idle0001" x="85" y="0" width="35" height="54" frameX="-38" frameY="-23" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel Idle0002" x="0" y="55" width="36" height="54" frameX="-38" frameY="-21" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel Idle0003" x="36" y="55" width="37" height="54" frameX="-38" frameY="-20" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel Idle0004" x="0" y="0" width="37" height="55" frameX="-38" frameY="-19" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel up0000" x="120" y="0" width="49" height="54" frameX="-42" frameY="-16" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel up0001" x="37" y="0" width="48" height="55" frameX="-44" frameY="-14" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel up0002" x="120" y="0" width="49" height="54" frameX="-42" frameY="-16" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel down0000" x="117" y="109" width="42" height="53" frameX="-28" frameY="-23" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel down0001" x="120" y="54" width="42" height="54" frameX="-28" frameY="-25" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel down0002" x="117" y="109" width="42" height="53" frameX="-28" frameY="-23" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel Left0000" x="73" y="55" width="35" height="54" frameX="-34" frameY="-21" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel Left0001" x="0" y="109" width="39" height="54" frameX="-27" frameY="-21" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel Left0002" x="73" y="55" width="35" height="54" frameX="-34" frameY="-21" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel right0000" x="39" y="109" width="38" height="54" frameX="-43" frameY="-20" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel right0001" x="77" y="109" width="40" height="54" frameX="-46" frameY="-20" frameWidth="101" frameHeight="89" />
+<SubTexture name="Sally Pixel right0002" x="39" y="109" width="38" height="54" frameX="-43" frameY="-20" frameWidth="101" frameHeight="89" />
+</TextureAtlas>

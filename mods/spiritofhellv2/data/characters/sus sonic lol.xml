@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="334.36" y="-305.65" sprite="susmaybesonic" scale="1.249858" icon="sonic1" color="#6F95EE" holdTime="6.1">
+	<anim name="idle" anim="susmaybesonic idle" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singDOWN" anim="susmaybesonic down" x="2" y="0.4" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="susmaybesonic left" x="26" y="-0.8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="susmaybesonic right" x="0" y="-1.2" fps="24" loop="false"/>
+	<anim name="singUP" anim="susmaybesonic up" x="-2.4" y="-2.4" fps="24" loop="false"/>
+</character>

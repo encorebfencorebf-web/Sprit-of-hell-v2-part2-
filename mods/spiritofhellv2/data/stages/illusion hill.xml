@@ -1,0 +1,101 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/" zoom="0.45">
+	<gf/>
+	<combo/>
+	<sprite scale="2.500039" scrolly="0.6" x="-479.5" y="-15" sprite="../stages/illusion hill p1/sky" scrollx="0.6" name="sky"/>
+	<sprite scrolly="0.8" x="-909" y="-433" sprite="../stages/illusion hill p1/mountain" scale="1.55" scrollx="0.8" name="mountain"/>
+	<sprite scrolly="0.9" x="-130.5" y="533.5" sprite="../stages/illusion hill p1/sohbg2" scale="4.000977" scrollx="0.9" name="sohbg2">
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<anim loop="true" x="0" anim="Occurrence water " fps="24" y="0" type="beat" name="idle"/>
+		
+		
+		
+		
+		
+	
+	
+	
+	
+	
+	</sprite>
+	<sprite x="-943" y="-212" sprite="../stages/illusion hill p1/ground" scale="1.55" name="ground"/>
+	<sprite scrolly="0.8" x="-603" y="-198.5" sprite="../stages/illusion hill p1/illusion hill p2/back" alpha="0" scale="2.873377" scrollx="0.8" name="mountainEx"/>
+	<sprite scrolly="0.9" x="-430.5" y="379" sprite="../stages/illusion hill p1/illusion hill p2/water" alpha="0" scale="2.875263" scrollx="0.9" name="waterEx"/>
+	<sprite x="-493.5" y="42.5" sprite="../stages/illusion hill p1/illusion hill p2/sohbg1" alpha="0" scale="2.875263" name="groundEx">
+		
+		
+		
+		
+		
+		
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="Occurence Front " type="beat" name="idle"/>
+		
+		
+		
+		
+	
+	
+	
+	
+	</sprite>
+	<sprite antialiasing="false" x="243" y="336" sprite="../stages/illusion hill p1/pixel/deadwaterxd" alpha="0" scale="16.5" name="deadwaterxd">
+		
+		
+		
+		
+		
+		
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="death" type="beat" name="idle"/>
+		
+		
+		
+		
+	
+	
+	
+	
+	</sprite>
+	<sprite antialiasing="false" x="250" y="114" sprite="../stages/illusion hill p1/pixel/deadfloor" alpha="0" scale="16.5" name="deadfloor"/>
+	<sprite x="-840" y="-588" sprite="illusion hill p1/bgg" alpha="0" scale="1.8" name="bgg"/>
+	<bf scale="2" x="520" camxoffset="-300" y="491"/>
+	<dad scale="2" x="454" camxoffset="-300" y="491"/>
+	<sprite x="-200.73" y="314.99" sprite="snow/vent" alpha="10" scale="2.874825" name="vent">
+		
+		
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="vent" type="beat" name="idle"/>
+		
+		
+	
+	
+	</sprite>
+	<sprite x="60.35" y="344.07" sprite="metal/brouillard" scale="2.12487" name="brouillard">
+		
+		
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="brouillard " type="beat" name="idle"/>
+		
+		
+	
+	</sprite>
+
+    <solid name="black" x="-1600" y="-600" width="7560" height="7440" color="0x000000">
+		<property name="alpha" type="float" value="1" />
+		
+	</solid>
+</stage>

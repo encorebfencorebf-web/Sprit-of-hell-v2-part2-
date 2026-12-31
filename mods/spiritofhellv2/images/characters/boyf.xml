@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="boyf.png">
+<SubTexture name="boyf miss left0000" x="1185.2" y="375.933989" width="397.2" height="372.734551" frameX="-152" frameY="-446.321629" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf miss left0001" x="804.4" y="822.655548" width="402" height="372.734551" frameX="-156.8" frameY="-446.321629" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf miss right0000" x="1586" y="370.734902" width="401.2" height="369.135183" frameX="-190.8" frameY="-449.920997" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf miss right0001" x="1586" y="739.870084" width="400" height="369.135183" frameX="-196.8" frameY="-449.920997" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf miss up0000" x="387.2" y="0" width="396.8" height="411.527739" frameX="-173.2" frameY="-407.528441" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf miss up0001" x="0" y="413.927317" width="399.2" height="408.72823" frameX="-171.6" frameY="-410.327949" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf miss down0000" x="0" y="1935.660112" width="396" height="342.339888" frameX="-167.6" frameY="-476.716292" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf miss down0001" x="1196" y="1570.124298" width="395.2" height="349.138694" frameX="-168" frameY="-469.917486" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf idle0000" x="401.6" y="1570.124298" width="400.8" height="363.136236" frameX="-170.4" frameY="-455.919944" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf idle0001" x="0" y="1570.124298" width="401.6" height="365.535815" frameX="-171.2" frameY="-453.520365" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf idle0002" x="402" y="1197.389747" width="401.2" height="371.134831" frameX="-174.4" frameY="-447.921348" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf idle0003" x="0" y="822.655548" width="401.2" height="374.734199" frameX="-176.4" frameY="-444.32198" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf idle0004" x="1185.2" y="0" width="400.8" height="375.933989" frameX="-177.2" frameY="-443.122191" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf left0000" x="803.2" y="1197.389747" width="389.6" height="370.734902" frameX="-146.8" frameY="-448.321278" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf left0001" x="0" y="1197.389747" width="402" height="372.734551" frameX="-156.8" frameY="-446.321629" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf left0002" x="401.2" y="822.655548" width="403.2" height="373.13448" frameX="-153.6" frameY="-445.921699" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf right0000" x="798.4" y="413.927317" width="356" height="367.135534" frameX="-229.2" frameY="-451.920646" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf right0001" x="1586" y="1109.005267" width="400" height="369.135183" frameX="-196.8" frameY="-449.920997" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf right0002" x="1586" y="0" width="402.4" height="370.734902" frameX="-196.4" frameY="-448.321278" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf up0000" x="0" y="0" width="387.2" height="413.927317" frameX="-182.8" frameY="-405.128862" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf up0001" x="399.2" y="413.927317" width="399.2" height="408.72823" frameX="-171.6" frameY="-410.327949" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf up0002" x="784" y="0" width="401.2" height="411.127809" frameX="-170" frameY="-407.928371" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf down0000" x="1988.4" y="0" width="393.6" height="344.339537" frameX="-172" frameY="-474.716643" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf down0001" x="1591.2" y="1570.124298" width="395.2" height="349.138694" frameX="-168" frameY="-469.917486" frameWidth="819.2" frameHeight="819.05618" />
+<SubTexture name="boyf down0002" x="802.4" y="1570.124298" width="393.6" height="351.538272" frameX="-168.4" frameY="-467.517907" frameWidth="819.2" frameHeight="819.05618" />
+</TextureAtlas>

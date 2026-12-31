@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="cbf" scale="2.3" antialiasing="false" flipX="true" isPlayer="true" icon="cbf" color="#3DA6EC" holdTime="6.1">
+	<anim name="idle" anim="idle cbf" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down cbf" x="-12" y="-30" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left cbf" x="31" y="9" fps="24" loop="false"/>
+	<anim name="singUP" anim="up cbf" x="-26" y="7" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right cbf" x="46" y="6" fps="24" loop="false"/>
+	<anim name="transition" anim="transition idle cbf" x="6" y="4" fps="24" loop="false"/>
+</character>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="800" y="-900" sprite="darkexe" scale="2.76" camx="-300" camy="-100" icon="darkexeller" color="#333333" holdTime="6.1">
+	<anim name="idle" anim="darkexe idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="darkexe down" x="-26" y="-13" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="darkexe left" x="55" y="-16" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="darkexe right" x="-38" y="-19" fps="24" loop="false"/>
+	<anim name="singUP" anim="darkexe up" x="10" y="-22" fps="24" loop="false"/>
+</character>

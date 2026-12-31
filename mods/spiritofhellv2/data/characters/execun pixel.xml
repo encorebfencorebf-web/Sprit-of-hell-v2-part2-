@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Execun" scale="3" antialiasing="false" camx="100" camy="-150" icon="execun" color="#0045DC">
+	<anim name="idle" anim="Execun IdleNormal" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singDOWN" anim="Execun Down" x="-15" y="18" fps="10" loop="false"/>
+	<anim name="singLEFT" anim="Execun Left" x="34" y="6" fps="10" loop="false"/>
+	<anim name="singRIGHT" anim="Execun Right" x="-57" y="23" fps="10" loop="false"/>
+	<anim name="singUP" anim="Execun Up" x="-3" y="39" fps="10" loop="false"/>
+	<anim name="mad" anim="Execun IdleMad" x="0" y="0" fps="10" loop="true"/>
+</character>

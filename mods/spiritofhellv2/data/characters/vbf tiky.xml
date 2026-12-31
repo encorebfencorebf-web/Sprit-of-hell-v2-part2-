@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="tiky" scale="2.3" isPlayer="true" icon="cbf" color="#3DA6EC" holdTime="6.1">
+	<anim name="idle" anim="idle tiky" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down tiky" x="-3" y="-61" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left tiky" x="-63" y="8" fps="24" loop="false"/>
+	<anim name="singUP" anim="up tiky" x="-11" y="79" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right tiky" x="119" y="27" fps="24" loop="false"/>
+</character>

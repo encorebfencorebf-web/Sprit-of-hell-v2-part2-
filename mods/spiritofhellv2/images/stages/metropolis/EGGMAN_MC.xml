@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="EGGMAN_MC.png">
+	<!-- Created with Adobe Animate version 24.0.0.305 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Eggman_bro is main character0000" x="0" y="0" width="665" height="814" frameX="0" frameY="-9" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0001" x="0" y="0" width="665" height="814" frameX="0" frameY="-9" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0002" x="665" y="0" width="665" height="822" frameX="-6" frameY="-1" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0003" x="665" y="0" width="665" height="822" frameX="-6" frameY="-1" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0004" x="1330" y="0" width="664" height="823" frameX="-10" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0005" x="1330" y="0" width="664" height="823" frameX="-10" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0006" x="0" y="823" width="662" height="823" frameX="-14" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0007" x="0" y="823" width="662" height="823" frameX="-14" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0008" x="0" y="823" width="662" height="823" frameX="-14" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0009" x="0" y="823" width="662" height="823" frameX="-14" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0010" x="0" y="823" width="662" height="823" frameX="-14" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0011" x="0" y="823" width="662" height="823" frameX="-14" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0012" x="0" y="823" width="662" height="823" frameX="-14" frameY="0" frameWidth="676" frameHeight="823"/>
+	<SubTexture name="Eggman_bro is main character0013" x="0" y="823" width="662" height="823" frameX="-14" frameY="0" frameWidth="676" frameHeight="823"/>
+</TextureAtlas>

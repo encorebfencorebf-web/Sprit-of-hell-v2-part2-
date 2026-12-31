@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Execun.png">
+<SubTexture name="Execun IdleNormal0000" x="599" y="366" width="147" height="119" frameX="-20" frameY="-24" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleNormal0001" x="147" y="462" width="148" height="132" frameX="-20" frameY="-24" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleNormal0002" x="599" y="124" width="128" height="122" frameX="-32" frameY="-37" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleNormal0003" x="147" y="595" width="142" height="98" frameX="-25" frameY="-30" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleNormal0004" x="599" y="485" width="147" height="108" frameX="-20" frameY="-27" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Up0000" x="308" y="0" width="152" height="173" frameX="-27" frameY="-8" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Up0001" x="0" y="0" width="156" height="177" frameX="-25" frameY="-4" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Up0002" x="156" y="0" width="152" height="176" frameX="-26" frameY="-2" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Up0003" x="0" y="0" width="156" height="177" frameX="-25" frameY="-4" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Down0000" x="276" y="177" width="143" height="142" frameX="-44" frameY="-23" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Down0001" x="0" y="177" width="141" height="147" frameX="-42" frameY="-17" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Down0002" x="141" y="177" width="135" height="143" frameX="-42" frameY="-19" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Down0003" x="0" y="177" width="141" height="147" frameX="-42" frameY="-17" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Right0000" x="166" y="324" width="157" height="137" frameX="-21" frameY="-30" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Right0001" x="0" y="462" width="147" height="133" frameX="-25" frameY="-29" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Right0002" x="166" y="324" width="157" height="137" frameX="-21" frameY="-30" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Right0003" x="0" y="324" width="166" height="138" frameX="-14" frameY="-27" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Left+0000" x="323" y="324" width="154" height="134" frameX="-15" frameY="-30" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Left+0001" x="460" y="0" width="139" height="142" frameX="-22" frameY="-28" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Left+0002" x="323" y="324" width="154" height="134" frameX="-15" frameY="-30" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun Left+0003" x="599" y="0" width="160" height="124" frameX="-11" frameY="-30" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleMad0000" x="295" y="462" width="148" height="132" frameX="-20" frameY="-24" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleMad0001" x="599" y="246" width="128" height="120" frameX="-32" frameY="-39" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleMad0002" x="289" y="595" width="142" height="97" frameX="-25" frameY="-31" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleMad0003" x="0" y="595" width="147" height="108" frameX="-20" frameY="-27" frameWidth="209" frameHeight="201" />
+<SubTexture name="Execun IdleMad0004" x="443" y="462" width="147" height="119" frameX="-20" frameY="-24" frameWidth="209" frameHeight="201" />
+</TextureAtlas>

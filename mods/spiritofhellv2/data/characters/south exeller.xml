@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="2013.39" y="345.24" sprite="Exeller_Assets" scale="3.625332" flipX="true" icon="exeller" color="#220C8E" holdTime="6.1">
+	<anim name="idle" anim="IDLE instance" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down instance" x="-11.2" y="-12.8" fps="24" loop="false"/>
+	<anim name="laugh instance " anim="laugh instance" x="-106.01" y="-6.8" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left instance" x="-66" y="-11.2" fps="24" loop="false"/>
+	<anim name="point instance " anim="point instance" x="-94.01" y="-6" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right instance" x="63.6" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="up instance" x="0" y="18.8" fps="24" loop="false"/>
+</character>

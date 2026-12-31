@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="bf_run_legs" scale="5" antialiasing="false" isPlayer="true" icon="Encore bf pixel" color="#6F95EE" holdTime="6.1">
+	<anim name="idle" anim="run" x="0" y="0" fps="24" loop="true"/>
+	<anim name="singLEFTmiss" anim="miss" x="1" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="miss" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="miss" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="miss" x="0" y="0" fps="24" loop="false"/>
+</character>

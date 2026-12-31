@@ -1,0 +1,30 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/pico mix/" zoom="0.22">
+	<combo/>
+	<gf scale="2.5" x="-1300" y="388"/>
+	<sprite x="-1281" y="-437" sprite="bg" scale="3" name="bg"/>
+	<sprite x="-1264" y="-409" sprite="mountain" scale="3" name="mountain"/>
+	<sprite x="-1282" y="-437" sprite="front" scale="3" name="front"/>
+	<sprite x="-1264" y="-428" sprite="lava" scale="3" name="lava">
+		
+		
+		<anim loop="true" x="0" anim="lava 1" fps="13" y="0" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite x="-1245" y="-409" sprite="ground" alpha="0" scale="3" name="ground"/>
+	<bf camxoffset="-400" x="890" camyoffset="-50" y="-10" scale="5"/>
+	<dad x="-1689" camxoffset="500" y="14" camyoffset="50" scale="3.8"/>
+	<solid x="-4906" y="-2560" width="10000" name="black" color="#000000" height="12000">
+		
+		
+		
+		
+		<property type="float" name="alpha" value="1"/>
+		
+		
+		
+	
+	
+	</solid>
+</stage>

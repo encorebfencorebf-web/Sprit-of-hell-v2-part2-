@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="vent.png">
+	
+	
+	<SubTexture name="vent0000" x="2" y="2" width="743" height="355" frameX="-215.2131" frameY="-22.4014" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0001" x="747" y="2" width="731" height="355" frameX="-227.6139" frameY="-22.4014" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0002" x="1480" y="2" width="822" height="355" frameX="-136.8083" frameY="-22.4014" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0003" x="2303" y="2" width="817" height="335" frameX="-136.8083" frameY="-42.4026" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0004" x="2" y="359" width="816" height="224" frameX="-136.8083" frameY="-42.4026" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0005" x="820" y="359" width="953" height="224" frameX="0" frameY="-42.4026" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0006" x="1775" y="359" width="762" height="138" frameX="0" frameY="-115.6071" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0007" x="1775" y="359" width="762" height="138" frameX="0" frameY="-115.6071" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0008" x="2538" y="359" width="706" height="138" frameX="-56.4034" frameY="-115.6071" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0009" x="2" y="585" width="618" height="111" frameX="-56.4034" frameY="-145.6089" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0010" x="2" y="585" width="618" height="111" frameX="-56.4034" frameY="-145.6089" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0011" x="621" y="585" width="881" height="257" frameX="-70.0043" frameY="0" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0012" x="1503" y="585" width="881" height="256" frameX="-70.0043" frameY="0" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0013" x="1503" y="585" width="881" height="256" frameX="-70.0043" frameY="0" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0014" x="2385" y="585" width="747" height="236" frameX="-198.0121" frameY="-19.6012" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0015" x="2" y="844" width="734" height="237" frameX="-210.0128" frameY="-19.6012" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0016" x="738" y="844" width="766" height="358" frameX="-210.0128" frameY="-19.6012" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0017" x="1506" y="844" width="767" height="285" frameX="-210.0128" frameY="-93.2057" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0018" x="2274" y="844" width="717" height="285" frameX="-259.6158" frameY="-93.2057" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0019" x="2" y="1204" width="711" height="295" frameX="-259.6158" frameY="-93.2057" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0020" x="714" y="1204" width="831" height="265" frameX="-140.0085" frameY="-123.2075" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0021" x="714" y="1204" width="831" height="265" frameX="-140.0085" frameY="-123.2075" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0022" x="1547" y="1204" width="639" height="252" frameX="-140.0085" frameY="-123.2075" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0023" x="2188" y="1204" width="590" height="253" frameX="-189.2115" frameY="-122.0074" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0024" x="2188" y="1204" width="590" height="253" frameX="-189.2115" frameY="-122.0074" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0025" x="2" y="1500" width="525" height="257" frameX="-166.0101" frameY="-122.0074" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0026" x="529" y="1500" width="758" height="284" frameX="-166.0101" frameY="-95.2058" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0027" x="529" y="1500" width="758" height="284" frameX="-166.0101" frameY="-95.2058" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0028" x="1288" y="1500" width="723" height="283" frameX="-201.6123" frameY="-95.2058" frameWidth="976.4596" frameHeight="388.0237" />
+	<SubTexture name="vent0029" x="2013" y="1500" width="702" height="274" frameX="-215.2131" frameY="-104.0063" frameWidth="976.4596" frameHeight="388.0237" />
+</TextureAtlas>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Metal-pixel.png">
+<SubTexture name="Metal-pixel Idle0000" x="0" y="0" width="45" height="60" frameX="-19" frameY="-15" frameWidth="76" frameHeight="83" />
+<SubTexture name="Metal-pixel Idle0001" x="0" y="60" width="39" height="59" frameX="-22" frameY="-18" frameWidth="76" frameHeight="83" />
+<SubTexture name="Metal-pixel Idle0002" x="45" y="0" width="44" height="60" frameX="-20" frameY="-16" frameWidth="76" frameHeight="83" />
+<SubTexture name="Metal-pixel Idle0003" x="89" y="0" width="44" height="60" frameX="-20" frameY="-15" frameWidth="76" frameHeight="83" />
+<SubTexture name="Metal-pixel Idle0004" x="0" y="0" width="45" height="60" frameX="-19" frameY="-15" frameWidth="76" frameHeight="83" />
+</TextureAtlas>

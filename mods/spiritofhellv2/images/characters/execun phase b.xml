@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="execun phase b.png">
+<SubTexture name="execun phase b alt0000" x="1504" y="2120" width="398" height="300" frameX="-222" frameY="-240" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0001" x="2544" y="1736" width="334" height="272" frameX="-270" frameY="-234" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0002" x="2544" y="2008" width="322" height="272" frameX="-268" frameY="-232" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0003" x="2156" y="1734" width="314" height="250" frameX="-274" frameY="-250" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0004" x="918" y="2428" width="314" height="250" frameX="-274" frameY="-250" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0005" x="0" y="1340" width="460" height="394" frameX="-174" frameY="-212" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0006" x="0" y="928" width="730" height="412" frameX="-78" frameY="-186" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0007" x="914" y="1340" width="674" height="392" frameX="-100" frameY="-198" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0008" x="0" y="1734" width="644" height="386" frameX="-122" frameY="-206" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b alt0009" x="1180" y="1734" width="488" height="338" frameX="-192" frameY="-208" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b down0000" x="1054" y="2120" width="450" height="304" frameX="-200" frameY="-282" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b down0001" x="1902" y="2120" width="472" height="300" frameX="-178" frameY="-278" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b down0002" x="2544" y="0" width="446" height="300" frameX="-206" frameY="-274" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b down0003" x="2544" y="884" width="440" height="288" frameX="-210" frameY="-276" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b down0004" x="0" y="2428" width="448" height="280" frameX="-206" frameY="-264" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b down0005" x="448" y="2428" width="470" height="272" frameX="-194" frameY="-262" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b left0000" x="1588" y="1340" width="370" height="326" frameX="-150" frameY="-190" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b left0001" x="2544" y="300" width="388" height="294" frameX="-164" frameY="-190" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b left0002" x="2544" y="1456" width="384" height="280" frameX="-170" frameY="-190" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b left0003" x="2544" y="1172" width="378" height="284" frameX="-176" frameY="-190" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b left0004" x="2544" y="594" width="370" height="290" frameX="-174" frameY="-190" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b right0000" x="2016" y="0" width="528" height="388" frameX="-244" frameY="-162" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b right0001" x="730" y="928" width="544" height="398" frameX="-216" frameY="-152" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b right0002" x="644" y="1734" width="536" height="380" frameX="-216" frameY="-152" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b right0003" x="2016" y="768" width="528" height="372" frameX="-216" frameY="-156" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b right0004" x="2016" y="1140" width="516" height="362" frameX="-222" frameY="-158" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b up0000" x="0" y="0" width="538" height="476" frameX="-150" frameY="-62" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b up0001" x="538" y="0" width="530" height="452" frameX="-154" frameY="-74" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b up0002" x="508" y="476" width="528" height="448" frameX="-160" frameY="-78" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b up0003" x="0" y="476" width="508" height="452" frameX="-174" frameY="-88" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b up0004" x="1068" y="0" width="492" height="448" frameX="-182" frameY="-92" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0000" x="524" y="2120" width="530" height="306" frameX="-138" frameY="-234" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0001" x="0" y="2120" width="524" height="308" frameX="-136" frameY="-234" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0002" x="1668" y="1734" width="488" height="330" frameX="-160" frameY="-230" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0003" x="2016" y="388" width="448" height="380" frameX="-186" frameY="-238" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0004" x="1560" y="396" width="454" height="394" frameX="-186" frameY="-240" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0005" x="1068" y="448" width="456" height="396" frameX="-186" frameY="-240" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0006" x="1560" y="790" width="454" height="394" frameX="-190" frameY="-240" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0007" x="1560" y="0" width="456" height="396" frameX="-186" frameY="-240" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0008" x="460" y="1340" width="454" height="394" frameX="-186" frameY="-240" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0009" x="2016" y="388" width="448" height="380" frameX="-186" frameY="-238" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0010" x="1668" y="1734" width="488" height="330" frameX="-160" frameY="-230" frameWidth="860" frameHeight="644" />
+<SubTexture name="execun phase b idle0011" x="0" y="2120" width="524" height="308" frameX="-136" frameY="-234" frameWidth="860" frameHeight="644" />
+</TextureAtlas>

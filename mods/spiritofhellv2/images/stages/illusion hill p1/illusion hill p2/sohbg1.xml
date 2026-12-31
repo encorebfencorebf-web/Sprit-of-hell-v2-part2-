@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sohbg1.png">
+	
+	
+	<SubTexture name="Occurrence front 10000" x="0" y="0" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10001" x="0" y="0" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10002" x="0" y="0" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10003" x="0" y="0" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10004" x="0" y="0" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10005" x="0" y="764" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10006" x="0" y="764" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10007" x="0" y="764" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10008" x="0" y="764" width="1884" height="764" />
+	<SubTexture name="Occurrence front 10009" x="0" y="764" width="1884" height="764" />
+</TextureAtlas>

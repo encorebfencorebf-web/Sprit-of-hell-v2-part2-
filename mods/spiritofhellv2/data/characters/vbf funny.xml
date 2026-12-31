@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="-55" sprite="bf funny" scale="2.3" flipX="true" isPlayer="true" icon="cbf" color="#3DA6EC" holdTime="6.1">
+	<anim name="idle" anim="idle bff" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down bff" x="88" y="-121" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left bff" x="40" y="-1" fps="24" loop="false"/>
+	<anim name="singUP" anim="up bff" x="21" y="57" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right bff" x="-31" y="27" fps="24" loop="false"/>
+</character>

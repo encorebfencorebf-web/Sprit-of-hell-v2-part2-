@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Supernonic.png">
+<SubTexture name="Supernonic Idle0000" x="0" y="0" width="34" height="45" frameX="0" frameY="0" frameWidth="34" frameHeight="45" />
+<SubTexture name="Supernonic Idle0001" x="34" y="0" width="34" height="44" frameX="0" frameY="0" frameWidth="34" frameHeight="45" />
+</TextureAtlas>

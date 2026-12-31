@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Cream-flying-pixel.png">
+<SubTexture name="Cream-flying-pixel Idle0000" x="162" y="106" width="34" height="33" frameX="-36" frameY="-32" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Idle0001" x="162" y="37" width="34" height="35" frameX="-37" frameY="-31" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Idle0002" x="36" y="139" width="43" height="35" frameX="-34" frameY="-30" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Idle0003" x="72" y="52" width="35" height="44" frameX="-37" frameY="-21" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Idle0004" x="0" y="0" width="21" height="52" frameX="-45" frameY="-13" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Idle0005" x="91" y="0" width="28" height="48" frameX="-42" frameY="-17" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Idle0006" x="0" y="98" width="39" height="41" frameX="-35" frameY="-24" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Up0000" x="119" y="0" width="43" height="43" frameX="-30" frameY="-21" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Up0001" x="0" y="52" width="37" height="46" frameX="-34" frameY="-16" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Up0002" x="119" y="43" width="43" height="43" frameX="-30" frameY="-21" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Down0000" x="39" y="98" width="32" height="39" frameX="-39" frameY="-32" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Down0001" x="162" y="72" width="35" height="34" frameX="-37" frameY="-36" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Down0002" x="71" y="98" width="32" height="39" frameX="-39" frameY="-32" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Left0000" x="21" y="0" width="35" height="49" frameX="-28" frameY="-20" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Left0001" x="37" y="52" width="35" height="46" frameX="-24" frameY="-23" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Left0002" x="56" y="0" width="35" height="49" frameX="-28" frameY="-20" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Right0000" x="103" y="98" width="35" height="37" frameX="-48" frameY="-27" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Right0001" x="0" y="139" width="36" height="36" frameX="-50" frameY="-29" frameWidth="104" frameHeight="93" />
+<SubTexture name="Cream-flying-pixel Right0002" x="162" y="0" width="35" height="37" frameX="-48" frameY="-27" frameWidth="104" frameHeight="93" />
+</TextureAtlas>

@@ -1,0 +1,18 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 156,
+	"difficulties": [
+		"normal",
+		"hard"
+	],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "Night Valley",
+	"icon": "amy",
+	"name": "night valley",
+	"color": "#FFFFFF",
+	"customValues": {}
+}

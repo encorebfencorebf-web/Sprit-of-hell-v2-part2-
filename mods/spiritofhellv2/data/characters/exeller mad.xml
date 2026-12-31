@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="824.39" y="924.29" sprite="sonic_exe_mad" scale="3.249802" icon="exeller" color="#200BB8" holdTime="6.1">
+	<anim name="idle" anim="X_idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="X_down" x="-66.8" y="-28" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="X_left" x="-34.4" y="39.2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="X_right" x="-86.41" y="13.2" fps="24" loop="false"/>
+	<anim name="singUP" anim="X_up" x="-76.4" y="97.21" fps="24" loop="false"/>
+</character>

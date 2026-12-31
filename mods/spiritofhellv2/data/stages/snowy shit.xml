@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/snow volcano/" zoom="0.35">
+	<gf/>
+	<combo/>
+	<sprite x="-1218" scrolly="0.4" sprite="limp city/5" y="-84" scale="2.7" name="5" scrollx="0.4"/>
+	<sprite x="-1085" scrolly="0.65" sprite="limp city/4" y="-114" scale="2.7" name="4" scrollx="0.65"/>
+	<sprite x="-1208" scrolly="0.8" sprite="limp city/3" y="-113" scale="2.7" name="3" scrollx="0.8"/>
+	<sprite x="-1207" scrolly="0.9" sprite="limp city/2" y="-85" scale="2.7" name="2" scrollx="0.9"/>
+	<sprite x="-1217" sprite="limp city/1" y="-66" scale="2.7" name="1"/>
+	<sprite scrolly="0.6" x="-969" y="-136" sprite="sback" scale="2.75" scrollx="0.6" name="sback"/>
+	<sprite scrolly="0.85" x="-1164" y="-188" sprite="swall" scale="2.75" scrollx="0.85" name="swall"/>
+	<sprite x="-1254" y="-115" sprite="sground" scale="2.75" name="sground"/>
+	<bf x="12" camxoffset="-210" y="512" camyoffset="-50" scale="3"/>
+	<dad x="-1795" camxoffset="-100" y="332" camyoffset="50" scale="2.05"/>
+</stage>

@@ -1,0 +1,28 @@
+Kind And Fair::Bf Beg::Beginning::false
+Night Valley::Amy Beg::Amy::true
+Volcano Valley||Eruption Alley::Amy & Others::Amy & Others::false
+Sibericum::Amy & Cream Duo::Amy & Cream::false
+Interstellar::Amy Solo::Amy Solo::true
+Festival Parade||Bingo Forest::Cream & Cheese::Cream::false
+???::::Coming Soon::false
+Foggy Volcano::Cream & Bf::Cream & BF::false
+Latent Train::Cream & Sally Duo::Cream & Sally::true
+Critical Soul::Cream Solo::Cream Solo::true
+South Tropics::Sally Beg::Sally::false
+Glacivault::Sally & Bf::Sally & BF::false
+Too High::Sally Solo::Sally Solo::true
+Mountain Peak||Lethal Prevails::Boys Trio::Boys Trio::true
+Poor Girl||Fulgarise||Illusion Hill::Tails Solo::Tails Solo::true
+Sewer Hall||Dishonor::Tails & Sally Duo::Tails & Sally::true
+Harsh Wraith::Knuckles Solo::Knuckles Solo::true
+???::::Coming Soon::false
+Fraud Killer::Bf & Exeller::BF & Exeller::true
+Unwarp::BF.EXE::The Fate::true
+Polytheism::Exetior::Exetior::false
+Unless Spirit||Majin Forest::Sonic Solo::Sonic Solo::true
+Amnesia::Bf Solo::BF Solo::true
+???::::Coming Soon::false
+Caliburn::Sonic.iso::Sonic.iso::true
+Ice Cap::Chill Time::Hard Times::false
+Alliance But Cringe::Drip Tails::WTF::false
+Whisper::Bad Ending::We'll Meet Again Soon Enough.....::false

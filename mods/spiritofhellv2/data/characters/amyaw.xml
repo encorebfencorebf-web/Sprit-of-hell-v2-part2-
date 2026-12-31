@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="-75.41" y="154.03" sprite="normal amy" scale="6.250572" camx="700" icon="amy" color="#FF8BB8" holdTime="6.1">
+	<anim name="idle" anim="Amy sad idle" x="-88.81" y="-11.6" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="Amy sad NOTE DOWN" x="-112.01" y="-38.39" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="Amy sad NOTE LEFT" x="-80.4" y="-12.8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Amy sad NOTE RIGHT" x="-112.41" y="-13.6" fps="24" loop="false"/>
+	<anim name="singUP" anim="Amy sad NOTE UP" x="-78" y="-1.2" fps="24" loop="false"/>
+	<anim name="transition" anim="Amy extra" x="-38.8" y="-2.4" fps="24" loop="false"/>
+</character>

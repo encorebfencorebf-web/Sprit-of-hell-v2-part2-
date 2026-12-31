@@ -1,0 +1,32 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/blood temple/" zoom="0.45">
+	<gf/>
+	<combo/>
+	<sprite scrolly="0.7" x="-637" y="-242" sprite="11124" scale="1.875" scrollx="0.7" name="11124"/>
+	<sprite scrolly="0.9" x="-565" y="37" sprite="bloodplat" scale="1.875" scrollx="0.9" name="bloodplat"/>
+	<sprite scrolly="0.9" x="-974" y="180" sprite="knu" scrollx="0.9" name="knu">
+		
+		
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="knu" type="beat" name="idle"/>
+		
+		
+	
+	
+	</sprite>
+	<sprite scrolly="0.9" x="1453" y="175" sprite="tails" scale="1.15" scrollx="0.9" name="tails">
+		
+		
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="tails" type="beat" name="idle"/>
+		
+		
+	
+	
+	</sprite>
+	<sprite x="-630" y="40" sprite="bloodground" scale="1.875" name="bloodground"/>
+	<bf x="-930" camxoffset="-400" flip="false" y="430" camyoffset="-50"/>
+	<dad x="347" camxoffset="-500" y="240" camyoffset="-50"/>
+</stage>

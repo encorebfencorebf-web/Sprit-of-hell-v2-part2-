@@ -1,0 +1,19 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/demonized city/" zoom="0.4">
+	<gf alpha="0"/>
+	<sprite x="-1396" y="-584" sprite="sky" scale="1.25" name="sky"/>
+	<sprite x="-1391" y="1155" sprite="stage" scale="1.4" name="stage"/>
+	<sprite x="-776" scrolly="0.9" sprite="exe shit/characters" y="-343" scale="1.4" alpha="0" name="characters" scrollx="0.9"/>
+	<sprite x="-1101" sprite="exe shit/red ground" y="933" scale="1.4" alpha="0" name="red ground"/>
+	<bf camxoffset="350" x="-220" scale="1.3" y="465"/>
+	<dad camxoffset="125" x="-361" scale="1.6" y="366"/>
+	<solid x="-2125" y="-1103" width="7560" color="0x000000" height="7440" name="black">
+		
+		
+		<property type="float" value="1" name="alpha"/>
+		
+		
+	
+	</solid>
+	<combo x="137" y="2395"/>
+</stage>

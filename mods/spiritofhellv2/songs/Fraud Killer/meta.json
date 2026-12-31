@@ -1,0 +1,14 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 170,
+	"difficulties": ["","hard"],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "Fraud Killer",
+	"icon": "Icon",
+	"name": "Fraud Killer",
+	"color": "#FFFFFF"
+}

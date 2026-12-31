@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="334.4" y="-1785.53" sprite="boyf" scale="3.87534" flipX="true" camx="-600" camy="700" isPlayer="true" icon="ebf" color="#3DA6EC" holdTime="6.1">
+	<anim name="idle" anim="boyf idle" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singDOWN" anim="boyf down" x="-5.2" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="boyf left" x="0" y="-0.4" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="boyf right" x="1.2" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="boyf up" x="-1.2" y="0" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="boyf miss down" x="-5.2" y="0" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="boyf miss up" x="-1.2" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="boyf miss right" x="1.2" y="0" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="boyf miss left" x="0" y="-0.4" fps="24" loop="false"/>
+</character>

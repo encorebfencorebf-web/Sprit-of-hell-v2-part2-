@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="-190" y="-217" sprite="execun phase b" scale="2.425" antialiasing="false" camx="-650" camy="200" icon="execun" color="#3DA6EC" holdTime="6.1">
+	<anim name="idle" anim="execun phase b idle" x="0" y="0" fps="13" loop="false"/>
+	<anim name="singDOWN" anim="execun phase b down" x="-4.8" y="-19.2" fps="13" loop="false"/>
+	<anim name="singLEFT" anim="execun phase b left" x="32.4" y="-80.8" fps="13" loop="false"/>
+	<anim name="singRIGHT" anim="execun phase b right" x="4.4" y="-75.2" fps="13" loop="false"/>
+	<anim name="singUP" anim="execun phase b up" x="32" y="-10.8" fps="13" loop="false"/>
+	<anim name="Alt" anim="execun phase b alt" x="-2.4" y="-11.2" fps="29" loop="false"/>
+</character>

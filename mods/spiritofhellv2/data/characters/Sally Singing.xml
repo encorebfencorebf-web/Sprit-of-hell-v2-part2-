@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="-266.51" y="120.39" sprite="Sally New" scale="1.749893" camx="1000" icon="sally" color="#EB6900" holdTime="6.1">
+	<anim name="idle" anim="Sally 1 idle" x="-84.81" y="15.6" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="SALLY 1 DOWN" x="-73.6" y="-59.2" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="SALLY 1 LEFT" x="-47.6" y="21.6" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="SALLY 1 RIGHT" x="-96.01" y="15.6" fps="24" loop="false"/>
+	<anim name="singUP" anim="SALLY 1 UP" x="-69.6" y="32.8" fps="24" loop="false"/>
+	<anim name="hum?" anim="SALLY look sides" x="-84.01" y="20.8" fps="24" loop="false"/>
+	<anim name="Hello" anim="SALLY entrace alt" x="14" y="22.4" fps="24" loop="false"/>
+</character>

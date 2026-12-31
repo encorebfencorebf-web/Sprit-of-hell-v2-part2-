@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="-215" sprite="mouse_beta" scale="1.45" camx="130" camy="-30" icon="ctails" color="#FF9966" holdTime="6.1">
+	<anim name="idle" anim="mouse_beta idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="mouse_beta left" x="129" y="235" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="mouse_beta down" x="-1" y="-2" fps="24" loop="false"/>
+	<anim name="singUP" anim="mouse_beta up" x="-38" y="218" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="mouse_beta right" x="14" y="218" fps="24" loop="false"/>
+</character>

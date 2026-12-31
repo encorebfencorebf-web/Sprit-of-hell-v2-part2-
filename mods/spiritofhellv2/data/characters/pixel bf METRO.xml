@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character camx="-300" y="5" sprite="e bf" scale="12" antialiasing="false" flipX="true" isPlayer="true" icon="Encore bf pixel" color="#6F95EE" holdTime="6.1">
+	<anim name="singDOWN" anim="Down Encore Bf" x="-1" y="0" fps="24" loop="false"/>
+	<anim name="idle" anim="Idle Encore Boyfriend" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="Left Encore Bf" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Right Encore Bf" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="Up Encore Bf" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="Miss Note Down Encore Bf" x="-1" y="0" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="Miss Note Up Encore Bf" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="Miss Note Right Encore Bf" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="Miss Note Left Encore Bf" x="0" y="0" fps="24" loop="false"/>
+</character>

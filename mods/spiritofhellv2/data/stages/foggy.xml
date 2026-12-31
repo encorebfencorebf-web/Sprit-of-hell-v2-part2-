@@ -1,0 +1,94 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/fog volcano/" zoom="0.8">
+	<gf x="-419" scale="2.5" y="444"/>
+	<combo/>
+	<sprite x="140" scrolly="0.5" sprite="foggysky" y="446" scale="3" name="foggysky" scrollx="0.5"/>
+	<sprite x="8" scrolly="0.7" sprite="foggyclouds" y="528" scale="3" name="foggyclouds" scrollx="0.7"/>
+	<sprite x="-104" scrolly="0.8" sprite="foggyrock" y="341" scale="3" name="foggyrock" scrollx="0.8"/>
+	<sprite x="-179" scrolly="0.9" sprite="foggy" y="571" scale="3" name="foggy" scrollx="0.9"/>
+	<sprite x="-1040" sprite="lavas" y="500" scale="3" name="lavas">
+		
+		
+		
+		
+		
+		
+		<anim loop="true" x="0" anim="Occurrence lave " fps="24" y="0" type="beat" name="idle"/>
+		
+		
+		
+	
+	
+	
+	</sprite>
+	<sprite x="-1029" sprite="bubles" y="1155" scale="3" name="bubles">
+		
+		
+		
+		
+		
+		
+		<anim loop="true" x="0" anim="Occurrence bulles " fps="24" y="0" type="beat" name="idle"/>
+		
+		
+		
+	
+	
+	
+	</sprite>
+	<sprite x="1039" sprite="bulles" y="1608" scale="3" name="bulles">
+		
+		
+		
+		
+		
+		
+		<anim loop="true" x="0" anim="Occurrence bulles " fps="24" y="0" type="beat" name="idle"/>
+		
+		
+		
+	
+	
+	
+	</sprite>
+	<sprite x="-454" sprite="wave" y="486" scale="7.497256" name="wave"/>
+	<sprite x="-244" sprite="foggyground" y="526" scale="3" name="foggyground"/>
+	<sprite x="-584.83" sprite="waves2" y="328.74" scale="7.501832" name="waves2">
+		
+		
+		
+		
+		
+		
+		<anim loop="true" x="0" anim="Occurrence WAVE 2 " fps="24" y="0" type="beat" name="idle"/>
+		
+		
+		
+	
+	
+	
+	</sprite>
+	<sprite scrolly="1.2" x="-447" y="492" sprite="pipes" scale="3.09" scrollx="1.2" name="pipes"/>
+	<sprite x="-281" sprite="fog" y="488" scale="3" name="fog"/>
+	<bf x="8" camxoffset="-335" y="376" camyoffset="-50" scale="2"/>
+	<dad x="-1158" camxoffset="200" y="408" camyoffset="50" scale="2.1"/>
+	<sprite x="-1091.65" y="235.07" sprite="brouillard" alpha="0" scale="3.249802" name="brouillard">
+		
+		
+		<anim loop="true" x="0" anim="brouillard " fps="24" y="0" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<solid x="-2375" y="-677" width="7560" name="black" height="7440" color="0x000000">
+		
+		
+		
+		
+		<property type="float" name="alpha" value="1"/>
+		
+		
+		
+	
+	
+	</solid>
+</stage>

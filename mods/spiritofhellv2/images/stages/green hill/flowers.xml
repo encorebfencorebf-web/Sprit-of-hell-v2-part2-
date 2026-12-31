@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="flowers.png">
+	
+	
+	<SubTexture name="lall0000" x="0" y="0" width="658" height="192" frameX="-0.3999" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0001" x="0" y="0" width="658" height="192" frameX="-0.3999" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0002" x="658" y="0" width="659" height="192" />
+	<SubTexture name="lall0003" x="658" y="0" width="659" height="192" />
+	<SubTexture name="lall0004" x="0" y="192" width="658" height="193" frameX="-0.3999" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0005" x="0" y="192" width="658" height="193" frameX="-0.3999" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0006" x="658" y="192" width="658" height="193" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0007" x="658" y="192" width="658" height="193" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0008" x="658" y="192" width="658" height="193" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0009" x="658" y="192" width="658" height="193" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0010" x="0" y="385" width="658" height="192" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0011" x="0" y="385" width="658" height="192" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0012" x="658" y="385" width="658" height="192" frameX="-0.3999" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0013" x="658" y="385" width="658" height="192" frameX="-0.3999" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0014" x="0" y="192" width="658" height="193" frameX="-0.3999" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0015" x="0" y="192" width="658" height="193" frameX="-0.3999" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0016" x="658" y="192" width="658" height="193" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0017" x="658" y="192" width="658" height="193" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0018" x="658" y="192" width="658" height="193" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+	<SubTexture name="lall0019" x="658" y="192" width="658" height="193" frameX="-0.7998" frameY="0" frameWidth="658.6392" frameHeight="192.353" />
+</TextureAtlas>

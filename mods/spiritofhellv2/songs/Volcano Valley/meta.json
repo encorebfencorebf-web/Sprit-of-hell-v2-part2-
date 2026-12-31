@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"",
+		"hard"
+	],
+	"icon": "amy",
+	"parsedColor": -1,
+	"coopAllowed": true,
+	"name": "Volcano Valley",
+	"color": "#FFFFFF",
+	"stepsPerBeat": 4,
+	"displayName": "Volcano Valley",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 126
+}

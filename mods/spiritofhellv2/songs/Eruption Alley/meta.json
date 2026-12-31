@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "dad",
+	"difficulties": [
+		"",
+		"hard"
+	],
+	"parsedColor": -1,
+	"color": "#FFFFFF",
+	"name": "Eruption Alley",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Eruption Alley",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 126
+}

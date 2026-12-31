@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="334.44" y="-305.55" sprite="eyesforwardsonicmaybe" scale="1.250143" icon="sonic1" color="#6F95EE" holdTime="6.1">
+	<anim name="idle" anim="eyesforwardsonicmaybe idle" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singDOWN" anim="eyesforwardsonicmaybe down" x="2" y="0.4" fps="24" loop="false"/>
+	<anim name="hey" anim="hey0" x="40" y="-6.8" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="eyesforwardsonicmaybe left" x="26" y="-0.8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="eyesforwardsonicmaybe right" x="0" y="-4" fps="24" loop="false"/>
+	<anim name="singUP" anim="eyesforwardsonicmaybe up" x="-2.4" y="-4.4" fps="24" loop="false"/>
+	<anim name="idle-alt" anim="exe idle0" x="0.4" y="0.4" fps="24" loop="false"/>
+</character>

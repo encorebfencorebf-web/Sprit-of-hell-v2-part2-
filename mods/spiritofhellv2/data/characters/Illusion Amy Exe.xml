@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="amyillusion" scale="0.7" icon="amyexe" color="#4B2031" holdTime="6.1">
+	<anim name="idle" anim="AmyEXE IDLE DANCE" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="AmyEXE Down Pose" x="81" y="-156" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="AmyEXE Left Pose" x="182" y="17" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="AmyEXE Right Pose" x="109" y="-70" fps="24" loop="false"/>
+	<anim name="singUP" anim="AmyEXE Up Pose" x="131" y="74" fps="24" loop="false"/>
+</character>

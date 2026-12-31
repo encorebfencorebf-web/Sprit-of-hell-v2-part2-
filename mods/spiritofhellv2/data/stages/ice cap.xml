@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/ice cap/" zoom="0.22">
+	<combo/>
+	<gf scale="2.5" x="-1300" y="388"/>
+	<sprite antialiasing="false" scrolly="0.65" x="-555" y="-397" sprite="ice bg" scale="15" scrollx="0.65" name="ice bg"/>
+	<sprite x="-703" antialiasing="false" y="386" sprite="ice floor" scale="15" name="ice floor"/>
+	<bf x="289" scale="3.7" y="159" camyoffset="-50"/>
+	<dad scale="4" x="-1802" camyoffset="325" y="-250"/>
+</stage>

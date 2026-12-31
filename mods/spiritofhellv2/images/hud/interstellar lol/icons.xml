@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="icons.png">
+<SubTexture name="icons amy idle0000" x="0" y="0" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy idle0001" x="206" y="0" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy idle0002" x="412" y="0" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy idle0003" x="618" y="0" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy lose0000" x="0" y="142" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy lose0001" x="206" y="142" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy lose0002" x="412" y="142" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy lose0003" x="618" y="142" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy tran0000" x="0" y="284" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy tran0001" x="206" y="284" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy tran0002" x="412" y="284" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy tran0003" x="618" y="284" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy tran0004" x="0" y="426" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy tran0005" x="206" y="426" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons amy tran0006" x="412" y="426" width="204" height="140" frameX="-4" frameY="-8" frameWidth="260" frameHeight="160" />
+<SubTexture name="icons execun idle0000" x="618" y="426" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun idle0001" x="0" y="568" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun idle0002" x="206" y="568" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun idle0003" x="412" y="568" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun lose0000" x="618" y="568" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun lose0001" x="0" y="710" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun lose0002" x="206" y="710" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun lose0003" x="412" y="710" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun tran0000" x="618" y="710" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun tran0001" x="0" y="852" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun tran0002" x="206" y="852" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun tran0003" x="412" y="852" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun tran0004" x="618" y="852" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun tran0005" x="0" y="994" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+<SubTexture name="icons execun tran0006" x="206" y="994" width="204" height="140" frameX="-60" frameY="-8" frameWidth="266" frameHeight="160" />
+</TextureAtlas>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="smv5.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="smv5 back animation0000" x="0" y="121" width="139" height="121" pivotX="-4.2" pivotY="1.4"/>
+	<SubTexture name="smv5 back animation0001" x="0" y="121" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0002" x="0" y="121" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0003" x="278" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0004" x="278" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0005" x="278" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0006" x="139" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0007" x="139" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0008" x="139" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0009" x="0" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0010" x="0" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 back animation0011" x="0" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0000" x="0" y="0" width="139" height="121" pivotX="-4.2" pivotY="1.4"/>
+	<SubTexture name="smv5 yeah animation0001" x="0" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0002" x="0" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0003" x="139" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0004" x="139" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0005" x="139" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0006" x="278" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0007" x="278" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0008" x="278" y="0" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0009" x="0" y="121" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0010" x="0" y="121" width="139" height="121"/>
+	<SubTexture name="smv5 yeah animation0011" x="0" y="121" width="139" height="121"/>
+</TextureAtlas>

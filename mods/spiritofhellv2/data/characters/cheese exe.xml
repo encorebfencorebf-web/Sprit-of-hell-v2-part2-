@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="Cheese_Idle" scale="0.5" isPlayer="true" icon="cheese" holdTime="6.1">
+	<anim name="danceLeft" anim="Cheeseidle instance" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="Cheeseidle instance" x="0" y="0" fps="24" loop="false"/>
+</character>

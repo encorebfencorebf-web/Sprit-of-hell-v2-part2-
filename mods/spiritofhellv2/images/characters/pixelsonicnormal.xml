@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="pixelsonicnormal.png">
+	<!-- Created with Adobe Animate version 20.0.0.17400 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="downpixelsonic0000" x="6" y="6" width="33" height="33"/>
+	<SubTexture name="downpixelsonic0001" x="6" y="6" width="33" height="33"/>
+	<SubTexture name="downpixelsonic0002" x="68" y="6" width="33" height="33"/>
+	<SubTexture name="downpixelsonic0003" x="68" y="6" width="33" height="33"/>
+	<SubTexture name="leftpixelsonic0000" x="130" y="6" width="28" height="41"/>
+	<SubTexture name="leftpixelsonic0001" x="130" y="6" width="28" height="41"/>
+	<SubTexture name="leftpixelsonic0002" x="187" y="6" width="28" height="41"/>
+	<SubTexture name="leftpixelsonic0003" x="187" y="6" width="28" height="41"/>
+	<SubTexture name="pixelsonicidle0000" x="6" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0001" x="6" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0002" x="65" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0003" x="65" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0004" x="124" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0005" x="124" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0006" x="183" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0007" x="183" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0008" x="183" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0009" x="183" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0010" x="183" y="76" width="30" height="42"/>
+	<SubTexture name="pixelsonicidle0011" x="183" y="76" width="30" height="42"/>
+	<SubTexture name="rightpixelsonic0000" x="6" y="147" width="38" height="39"/>
+	<SubTexture name="rightpixelsonic0001" x="6" y="147" width="38" height="39"/>
+	<SubTexture name="rightpixelsonic0002" x="73" y="147" width="38" height="39"/>
+	<SubTexture name="rightpixelsonic0003" x="73" y="147" width="38" height="39"/>
+	<SubTexture name="uppixelsonic0000" x="140" y="147" width="33" height="44"/>
+	<SubTexture name="uppixelsonic0001" x="140" y="147" width="33" height="44"/>
+	<SubTexture name="uppixelsonic0002" x="202" y="147" width="33" height="44"/>
+	<SubTexture name="uppixelsonic0003" x="202" y="147" width="33" height="44"/>
+</TextureAtlas>

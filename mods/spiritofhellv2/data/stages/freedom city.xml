@@ -1,0 +1,26 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/freedom city/" zoom="1.1">
+	<gf/>
+	<combo/>
+	<sprite scrolly="0.5" x="-847" y="-471" sprite="freedomsky" scale="2.875" scrollx="0.5" name="freedomsky"/>
+	<sprite scrolly="0.85" x="-828" y="-146" sprite="freedomback" scale="2.875" scrollx="0.85" name="freedomback"/>
+	<sprite scrolly="0.9" x="-881" y="-169" sprite="freedomcity" scale="2.875" scrollx="0.9" name="freedomcity"/>
+	<sprite x="-1011" y="-152" sprite="freedomground" scale="3.125" name="freedomground"/>
+	<sprite x="-811.72" y="1001.02" sprite="goutes" scale="3.250794" name="goutes">
+		
+		
+		<anim loop="true" x="0" anim="gouttes" fps="24" y="0" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<bf x="656" camxoffset="-300" y="415" camyoffset="-290" scale="3.2"/>
+	<dad x="-1542" camxoffset="400" y="419" camyoffset="-200" scale="1.5"/>
+
+	<solid x="-1600" y="-1800" width="7560" color="0x000000" height="7440" name="black">
+		
+		
+		<property type="float" name="alpha" value="1"/>
+		
+	
+	</solid>
+</stage>

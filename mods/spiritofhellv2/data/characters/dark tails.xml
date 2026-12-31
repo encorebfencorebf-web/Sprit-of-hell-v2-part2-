@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-1000" y="-400" sprite="tellls" scale="0.65" icon="faketails" color="#582018" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="-22" y="-180" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="94" y="-24" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-112" y="-116" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="-36" y="14" fps="24" loop="false"/>
+</character>

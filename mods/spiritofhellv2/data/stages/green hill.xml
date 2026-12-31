@@ -1,0 +1,67 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/green hill/" zoom="0.43">
+	<gf alpha="0" camxoffset="-400"/>
+	<combo/>
+	<sprite scrolly="0.7" x="-1530" y="-1172" sprite="gback" scale="1.1" scrollx="0.7" name="gback">
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="lall" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite scrolly="0.8" x="-93" y="93" sprite="water" scale="2.05" scrollx="0.8" name="water"/>
+	<sprite scrolly="0.98" x="-1619" y="-981" sprite="gwall" scale="1.33" scrollx="0.95" name="gwall"/>
+	<sprite x="-1569" y="569" sprite="oground" scale="1.2" name="oground"/>
+	<sprite x="-9.82" y="146.32" sprite="flowers" scale="5.376313" name="flowers">
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="lall" type="beat" name="idle"/>
+		
+	éé
+	</sprite>
+	<sprite x="-1048" scrolly="0.3" sprite="bloody hill/sky" y="-1024" scale="1.8" alpha="0" name="skyEx" scrollx="0.3"/>
+	<sprite x="-738" scrolly="0.5" sprite="bloody hill/mountainssprite" y="-342" scale="1.7" alpha="0" name="mountainsEx" scrollx="0.5"/>
+	<sprite x="-53" scrolly="0.7" sprite="bloody hill/loop" y="3" scale="1.5" alpha="0" name="loopEx" scrollx="0.7"/>
+	<sprite x="-127" scrolly="0.8" sprite="bloody hill/treee" y="-97" scale="1.5" alpha="0" name="treeeEx" scrollx="0.8"/>
+	<sprite x="-1568" scrolly="0.9" sprite="bloody hill/pilar" y="-661" scale="1.5" alpha="0" name="pilarEx" scrollx="0.9"/>
+	<sprite x="213" sprite="bloody hill/dead_gf" y="-2" scale="1.5" alpha="0" name="dead_gf">
+		
+		
+		<anim loop="true" x="0" anim="Occurrence dead_gf " fps="24" y="0" type="loop" name="idle"/>
+		
+	
+	</sprite>
+	<sprite x="-1176" sprite="bloody hill/plant" y="175" scale="1.5" alpha="0" name="plantEx"/>
+	<sprite x="-1227" y="577" sprite="bloody hill/ground" alpha="0" scale="1.5" name="groundEx"/>
+	<sprite x="1279" sprite="bloody hill/eye" y="295" scale="1.5" alpha="0" name="eyeEx"/>
+	<sprite x="1171" sprite="bloody hill/totem" y="-197" scale="1.5" alpha="0" name="totemEx"/>
+	<dad camxoffset="125" x="-1390" y="-734"/>
+	<bf camxoffset="-300" x="712" scale="2.7" y="203"/>
+	<sprite x="52" y="234" scale="20" name="greenPix" scrollx="0.7" antialiasing="false" scrolly="0.7" sprite="bloody hill/pixel/green" alpha="0"/>
+	<sprite antialiasing="false" x="56" y="-115" sprite="bloody hill/pixel/greenfloor" alpha="0" scale="20" name="greenfloorPix"/>
+	<char scale="4" x="-400" name="pixel sonic" y="354"/> 
+	<char x="998" flip="true" y="255" scale="4" name="pixel bf"/>
+	<sprite x="-1390" y="517" sprite="bloody hill/brouillard" alpha="0" scale="1.3" name="brouillard">
+		
+		
+		<anim x="0" loop="false" y="0" fps="24" anim="brouillard " type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite scrolly="1.5" x="-1670" y="607" sprite="gfirst" scale="1.2" scrollx="1.5" name="gfirst"/>
+	<sprite x="-735" scrolly="1.5" sprite="bloody hill/foreground" y="421" scale="1.5" alpha="0" name="fistEx" scrollx="1.5">
+		
+		
+		<property type="float" name="alpha" value="0"/>
+		
+	
+	</sprite>
+	<sprite x="-1705" y="-835" sprite="bloody hill/blacksonk" alpha="0" scale="1.45" name="blacksonk"/>
+	<solid x="-1600" y="-1800" width="7560" name="black" height="7440" color="0x000000">
+		
+		
+		<property type="float" value="1" name="alpha"/>
+		
+	
+	</solid>
+</stage>

@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character y="-35" sprite="Knuckles_Worried" scale="0.8" icon="knuckles" color="#FF3000">
+	<anim name="idle" anim="Idle KNUX" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="DOWN knux" x="-54" y="-75" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="LEFT KNUX" x="178" y="-43" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Right Knux" x="-101" y="-52" fps="24" loop="false"/>
+	<anim name="singUP" anim="Up Knux" x="-36" y="81" fps="24" loop="false"/>
+	<anim name="dodge" anim="KNUX Dodge" x="-67" y="-41" fps="24" loop="false"/>
+	<anim name="death" anim="Knux DEATH" x="81" y="634" fps="24" loop="false"/>
+</character>

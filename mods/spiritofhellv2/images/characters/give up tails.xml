@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="give up tails.png">
+	
+	
+	<SubTexture name="escape0000" x="1023" y="0" width="582" height="262" frameX="0" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0001" x="1023" y="0" width="582" height="262" frameX="0" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0002" x="0" y="273" width="569" height="262" frameX="-12" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0003" x="0" y="273" width="569" height="262" frameX="-12" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0004" x="0" y="0" width="520" height="271" frameX="-45" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0005" x="0" y="0" width="520" height="271" frameX="-45" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0006" x="522" y="0" width="499" height="270" frameX="-65" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0007" x="522" y="0" width="499" height="270" frameX="-65" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0008" x="571" y="273" width="395" height="262" frameX="-146" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0009" x="571" y="273" width="395" height="262" frameX="-146" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0010" x="968" y="273" width="382" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0011" x="968" y="273" width="382" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0012" x="0" y="537" width="405" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0013" x="0" y="537" width="405" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0014" x="407" y="537" width="406" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0015" x="407" y="537" width="406" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0016" x="815" y="537" width="421" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0017" x="815" y="537" width="421" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0018" x="1238" y="537" width="421" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0019" x="1238" y="537" width="421" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0020" x="0" y="801" width="405" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0021" x="0" y="801" width="405" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="escape0022" x="407" y="801" width="404" height="262" frameX="-160" frameY="0" frameWidth="582" frameHeight="271" />
+	<SubTexture name="give up0000" x="813" y="801" width="575" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0001" x="0" y="1065" width="575" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0002" x="577" y="1065" width="575" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0003" x="577" y="1065" width="575" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0004" x="0" y="1329" width="559" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0005" x="0" y="1329" width="559" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0006" x="561" y="1329" width="558" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0007" x="561" y="1329" width="558" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0008" x="1121" y="1329" width="534" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0009" x="0" y="1593" width="534" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0010" x="536" y="1593" width="536" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0011" x="536" y="1593" width="536" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0012" x="1074" y="1593" width="559" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0013" x="1074" y="1593" width="559" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0014" x="0" y="1857" width="560" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+	<SubTexture name="give up0015" x="0" y="1857" width="560" height="262" frameX="0" frameY="0" frameWidth="575" frameHeight="262" />
+</TextureAtlas>

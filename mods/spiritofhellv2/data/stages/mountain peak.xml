@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/mountain/" zoom="0.28">
+	<gf/>
+	<combo/>
+	<sprite x="-1570" scrolly="0.5" sprite="sky" y="-245" scale="3" name="sky" scrollx="0.5"/>
+	<sprite x="-1578" scrolly="0.7" sprite="grass" y="-245" scale="3" name="grass" scrollx="0.7"/>
+	<sprite x="-1578" scrolly="0.8" sprite="mountains" y="-245" scale="3" name="mountains" scrollx="0.8"/>
+	<sprite x="-1562" scrolly="0.9" sprite="rocks" y="-246" scale="3" name="rocks" scrollx="0.9"/>
+	<sprite scrolly="0.7" x="-1571" y="-1035" sprite="3" alpha="0" scale="3" scrollx="0.7" name="3"/>
+	<sprite scrolly="0.8" x="-1579" y="-988" sprite="1" alpha="0" scale="3" scrollx="0.8" name="1"/>
+	<sprite scrolly="0.9" x="-1579" y="-966" sprite="2" alpha="0" scale="3" scrollx="0.9" name="2"/>
+	<sprite x="-1561" y="-1007" sprite="ground" alpha="0" scale="3" name="ground"/>
+	<bf camxoffset="-210" x="916" camyoffset="-570" y="241" flip="false" scale="5"/>
+	<dad camxoffset="-100" x="-2769" camyoffset="50" y="-317" scale="3"/>
+</stage>

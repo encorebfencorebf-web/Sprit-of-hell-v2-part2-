@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="creamtailsdoll.png">
+<SubTexture name="creamtails idle0000" x="462.468922" y="960.881673" width="462.868982" height="474.040292" frameX="-231.234461" frameY="-308.82625" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails idle0001" x="0" y="960.881673" width="462.468922" height="474.84036" frameX="-231.234461" frameY="-308.026182" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails idle0002" x="1302.994187" y="0" width="465.669399" height="476.440496" frameX="-227.633925" frameY="-306.426046" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails idle0003" x="0" y="484.041142" width="466.069459" height="476.84053" frameX="-226.833805" frameY="-306.026012" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails idle0004" x="466.069459" y="484.041142" width="466.069459" height="476.84053" frameX="-226.833805" frameY="-306.026012" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails left0000" x="2227.131912" y="0" width="456.868088" height="465.239544" frameX="-224.033388" frameY="-316.426896" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails left0001" x="925.337904" y="960.881673" width="456.868088" height="468.83985" frameX="-226.433746" frameY="-312.426556" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails left0002" x="1768.663586" y="937.679701" width="457.668207" height="468.439816" frameX="-225.633626" frameY="-312.426556" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails right0000" x="1759.062155" y="1435.722033" width="438.065285" height="465.639578" frameX="-256.438217" frameY="-319.627168" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails right0001" x="0" y="1435.722033" width="440.065584" height="467.639748" frameX="-256.438217" frameY="-316.82693" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails right0002" x="1320.196751" y="1435.722033" width="438.865405" height="466.439646" frameX="-256.038158" frameY="-316.426896" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails up0000" x="1302.994187" y="476.440496" width="437.665226" height="475.640428" frameX="-254.837979" frameY="-303.625808" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails up0001" x="434.464749" y="0" width="434.464749" height="481.240904" frameX="-255.638098" frameY="-298.425366" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails up0002" x="868.929498" y="0" width="434.064689" height="480.440836" frameX="-255.638098" frameY="-298.8254" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails down0000" x="0" y="1903.361782" width="445.666418" height="449.638218" frameX="-246.436727" frameY="-333.228324" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails down0001" x="2227.131912" y="465.239544" width="442.065882" height="458.038932" frameX="-246.836786" frameY="-323.227474" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails down0002" x="2227.131912" y="923.278477" width="443.66612" height="458.038932" frameX="-246.436727" frameY="-324.027542" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails miss left0000" x="1768.663586" y="0" width="458.468326" height="468.83985" frameX="-224.833507" frameY="-312.426556" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails miss left0001" x="1768.663586" y="468.83985" width="456.868088" height="468.83985" frameX="-226.433746" frameY="-312.426556" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails miss right0000" x="440.065584" y="1435.722033" width="440.065584" height="467.639748" frameX="-256.438217" frameY="-316.82693" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails miss right0001" x="880.131167" y="1435.722033" width="440.065584" height="467.639748" frameX="-256.438217" frameY="-316.82693" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails miss up0000" x="0" y="0" width="434.464749" height="484.041142" frameX="-255.638098" frameY="-295.625128" frameWidth="819.322105" frameHeight="819.269636" />
+<SubTexture name="creamtails miss down0000" x="2227.131912" y="1381.317409" width="442.065882" height="458.038932" frameX="-246.836786" frameY="-323.227474" frameWidth="819.322105" frameHeight="819.269636" />
+</TextureAtlas>

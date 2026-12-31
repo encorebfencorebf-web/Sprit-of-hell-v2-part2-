@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="cheese" scale="0.5" isPlayer="true" icon="cheese" holdTime="6.1">
+	<anim name="danceLeft" anim="idle0" x="0" y="0" fps="24" loop="false" indices="0..13"/>
+	<anim name="danceRight" anim="idle" x="0" y="0" fps="24" loop="false" indices="14..29"/>
+	<anim name="chock" anim="surprised" x="349" y="65" fps="24" loop="false"/>
+</character>

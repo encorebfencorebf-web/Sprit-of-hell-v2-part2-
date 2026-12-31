@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="ctails" scale="2.3" antialiasing="false" camx="130" camy="-30" icon="ctails" color="#FF9966" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left" x="45" y="-28" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="-3" y="-21" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="10" y="30" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right" x="-57" y="-27" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="alt up ctails" x="-4" y="30" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="alt down ctails" x="-2" y="-22" fps="24" loop="false"/>
+	<anim name="singLEFT-alt" anim="alt left ctails" x="49" y="-30" fps="24" loop="false"/>
+	<anim name="singRIGHT-alt" anim="alt right ctails" x="-56" y="-26" fps="24" loop="false"/>
+</character>

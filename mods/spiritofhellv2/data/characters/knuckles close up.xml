@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="nkux" antialiasing="false" icon="knuckles" color="#FF3300">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="-24" y="-7" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="right" x="-1" y="5" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="left" x="-23" y="7" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="53" y="9" fps="24" loop="false"/>
+</character>

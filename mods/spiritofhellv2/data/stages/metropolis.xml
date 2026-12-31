@@ -1,0 +1,71 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/metropolis/" zoom="0.35">
+	<gf/>
+	<combo/>
+	<sprite x="-303" scrolly="0.9" antialiasing="false" sprite="exe/1" y="101" scale="10" name="1" scrollx="0.9"/>
+	<sprite antialiasing="false" x="-230" y="239" sprite="exe/2" scale="10" name="2"/>
+	<sprite x="1869" antialiasing="false" y="400" sprite="exe/DrPingas-pixel" scale="13" name="DrPingas-pixel">
+		
+		
+		<anim x="0" loop="true" y="0" fps="10" anim="DrPingas-pixel idle" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite x="1501" antialiasing="false" y="488" sprite="exe/Tails-pixel" scale="13" name="Tails-pixel">
+		
+		
+		<anim x="0" loop="true" y="0" fps="10" anim="Tails-pixel Idle" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite antialiasing="false" x="-1464" y="313" sprite="exe/Metal-pixel" scale="12" name="Metal-pixel">
+		
+		
+		<anim x="0" loop="true" y="0" fps="10" anim="Metal-pixel Idle" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite scale="2.5" scrolly="0.7" x="-894" y="-279" sprite="pixel/background" scrollx="0.7" name="background"/>
+	<sprite scale="2.5" scrolly="0.8" x="-911" y="-290" sprite="pixel/lol" scrollx="0.8" name="lol"/>
+	<sprite scale="2.5" scrolly="0.9" x="-2900" y="-279" sprite="pixel/pipeslol" scrollx="0.9" name="pipeslol"/>
+	<sprite scale="2.5" x="-900" y="-280" sprite="pixel/groundlol" name="groundlol"/>
+	<sprite x="-1617" antialiasing="false" y="448" sprite="pixel/eggman" scale="13" name="eggman">
+		
+		
+		<anim x="0" loop="true" y="0" fps="22" anim="test" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite x="-1280" antialiasing="false" y="572" sprite="pixel/tails" scale="13" name="tails">
+		
+		
+		<anim x="0" loop="true" y="0" fps="20" anim="test" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite antialiasing="false" x="-963" y="522" sprite="pixel/knuckles" scale="13" name="knuckles">
+		
+		
+		<anim x="0" loop="true" y="0" fps="24" anim="idle" type="beat" name="idle"/>
+		
+	
+	</sprite>
+	<sprite scale="2.5" scrolly="1.2" x="-881" y="-318" sprite="pixel/forepipes" scrollx="1.2" name="forepipes"/>
+	<sprite x="-366" y="85" sprite="black" scale="6.5" name="black"/>
+	<sprite x="-585" scrolly="0.5" sprite="pipes2" y="-189" scale="6" name="pipes2" scrollx="0.5"/>
+	<sprite x="341" scrolly="0.6" sprite="red pipes" y="-116" scale="6" name="red pipes" scrollx="0.6"/>
+	<sprite x="-645" scrolly="0.7" sprite="foreground" y="743" scale="6" name="foreground" scrollx="0.7"/>
+	<sprite x="7" scrolly="0.75" sprite="pipes" y="-214" scale="6" name="pipes" scrollx="0.75"/>
+	<sprite x="2074" scrolly="0.9" sprite="wall" y="239" scale="6" name="wall" scrollx="0.9"/>
+	<sprite x="-1859" scrolly="0.95" sprite="thing" y="-311" scale="6" name="thing" scrollx="0.95"/>
+	<sprite x="-371" sprite="ground" y="1138" scale="6" name="ground"/>
+	<sprite x="-472" y="255" sprite="TAILS_KEEPM" scale="1.4" name="TAILS_KEEPM">
+		<anim x="0" loop="true" y="0" fps="24" anim="Tails KEEP MOVING" type="beat" name="idle"/>
+	</sprite>
+	<sprite x="186" y="62" sprite="EGGMAN_MC" scale="1.2" name="EGGMAN_MC">
+		<anim x="0" loop="true" y="0" fps="24" anim="Eggman_bro is main character" type="beat" name="idle"/>
+	</sprite>
+	<dad x="-1214" camxoffset="215" y="358" camyoffset="-50" scale="1.9"/>
+	<sprite x="1701" scrolly="1.1" sprite="thing2" y="-408" scale="6" name="thing2" scrollx="1.1"/>
+	<bf x="956" camxoffset="-350" y="441" camyoffset="-50" scale="3"/>
+</stage>

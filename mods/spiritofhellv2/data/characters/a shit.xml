@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-1000" y="-1200" sprite="Bf Soul" scale="16" antialiasing="false" camx="-100" camy="500" icon="bfexe" color="#5E799E" holdTime="6.1">
+	<anim name="idle" anim="Bf Soul Idle" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singDOWN" anim="Bf Soul Down" x="0" y="-2" fps="10" loop="false"/>
+	<anim name="singLEFT" anim="Bf Soul Left" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singRIGHT" anim="Bf Soul Right" x="1" y="0" fps="10" loop="false"/>
+	<anim name="singUP" anim="Bf Soul Up" x="0" y="0" fps="10" loop="false"/>
+</character>

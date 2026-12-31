@@ -1,0 +1,34 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/snow/" zoom="0.22">
+	<combo/>
+	<gf x="-1300" scale="2.5" y="388"/>
+	<sprite x="-1023" scrolly="0.3" sprite="../../stages/snow/p2/sky" y="-122" scale="3" name="sky" scrollx="0.3"/>
+	<sprite x="-1014" scrolly="0.5" sprite="../../stages/snow/p2/clouds" y="-1053" scale="3" name="clouds" scrollx="0.5"/>
+	<sprite x="-550" scrolly="0.6" sprite="../../stages/snow/p2/far ground buildings" y="-160" scale="3" name="far ground buildings" scrollx="0.6"/>
+	<sprite x="993" scrolly="0.7" sprite="../../stages/snow/p2/front building 3" y="261" scale="3" name="front building 3" scrollx="0.7"/>
+	<sprite x="1313" scrolly="0.8" sprite="../../stages/snow/p2/front building 2" y="-343" scale="3" name="front building 2" scrollx="0.8"/>
+	<sprite x="1832" scrolly="0.9" sprite="../../stages/snow/p2/front building 1" y="-191" scale="3" name="front building 1" scrollx="0.9"/>
+	<sprite x="-1907" scrolly="0.7" sprite="../../stages/snow/p2/front building 6" y="62" scale="3" name="front building 6" scrollx="0.7"/>
+	<sprite x="-2425" scrolly="0.8" sprite="../../stages/snow/p2/front building 5" y="153" scale="3" name="front building 5" scrollx="0.8"/>
+	<sprite x="-2693" scrolly="0.9" sprite="../../stages/snow/p2/front building 4" y="-77" scale="3" name="front building 4" scrollx="0.9"/>
+	<sprite x="-1031" scrolly="0.95" sprite="../../stages/snow/p2/fag" y="763" scale="3" name="fag" scrollx="0.95"/>
+	<sprite x="-1023" sprite="../../stages/snow/p2/gound" y="595" scale="3" name="gound"/>
+	<sprite x="-714" y="413" sprite="black" scale="8" name="blacko"/>
+	<sprite x="-1031" scrolly="0.7" sprite="snowbg" y="-238" scale="3.25" name="snowbg" scrollx="0.7"/>
+	<sprite x="-1031" scrolly="0.8" sprite="snowbgg" y="126" scale="3.25" name="snowbgg" scrollx="0.8"/>
+	<sprite x="-1032" scrolly="0.9" sprite="snowip" y="23" scale="3.25" name="snowip" scrollx="0.9"/>
+	<sprite x="-564" y="904" sprite="smoke" scale="4" name="smoke"/>
+	<sprite x="-1039" y="-80" sprite="snowground" scale="3.25" name="snowground"/>
+	<bf x="689" camxoffset="50" flip="false" y="489" camyoffset="-380" scale="1.1"/>
+	<dad x="-1192" camxoffset="600" y="226" camyoffset="50" scale="2.2"/>
+	<sprite x="-378.81" y="-286.87" sprite="neige" scale="14.751351" name="neige"/>
+	<sprite x="-994.73" y="356.99" sprite="vent" scale="7.499542" name="vent"/>
+	<solid x="-4084" y="-1772" width="7560" color="0x000000" height="7440" name="black">
+		
+		
+		<property type="float" value="1" name="alpha"/>
+		
+		
+	
+	</solid>
+</stage>

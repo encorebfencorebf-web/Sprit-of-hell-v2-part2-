@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="2254.98" y="42.23" sprite="tails" scale="4.625424" camx="-1200" isPlayer="true" icon="tails" color="#F56B12" holdTime="6.1">
+	<anim name="idle" anim="Tail_Sad idle " x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="Tail_Sad NOTE DOWN" x="28" y="-34.79" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="Tail_Sad NOTE RIGHT" x="10" y="2.8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="Tail_Sad NOTE LEFT" x="-12.8" y="-7.6" fps="24" loop="false"/>
+	<anim name="singUP" anim="Tail_Sad NOTE UP" x="-12.4" y="2" fps="24" loop="false"/>
+	<anim name="spindash" anim="Tail spindash" x="67.6" y="0.8" fps="19" loop="false"/>
+</character>

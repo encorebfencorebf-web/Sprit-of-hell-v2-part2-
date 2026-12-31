@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Crazy_Exeller.png">
+	
+	
+	<SubTexture name="IDLECRAZY instance 10000" x="0" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10001" x="0" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10002" x="245.214966" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10003" x="245.214966" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10004" x="490.429932" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10005" x="490.429932" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10006" x="735.644897" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10007" x="735.644897" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10008" x="980.859863" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10009" x="980.859863" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10010" x="1226.074829" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10011" x="1226.074829" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10012" x="1471.289795" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10013" x="1471.289795" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10014" x="1716.504761" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10015" x="1716.504761" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10016" x="1716.504761" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="IDLECRAZY instance 10017" x="1716.504761" y="0" width="245.214966" height="306.725098" />
+	<SubTexture name="LEFT instance 10000" x="1961.719727" y="0" width="302.418457" height="319.921875" frameX="0" frameY="-0.799805" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10001" x="1961.719727" y="0" width="302.418457" height="319.921875" frameX="0" frameY="-0.799805" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10002" x="2264.138184" y="0" width="302.018433" height="319.12207" frameX="-0.400024" frameY="-1.599609" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10003" x="2264.138184" y="0" width="302.018433" height="319.12207" frameX="-0.400024" frameY="-1.599609" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10004" x="2566.156616" y="0" width="300.818359" height="319.921875" frameX="-1.600098" frameY="-0.799805" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10005" x="2866.974976" y="0" width="302.018433" height="320.72168" frameX="-0.400024" frameY="0" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10006" x="2866.974976" y="0" width="302.018433" height="320.72168" frameX="-0.400024" frameY="0" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10007" x="0" y="320.72168" width="302.018433" height="320.72168" frameX="-0.400024" frameY="0" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10008" x="0" y="320.72168" width="302.018433" height="320.72168" frameX="-0.400024" frameY="0" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10009" x="0" y="320.72168" width="302.018433" height="320.72168" frameX="-0.400024" frameY="0" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10010" x="0" y="320.72168" width="302.018433" height="320.72168" frameX="-0.400024" frameY="0" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10011" x="0" y="320.72168" width="302.018433" height="320.72168" frameX="-0.400024" frameY="0" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="LEFT instance 10012" x="0" y="320.72168" width="302.018433" height="320.72168" frameX="-0.400024" frameY="0" frameWidth="302.418457" frameHeight="320.72168" />
+	<SubTexture name="Right instance 10000" x="302.018433" y="320.72168" width="291.617798" height="269.53418" frameX="0" frameY="-7.598145" frameWidth="291.617798" frameHeight="277.132324" />
+	<SubTexture name="Right instance 10001" x="302.018433" y="320.72168" width="291.617798" height="269.53418" frameX="0" frameY="-7.598145" frameWidth="291.617798" frameHeight="277.132324" />
+	<SubTexture name="Right instance 10002" x="593.63623" y="320.72168" width="291.617798" height="269.53418" frameX="0" frameY="-7.598145" frameWidth="291.617798" frameHeight="277.132324" />
+	<SubTexture name="Right instance 10003" x="593.63623" y="320.72168" width="291.617798" height="269.53418" frameX="0" frameY="-7.598145" frameWidth="291.617798" frameHeight="277.132324" />
+	<SubTexture name="Right instance 10004" x="885.254028" y="320.72168" width="291.617798" height="273.533203" frameX="0" frameY="-3.599121" frameWidth="291.617798" frameHeight="277.132324" />
+	<SubTexture name="Right instance 10005" x="1176.871826" y="320.72168" width="291.617798" height="276.732422" frameX="0" frameY="-0.399902" frameWidth="291.617798" frameHeight="277.132324" />
+	<SubTexture name="Right instance 10006" x="1176.871826" y="320.72168" width="291.617798" height="276.732422" frameX="0" frameY="-0.399902" frameWidth="291.617798" frameHeight="277.132324" />
+	<SubTexture name="Right instance 10007" x="1468.489624" y="320.72168" width="291.617798" height="277.132324" />
+	<SubTexture name="Right instance 10008" x="1468.489624" y="320.72168" width="291.617798" height="277.132324" />
+	<SubTexture name="Right instance 10009" x="1468.489624" y="320.72168" width="291.617798" height="277.132324" />
+	<SubTexture name="Right instance 10010" x="1468.489624" y="320.72168" width="291.617798" height="277.132324" />
+	<SubTexture name="Right instance 10011" x="1468.489624" y="320.72168" width="291.617798" height="277.132324" />
+	<SubTexture name="Right instance 10012" x="1468.489624" y="320.72168" width="291.617798" height="277.132324" />
+	<SubTexture name="UP instance 10000" x="1760.107422" y="320.72168" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10001" x="1760.107422" y="320.72168" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10002" x="2086.927368" y="320.72168" width="329.220093" height="348.314941" />
+	<SubTexture name="UP instance 10003" x="2086.927368" y="320.72168" width="329.220093" height="348.314941" />
+	<SubTexture name="UP instance 10004" x="2416.147461" y="320.72168" width="326.019897" height="348.314941" frameX="-3.200195" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10005" x="2742.167358" y="320.72168" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10006" x="0" y="669.036621" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10007" x="326.819946" y="669.036621" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10008" x="326.819946" y="669.036621" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10009" x="326.819946" y="669.036621" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10010" x="326.819946" y="669.036621" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10011" x="326.819946" y="669.036621" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="UP instance 10012" x="326.819946" y="669.036621" width="326.819946" height="348.314941" frameX="-2.400146" frameY="0" frameWidth="329.220093" frameHeight="348.314941" />
+	<SubTexture name="down instance 10000" x="653.639893" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10001" x="653.639893" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10002" x="907.255371" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10003" x="907.255371" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10004" x="1160.87085" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10005" x="1414.486328" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10006" x="1414.486328" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10007" x="1668.101807" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10008" x="1668.101807" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10009" x="1668.101807" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10010" x="1668.101807" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10011" x="1668.101807" y="669.036621" width="253.615479" height="262.73584" />
+	<SubTexture name="down instance 10012" x="1668.101807" y="669.036621" width="253.615479" height="262.73584" />
+</TextureAtlas>

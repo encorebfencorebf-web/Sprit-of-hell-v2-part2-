@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="amyexe.png">
+<SubTexture name="amyexe idle0000" x="517.157207" y="1238.592877" width="520.756909" height="585.902023" frameX="-160.786695" frameY="-233.16101" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe idle0001" x="0" y="1238.592877" width="517.157207" height="587.501756" frameX="-161.986596" frameY="-231.561277" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe idle0002" x="505.558166" y="642.292593" width="509.557836" height="595.500418" frameX="-163.586464" frameY="-223.562615" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe idle0003" x="830.731259" y="0" width="507.158034" height="596.700217" frameX="-163.186497" frameY="-222.362816" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe idle0004" x="0" y="642.292593" width="505.558166" height="596.300284" frameX="-163.186497" frameY="-222.762749" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe right0000" x="1337.889293" y="0" width="590.751117" height="588.701555" frameX="-183.184842" frameY="-230.361478" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe right0001" x="1337.889293" y="588.701555" width="560.753599" height="588.701555" frameX="-187.584478" frameY="-230.361478" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe left0000" x="1928.64041" y="0" width="488.35959" height="574.303963" frameX="-139.188483" frameY="-244.75907" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe left0001" x="1037.914116" y="1238.592877" width="480.360252" height="581.102826" frameX="-151.587457" frameY="-237.960207" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe up0000" x="0" y="0" width="400.366871" height="642.292593" frameX="-211.582492" frameY="-176.77044" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe up0001" x="400.366871" y="0" width="430.364389" height="617.096807" frameX="-199.183518" frameY="-201.966226" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe down0000" x="617.148933" y="1826.094633" width="612.749297" height="551.107841" frameX="-111.990733" frameY="-267.955191" frameWidth="819.132219" frameHeight="819.063033" />
+<SubTexture name="amyexe down0001" x="0" y="1826.094633" width="617.148933" height="565.905367" frameX="-115.190468" frameY="-253.157666" frameWidth="819.132219" frameHeight="819.063033" />
+</TextureAtlas>

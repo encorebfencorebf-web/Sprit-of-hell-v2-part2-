@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="cream sad" scale="0.5" isPlayer="true" icon="cream" color="#E94762" holdTime="6.1">
+	<anim name="idle" anim="idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="down" x="71" y="-11" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="right" x="105" y="3" fps="24" loop="false"/>
+	<anim name="singUP" anim="up" x="39" y="89" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="left" x="2" y="1" fps="24" loop="false"/>
+	<anim name="yoyo" anim="surprise" x="58" y="46" fps="24" loop="false"/>
+	<anim name="shivers" anim="shivers" x="0" y="0" fps="24" loop="false"/>
+	<anim name="dodge" anim="dodge" x="52" y="1" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="miss down" x="71" y="-11" fps="24" loop="false"/>
+	<anim name="singUpmiss" anim="miss up" x="39" y="89" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="miss right" x="105" y="3" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="miss left" x="3" y="1" fps="24" loop="false"/>
+</character>

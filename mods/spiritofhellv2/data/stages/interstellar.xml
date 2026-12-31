@@ -1,0 +1,25 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/interstellar/" zoom="0.35">
+	<gf/>
+	<combo/>
+	<bf x="-747" camxoffset="350" flip="false" y="-300" camyoffset="200" scale="1.4"/>
+	<dad x="1743" camxoffset="-750" y="-295" camyoffset="100" scale="2"/>
+	<sprite antialiasing="false" x="-1002" y="115" sprite="ship" scale="6.5" name="ship">
+		
+		
+		
+		
+		<anim x="0" loop="true" y="0" fps="13" anim="ship idle" type="beat" name="idle"/>
+		
+		
+	
+	
+	</sprite>
+	<sprite antialiasing="false" x="-10" y="-219" sprite="wind" scale="4.5" name="wind">
+		
+		
+		<anim loop="true" x="0" anim="wind idle" fps="24" y="0" type="beat" name="idle"/>
+		
+	
+	</sprite>
+</stage>

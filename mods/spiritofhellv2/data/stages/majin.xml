@@ -1,0 +1,26 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/majin forest/" zoom="0.45">
+	<gf camxoffset="400"/>
+	<combo/>
+	<sprite x="-1539" y="-522" sprite="bluemajin2" scale="1.35" name="bluemajin2"/>
+	<sprite x="-1540" scrolly="0.8" sprite="bluemajin" y="-614" name="bluemajin" scrollx="0.8"/>
+	<sprite x="-1503" sprite="majinground" y="-645" scale="1.05" name="majinground"/>
+	<sprite scrolly="0.9" x="286.67" y="41.62" sprite="majin2" alpha="0" scale="4.501099" scrollx="0.9" name="majin2"/>
+	<sprite x="-1532" scrolly="0.98" sprite="bluetree" y="-545" name="bluetree" scrollx="0.95"/>
+	<sprite x="91.5" y="521.42" sprite="majin" alpha="0" scale="4.75116" name="majin"/>
+	<bf x="-906" camxoffset="200" flip="false" y="468" scale="1.2"/>
+	<dad scale="1.45" x="1084" camxoffset="-500" y="405"/>
+	<sprite x="-1043" scrolly="1.5" sprite="frontmajin" y="-348" scale="0.95" name="frontmajin" scrollx="1.5"/>
+	<solid x="-4906" y="-2560" width="10000" name="black" color="#000000" height="12000">
+		
+		
+		
+		
+		<property type="float" name="alpha" value="1"/>
+		
+		
+		
+	
+	
+	</solid>
+</stage>

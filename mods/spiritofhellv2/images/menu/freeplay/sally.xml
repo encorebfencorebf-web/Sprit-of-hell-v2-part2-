@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sally.png">
+<SubTexture name="alive0000" x="0" y="0" width="1424" height="1499" frameX="0" frameY="-1" frameWidth="1405" frameHeight="1481" />
+<SubTexture name="dead0000" x="1424" y="0" width="1424" height="1499" frameX="0" frameY="-1" frameWidth="1405" frameHeight="1481" />
+</TextureAtlas>

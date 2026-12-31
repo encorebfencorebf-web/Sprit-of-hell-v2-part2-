@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="114.36" y="-1785.65" sprite="exeller close" scale="3.874553" camx="400" camy="650" icon="exeller" color="#220C8E" holdTime="6.1">
+	<anim name="idle" anim="exeller close idle" x="0" y="0" fps="10" loop="false"/>
+	<anim name="singDOWN" anim="exeller close down" x="-10.4" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="exeller close left" x="13.6" y="-0.8" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="exeller close right" x="-0.8" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="exeller close up" x="-5.6" y="0" fps="24" loop="false"/>
+</character>

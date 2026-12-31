@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="700" y="65" sprite="tailspixel" scale="17" antialiasing="false" flipX="true" camx="-450" isPlayer="true" icon="tails" color="#FF8201" holdTime="6.1">
+	<anim name="singDOWN" anim="tailsdown" x="1" y="0" fps="24" loop="false"/>
+	<anim name="idle" anim="tailsidle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="tailsleft" x="-1" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="tailsright" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="tailsup" x="0" y="0" fps="24" loop="false"/>
+</character>

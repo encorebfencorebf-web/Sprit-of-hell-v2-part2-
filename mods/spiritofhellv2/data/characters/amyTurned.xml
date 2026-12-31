@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="amyturned" scale="2" flipX="true" camx="-600" camy="-200" icon="amy" color="#FF98FE" holdTime="6.1">
+	<anim name="singDOWN" anim="down0" x="-15" y="-30" fps="24" loop="false"/>
+	<anim name="idle" anim="idle0" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="left0" x="70" y="15" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="right0" x="-10" y="5" fps="24" loop="false"/>
+	<anim name="singUP" anim="up0" x="8" y="12" fps="24" loop="false"/>
+</character>

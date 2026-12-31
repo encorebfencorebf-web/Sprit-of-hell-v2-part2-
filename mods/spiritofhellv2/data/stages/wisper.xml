@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/whisper/" zoom="0.7">
+	<ext script="hud whisper"/>
+	<gf/>
+	<combo/>
+	<bf/>
+	<sprite x="-319" y="-88" sprite="whisper" name="whisper"/>
+	<sprite x="-316" y="-301" sprite="whisperplat" scale="1.3" name="whisperplat"/>
+	<dad x="485" camxoffset="-50" y="387" camyoffset="100"/>
+</stage>

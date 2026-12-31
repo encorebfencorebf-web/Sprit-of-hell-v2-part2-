@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="waves2.png">
+	
+	
+	<SubTexture name="Occurrence WAVE 2 10000" x="0" y="0" width="567" height="336" frameX="-3.1992" frameY="0" frameWidth="574.6597" frameHeight="339.5171" />
+	<SubTexture name="Occurrence WAVE 2 10001" x="0" y="0" width="567" height="336" frameX="-3.1992" frameY="0" frameWidth="574.6597" frameHeight="339.5171" />
+	<SubTexture name="Occurrence WAVE 2 10002" x="567" y="0" width="566" height="336" frameX="-7.998" frameY="-3.5991" frameWidth="574.6597" frameHeight="339.5171" />
+	<SubTexture name="Occurrence WAVE 2 10003" x="567" y="0" width="566" height="336" frameX="-7.998" frameY="-3.5991" frameWidth="574.6597" frameHeight="339.5171" />
+	<SubTexture name="Occurrence WAVE 2 10004" x="0" y="336" width="566" height="336" frameX="0" frameY="-0.7998" frameWidth="574.6597" frameHeight="339.5171" />
+	<SubTexture name="Occurrence WAVE 2 10005" x="0" y="336" width="566" height="336" frameX="0" frameY="-0.7998" frameWidth="574.6597" frameHeight="339.5171" />
+</TextureAtlas>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Exeller2Formas.png">
+<SubTexture name="Exeller2Formas Idle0000" x="122" y="0" width="39" height="49" frameX="-43" frameY="-53" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Idle0001" x="43" y="106" width="35" height="47" frameX="-45" frameY="-58" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Idle0002" x="78" y="106" width="37" height="47" frameX="-44" frameY="-56" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Idle0003" x="122" y="49" width="39" height="48" frameX="-43" frameY="-54" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Idle0004" x="122" y="0" width="39" height="49" frameX="-43" frameY="-53" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Up0000" x="0" y="0" width="41" height="54" frameX="-43" frameY="-41" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Up0001" x="41" y="0" width="38" height="53" frameX="-45" frameY="-39" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Up0002" x="0" y="0" width="41" height="54" frameX="-43" frameY="-41" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Down0000" x="42" y="54" width="47" height="50" frameX="-40" frameY="-61" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Down0001" x="0" y="106" width="43" height="48" frameX="-39" frameY="-63" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Down0002" x="42" y="54" width="47" height="50" frameX="-40" frameY="-61" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Right0000" x="161" y="0" width="47" height="46" frameX="-57" frameY="-56" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Right0001" x="0" y="154" width="49" height="45" frameX="-58" frameY="-57" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Right0002" x="161" y="0" width="47" height="46" frameX="-57" frameY="-56" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Left0000" x="0" y="54" width="42" height="52" frameX="-37" frameY="-50" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Left0001" x="79" y="0" width="43" height="53" frameX="-33" frameY="-49" frameWidth="142" frameHeight="161" />
+<SubTexture name="Exeller2Formas Left0002" x="0" y="54" width="42" height="52" frameX="-37" frameY="-50" frameWidth="142" frameHeight="161" />
+</TextureAtlas>

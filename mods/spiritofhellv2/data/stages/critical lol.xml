@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/critical soul/" zoom="0.22">
+	<gf/>
+	<combo/>
+	<sprite scrolly="0.8" x="-2045" y="-521" sprite="bg" scale="2" scrollx="0.8" name="bg"/>
+	<sprite scrolly="0.8" x="-2015" y="-480" sprite="sky" scale="2" scrollx="0.8" name="sky"/>
+	<sprite scrolly="0.9" x="-2024" y="-334" sprite="clouds" scale="2" scrollx="0.9" name="clouds"/>
+	<bf x="874" camxoffset="-210" flip="false" y="541" camyoffset="-50" scale="4.2"/>
+	<dad x="-1548" camxoffset="-100" y="433" camyoffset="50" scale="4"/>
+</stage>

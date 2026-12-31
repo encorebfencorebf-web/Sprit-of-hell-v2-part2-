@@ -1,0 +1,25 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/dark train/" zoom="0.15">
+	<gf/>
+	<combo/>
+	<sprite x="-2081" scrolly="0.9" sprite="darkbg" y="374" scale="4.5" name="darkbg" scrollx="0.9"/>
+	<sprite x="-2111" sprite="ground" y="422" scale="4.5" name="ground"/>
+	<bf x="2461" camxoffset="-210" y="665" camyoffset="-50" scale="7"/>
+	<sprite x="-2094" scrolly="0.99" sprite="chairs" y="352" scale="4.5" name="chairs" scrollx="0.99"/>
+	<dad x="-3546" camxoffset="-100" y="1725" camyoffset="50" scale="7.7"/>
+	<sprite x="-1966" scrolly="1.15" sprite="light" y="804" scale="4.5" alpha="0.1" name="light" scrollx="1.15"/>
+	<sprite x="-2013" scrolly="1.15" sprite="lamp" y="389" scale="4.5" name="lamp" scrollx="1.15"/>
+	<sprite x="-2343" y="-16" sprite="blacksonk" alpha="0" scale="3" name="blacksonk"/>
+	<solid x="-6394" y="-2707" width="10000000" height="12000" color="#000000" name="black">
+		
+		
+		
+		
+		<property type="float" name="alpha" value="1"/>
+		
+		
+		
+	
+	
+	</solid>
+</stage>

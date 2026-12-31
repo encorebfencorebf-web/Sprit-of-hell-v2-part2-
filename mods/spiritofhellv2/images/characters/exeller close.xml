@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="exeller close.png">
+<SubTexture name="exeller close idle0000" x="0" y="830.10501" width="379.239566" height="387.248988" frameX="-206.821578" frameY="-432.054656" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close idle0001" x="1166.521703" y="388.44914" width="378.039441" height="388.049089" frameX="-206.421536" frameY="-431.254555" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close idle0002" x="733.676544" y="438.855516" width="372.438856" height="390.849443" frameX="-199.620826" frameY="-428.4542" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close idle0003" x="0" y="438.855516" width="367.238314" height="391.249494" frameX="-196.020451" frameY="-428.05415" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close idle0004" x="367.238314" y="438.855516" width="366.43823" height="391.249494" frameX="-195.620409" frameY="-428.05415" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close idle0005" x="367.238314" y="438.855516" width="366.43823" height="391.249494" frameX="-195.620409" frameY="-428.05415" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close idle0006" x="367.238314" y="438.855516" width="366.43823" height="391.249494" frameX="-195.620409" frameY="-428.05415" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close right0000" x="1166.521703" y="0" width="389.240609" height="388.44914" frameX="-260.027129" frameY="-430.854504" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close right0001" x="379.239566" y="830.10501" width="386.440317" height="380.848178" frameX="-266.427796" frameY="-438.455466" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close right0002" x="765.679883" y="830.10501" width="388.840568" height="379.648026" frameX="-264.027546" frameY="-439.655617" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close right0003" x="765.679883" y="830.10501" width="388.840568" height="379.648026" frameX="-264.027546" frameY="-439.655617" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close left0000" x="0" y="1217.353998" width="369.238523" height="363.646002" frameX="-119.212437" frameY="-455.657642" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close left0001" x="1154.520451" y="830.10501" width="358.437396" height="377.247723" frameX="-130.413606" frameY="-442.055921" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close left0002" x="1555.762312" y="0" width="361.237688" height="374.447368" frameX="-126.013147" frameY="-444.856275" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close left0003" x="1555.762312" y="0" width="361.237688" height="374.447368" frameX="-126.013147" frameY="-444.856275" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close up0000" x="0" y="0" width="388.440526" height="438.855516" frameX="-200.42091" frameY="-380.448128" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close up0001" x="780.081386" y="0" width="386.440317" height="420.853239" frameX="-203.221202" frameY="-398.450405" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close up0002" x="388.440526" y="0" width="391.64086" height="421.253289" frameX="-197.620618" frameY="-398.050354" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close up0003" x="388.440526" y="0" width="391.64086" height="421.253289" frameX="-197.620618" frameY="-398.050354" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close down0000" x="1159.320952" y="1217.353998" width="407.242487" height="355.244939" frameX="-260.42717" frameY="-464.058704" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close down0001" x="369.238523" y="1217.353998" width="393.241027" height="361.245698" frameX="-263.227462" frameY="-458.057945" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close down0002" x="762.479549" y="1217.353998" width="396.841402" height="361.245698" frameX="-260.027129" frameY="-458.057945" frameWidth="819.285476" frameHeight="819.303644" />
+<SubTexture name="exeller close down0003" x="762.479549" y="1217.353998" width="396.841402" height="361.245698" frameX="-260.027129" frameY="-458.057945" frameWidth="819.285476" frameHeight="819.303644" />
+</TextureAtlas>

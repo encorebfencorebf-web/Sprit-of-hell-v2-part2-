@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="susmaybesonic.png">
+<SubTexture name="susmaybesonic idle0000" x="698.874309" y="557.267753" width="352.837516" height="547.666586" frameX="-221.623564" frameY="-219.626702" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic idle0001" x="348.037006" y="557.267753" width="350.837303" height="548.866732" frameX="-221.623564" frameY="-218.826605" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic idle0002" x="0" y="557.267753" width="348.037006" height="550.466926" frameX="-214.822841" frameY="-217.626459" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic idle0003" x="715.276053" y="0" width="348.037006" height="552.067121" frameX="-213.622714" frameY="-216.026265" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic idle0004" x="367.63909" y="0" width="347.636963" height="552.867218" frameX="-212.822629" frameY="-215.226167" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic right0000" x="470.450021" y="1107.734679" width="457.64866" height="530.064446" frameX="-236.825181" frameY="-236.028696" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic right0001" x="1432.552318" y="0" width="448.447682" height="539.665613" frameX="-233.224798" frameY="-226.427529" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic up0000" x="0" y="0" width="367.63909" height="557.267753" frameX="-188.420034" frameY="-212.425827" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic up0001" x="1063.313058" y="0" width="369.23926" height="551.267023" frameX="-188.820077" frameY="-218.426556" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic down0000" x="1051.711825" y="557.267753" width="378.840281" height="486.059095" frameX="-234.024883" frameY="-281.234193" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic down0001" x="1432.552318" y="539.665613" width="375.63994" height="487.259241" frameX="-222.023607" frameY="-279.633998" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic left0000" x="928.098681" y="1107.734679" width="477.250744" height="528.8643" frameX="-118.812633" frameY="-238.829037" frameWidth="819.287112" frameHeight="819.299611" />
+<SubTexture name="susmaybesonic left0001" x="0" y="1107.734679" width="470.450021" height="537.265321" frameX="-122.813058" frameY="-230.428016" frameWidth="819.287112" frameHeight="819.299611" />
+</TextureAtlas>

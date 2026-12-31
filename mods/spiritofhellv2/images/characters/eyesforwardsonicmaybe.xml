@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="eyesforwardsonicmaybe.png">
+<SubTexture name="eyesforwardsonicmaybe idle0000" x="720.322504" y="556.732312" width="351.962134" height="548.333333" frameX="-221.976119" frameY="-218.773401" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe idle0001" x="369.160284" y="556.732312" width="351.16222" height="549.133236" frameX="-221.976119" frameY="-218.37345" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe idle0002" x="1062.685671" y="0" width="347.962565" height="551.132993" frameX="-215.576807" frameY="-216.773645" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe idle0003" x="715.123064" y="0" width="347.562608" height="551.932896" frameX="-213.577022" frameY="-215.973742" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe idle0004" x="367.560456" y="0" width="347.562608" height="552.732798" frameX="-212.777108" frameY="-215.173839" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe right0000" x="470.349398" y="1107.865305" width="456.750861" height="531.535376" frameX="-236.774527" frameY="-234.371505" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe right0001" x="1410.648236" y="0" width="448.351764" height="539.534403" frameX="-233.174914" frameY="-226.372478" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe left0000" x="927.100258" y="1107.865305" width="477.548623" height="526.735959" frameX="-118.387263" frameY="-240.770727" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe left0001" x="0" y="1107.865305" width="470.349398" height="537.134695" frameX="-122.78679" frameY="-230.371991" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe up0000" x="0" y="0" width="367.560456" height="556.732312" frameX="-188.379733" frameY="-212.774131" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe up0001" x="0" y="556.732312" width="369.160284" height="551.132993" frameX="-188.77969" frameY="-218.37345" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe down0000" x="1404.648881" y="1107.865305" width="378.359294" height="486.34087" frameX="-233.974828" frameY="-280.765864" frameWidth="819.111876" frameHeight="819.100413" />
+<SubTexture name="eyesforwardsonicmaybe down0001" x="1410.648236" y="539.534403" width="375.559596" height="487.140773" frameX="-221.976119" frameY="-279.56601" frameWidth="819.111876" frameHeight="819.100413" />
+</TextureAtlas>

@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/bingo/" zoom="1.0">
+	<combo/>
+	<sprite x="1029" sprite="house" y="213.5" scale="2.000488" name="house"/>
+	<sprite scrolly="0.75" x="923" y="314.5" sprite="bingobg" zoomfactor="0.85" scale="2.000488" scrollx="0.85" name="bingobg"/>
+	<sprite x="-245" y="429" sprite="bingoground" scale="0.8" name="bingoground"/>
+	<sprite x="370" y="280" sprite="balls" scale="0.8" name="balls" scrollx="0.9"/>
+	<gf x="1239" camxoffset="175" y="296" camyoffset="120"/>
+	<dad camxoffset="-100" x="1843" flip="true" y="351"/>
+	<bf x="1047" flip="false" y="383"/>
+</stage>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="give up sally exe.png">
+	
+	
+	<SubTexture name="escape0000" x="0" y="0" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0001" x="0" y="0" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0002" x="274" y="0" width="270" height="462" frameX="-1" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0003" x="274" y="0" width="270" height="462" frameX="-1" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0004" x="546" y="0" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0005" x="546" y="0" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0006" x="546" y="0" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0007" x="820" y="0" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0008" x="0" y="464" width="270" height="462" frameX="-1" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0009" x="0" y="464" width="270" height="462" frameX="-1" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0010" x="272" y="464" width="270" height="462" frameX="-1" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0011" x="272" y="464" width="270" height="462" frameX="-1" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0012" x="544" y="464" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0013" x="544" y="464" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0014" x="544" y="464" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="escape0015" x="544" y="464" width="272" height="462" frameX="0" frameY="0" frameWidth="272" frameHeight="462" />
+	<SubTexture name="give up0000" x="818" y="464" width="271" height="462" frameX="0" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0001" x="818" y="464" width="271" height="462" frameX="0" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0002" x="0" y="928" width="270" height="462" frameX="-1" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0003" x="0" y="928" width="270" height="462" frameX="-1" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0004" x="272" y="928" width="271" height="462" frameX="0" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0005" x="272" y="928" width="271" height="462" frameX="0" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0006" x="545" y="928" width="271" height="462" frameX="0" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0007" x="545" y="928" width="271" height="462" frameX="0" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0008" x="818" y="928" width="270" height="462" frameX="-1" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0009" x="818" y="928" width="270" height="462" frameX="-1" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0010" x="0" y="1392" width="270" height="462" frameX="-1" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0011" x="0" y="1392" width="270" height="462" frameX="-1" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0012" x="272" y="1392" width="271" height="462" frameX="0" frameY="0" frameWidth="271" frameHeight="462" />
+	<SubTexture name="give up0013" x="272" y="1392" width="271" height="462" frameX="0" frameY="0" frameWidth="271" frameHeight="462" />
+</TextureAtlas>

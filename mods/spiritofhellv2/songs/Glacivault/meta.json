@@ -1,0 +1,14 @@
+{
+	"beatsPerMeasure": 4,
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"bpm": 90,
+	"difficulties":["","hard"],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "Glacivault",
+	"icon": "Icon",
+	"name": "Glacivault",
+	"color": "#FFFFFF"
+}

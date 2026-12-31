@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="amy.png" width="1345" height="1431">
+	<SubTexture name="amy 10000" x="0" y="479" width="447" height="482.5" frameX="-7" frameY="-0" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10001" x="0" y="479" width="447" height="482.5" frameX="-7" frameY="-0" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10002" x="0" y="479" width="447" height="482.5" frameX="-7" frameY="-0" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10003" x="453" y="0" width="451.5" height="480" frameX="-1.5" frameY="-2.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10004" x="453" y="0" width="451.5" height="480" frameX="-1.5" frameY="-2.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10005" x="453" y="0" width="451.5" height="480" frameX="-1.5" frameY="-2.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10006" x="0" y="0" width="453" height="479" frameX="-0" frameY="-3.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10007" x="0" y="0" width="453" height="479" frameX="-0" frameY="-3.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10008" x="0" y="0" width="453" height="479" frameX="-0" frameY="-3.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10009" x="447" y="480" width="452" height="475" frameX="-1" frameY="-7.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10010" x="447" y="480" width="452" height="475" frameX="-1" frameY="-7.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10011" x="447" y="480" width="452" height="475" frameX="-1" frameY="-7.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10012" x="447" y="955" width="446" height="468.5" frameX="-7" frameY="-13.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10013" x="447" y="955" width="446" height="468.5" frameX="-7" frameY="-13.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10014" x="447" y="955" width="446" height="468.5" frameX="-7" frameY="-13.5" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10015" x="0" y="961.5" width="442" height="469" frameX="-11" frameY="-13" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10016" x="0" y="961.5" width="442" height="469" frameX="-11" frameY="-13" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10017" x="0" y="961.5" width="442" height="469" frameX="-11" frameY="-13" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10018" x="904.5" y="0" width="440" height="473" frameX="-13" frameY="-9" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10019" x="904.5" y="0" width="440" height="473" frameX="-13" frameY="-9" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10020" x="904.5" y="0" width="440" height="473" frameX="-13" frameY="-9" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10021" x="899" y="480" width="444.5" height="478" frameX="-8.5" frameY="-4" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10022" x="899" y="480" width="444.5" height="478" frameX="-8.5" frameY="-4" frameWidth="454" frameHeight="482.5"/>
+	<SubTexture name="amy 10023" x="899" y="480" width="444.5" height="478" frameX="-8.5" frameY="-4" frameWidth="454" frameHeight="482.5"/>
+</TextureAtlas>

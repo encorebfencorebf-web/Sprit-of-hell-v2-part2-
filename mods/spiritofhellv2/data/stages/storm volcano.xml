@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/storm volcano/" zoom="0.35">
+	<gf/>
+	<combo/>
+	<sprite scrolly="0.3" x="-1162" y="-161" sprite="background" scale="2.5" scrollx="0.3" name="background"/>
+	<sprite scrolly="0.6" x="-1161" y="-169" sprite="hilltops" scale="2.5" scrollx="0.6" name="hilltops"/>
+	<sprite scrolly="0.7" x="-1153" y="-258" sprite="trees" scale="2.5" scrollx="0.7" name="trees"/>
+	<sprite scrolly="0.8" x="-1161" y="-178" sprite="rocks" scale="2.5" scrollx="0.8" name="rocks"/>
+	<sprite scrolly="0.9" x="-1161" y="-193" sprite="watch out" scale="2.5" scrollx="0.9" name="watch out"/>
+	<sprite x="-1162" y="-178" sprite="ground" scale="2.5" name="ground"/>
+	<bf camxoffset="-385" x="-1424" camyoffset="-50" y="980" flip="false" scale="2"/>
+	<dad camxoffset="-600" x="1307" camyoffset="-105" y="1062" flip="true" scale="3.9"/>
+	<sprite x="-1899" y="-238" sprite="blacksonk" alpha="0" scale="1.7" name="blacksonk"/>
+</stage>

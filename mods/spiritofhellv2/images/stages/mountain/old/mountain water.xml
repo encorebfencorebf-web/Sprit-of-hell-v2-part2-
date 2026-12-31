@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="mountain water.png">
+	
+	
+	<SubTexture name="Occurrence water 10000" x="0" y="0" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10001" x="0" y="0" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10002" x="0" y="0" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10003" x="0" y="0" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10004" x="0" y="366" width="1202" height="367" />
+	<SubTexture name="Occurrence water 10005" x="0" y="366" width="1202" height="367" />
+	<SubTexture name="Occurrence water 10006" x="0" y="366" width="1202" height="367" />
+	<SubTexture name="Occurrence water 10007" x="0" y="366" width="1202" height="367" />
+	<SubTexture name="Occurrence water 10008" x="0" y="733" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10009" x="0" y="733" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10010" x="0" y="733" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10011" x="0" y="733" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10012" x="0" y="1099" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10013" x="0" y="1099" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10014" x="0" y="1099" width="1202" height="366" />
+	<SubTexture name="Occurrence water 10015" x="0" y="1099" width="1202" height="366" />
+</TextureAtlas>

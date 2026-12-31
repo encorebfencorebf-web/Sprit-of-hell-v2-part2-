@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="brouillard.png">
+	
+	
+	<SubTexture name="brouillard 0000" x="2" y="2" width="1616" height="864" frameX="-0.8" frameY="-0.4" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0001" x="2" y="2" width="1616" height="864" frameX="-0.4" frameY="-0.4" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0002" x="2" y="2" width="1616" height="864" frameX="-0.4" frameY="-0.8" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0003" x="1619" y="2" width="1619" height="866" frameX="-0.4" frameY="-0.8" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0004" x="1619" y="2" width="1619" height="866" frameX="-0.4" frameY="-1.2001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0005" x="1619" y="2" width="1619" height="866" frameX="-0.4" frameY="-1.6001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0006" x="1619" y="2" width="1619" height="866" frameX="-0.4" frameY="-2.0001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0007" x="1619" y="2" width="1619" height="866" frameX="0" frameY="-2.0001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0008" x="1619" y="2" width="1619" height="866" frameX="0" frameY="-2.4001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0009" x="2" y="870" width="1619" height="868" frameX="0" frameY="-2.8002" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0010" x="2" y="870" width="1619" height="868" frameX="0" frameY="-3.2002" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0011" x="2" y="870" width="1619" height="868" frameX="0" frameY="-3.6002" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0012" x="2" y="870" width="1619" height="868" frameX="0" frameY="-3.2002" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0013" x="2" y="870" width="1619" height="868" frameX="0" frameY="-2.8002" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0014" x="1619" y="2" width="1619" height="866" frameX="0" frameY="-2.4001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0015" x="1619" y="2" width="1619" height="866" frameX="0" frameY="-2.0001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0016" x="1619" y="2" width="1619" height="866" frameX="-0.4" frameY="-2.0001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0017" x="1619" y="2" width="1619" height="866" frameX="-0.4" frameY="-1.6001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0018" x="1619" y="2" width="1619" height="866" frameX="-0.4" frameY="-1.2001" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0019" x="1619" y="2" width="1619" height="866" frameX="-0.4" frameY="-0.8" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0020" x="2" y="2" width="1616" height="864" frameX="-0.4" frameY="-0.8" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0021" x="2" y="2" width="1616" height="864" frameX="-0.4" frameY="-0.4" frameWidth="1619.2988" frameHeight="870.8531" />
+	<SubTexture name="brouillard 0022" x="2" y="2" width="1616" height="864" frameX="-0.8" frameY="-0.4" frameWidth="1619.2988" frameHeight="870.8531" />
+</TextureAtlas>

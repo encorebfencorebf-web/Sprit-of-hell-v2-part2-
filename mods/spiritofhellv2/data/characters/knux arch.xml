@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="200" y="-270" sprite="knuxassets" scale="3" flipX="true" camy="700" icon="knuckles" color="#FF3000" holdTime="6.1">
+	<anim name="idle" anim="knuxidle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="knuxdown" x="45" y="5" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="knuxright" x="26" y="11" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="knuxleft" x="-20" y="-3" fps="24" loop="false"/>
+	<anim name="singUP" anim="knuxup" x="15" y="-2" fps="24" loop="false"/>
+</character>

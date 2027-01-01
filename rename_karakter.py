@@ -1,0 +1,95 @@
+import json, os, re
+
+FOLDER = ["mods", "source", "assets"]   # tempat file karakter dicari
+
+
+def jalan_semua():
+    for akar in FOLDER:
+        yield from os.walk(akar, topdown=False)
+
+
+def baca_chart():
+    nama = {}
+    for root, _, files in os.walk("mods"):
+        for f in files:
+            if not f.lower().endswith(".json"):
+                continue
+            path = os.path.join(root, f)
+            try:
+                with open(path, encoding="utf-8-sig") as fh:
+                    data = json.loads(fh.read().rstrip("\x00 \r\n\t"))
+                for line in data.get("strumLines", []):
+                    for c in line.get("characters", []):
+                        nama.setdefault(c.lower(), set()).add(c)
+            except (ValueError, AttributeError, TypeError) as e:
+                print("DILEWATI (bukan chart / rusak):", path, e)
+    return nama
+
+
+def cek_chart():
+    lagu = {}
+    for root, _, files in os.walk("mods"):
+        if os.path.basename(root).lower() == "charts":
+            lagu[os.path.dirname(root)] = {f.lower() for f in files}
+    for path, files in sorted(lagu.items()):
+        ada = [m for m in ("normal", "hard") if m + ".json" in files]
+        kurang = [m for m in ("normal", "hard") if m not in ada]
+        print("LAGU", path, "| ada:", ada or "-", "| tidak ada:", kurang or "-")
+
+
+def ganti(root, lama, baru):
+    asal, tujuan = os.path.join(root, lama), os.path.join(root, baru)
+    if lama == baru:
+        return
+    if os.path.exists(tujuan):
+        print("BENTROK, sudah ada:", tujuan)
+        return
+    os.rename(asal, tujuan)
+    print(asal, "->", tujuan)
+
+
+def samakan(nama):
+    for root, dirs, files in jalan_semua():
+        if "characters" not in root.lower().split(os.sep):
+            continue
+        for item in files + dirs:
+            stem, ext = os.path.splitext(item) if item in files else (item, "")
+            if stem.lower() in nama:
+                ganti(root, item, nama[stem.lower()] + ext.lower())
+
+
+def baca_sprite(chart):
+    sprite = {}
+    for root, _, files in jalan_semua():
+        for f in files:
+            stem, ext = os.path.splitext(f)
+            if ext.lower() != ".xml" or stem.lower() not in chart:
+                continue
+            with open(os.path.join(root, f), encoding="utf-8-sig", errors="ignore") as fh:
+                isi = fh.read()
+            if "<character" in isi:
+                m = re.search(r'<character[^>]*\ssprite="([^"]+)"', isi)
+                if m:
+                    s = m.group(1).split("/")[-1]
+                    sprite[s.lower()] = s
+    return sprite
+
+
+cek_chart()
+chart = {}
+for kunci, ejaan in baca_chart().items():
+    if len(ejaan) > 1:
+        print("CHART TIDAK KONSISTEN, perbaiki manual:", sorted(ejaan))
+    else:
+        chart[kunci] = ejaan.pop()
+
+print("Karakter di chart:", sorted(chart.values()))
+samakan(chart)            # nama file mengikuti chart
+samakan(baca_sprite(chart))  # gambar mengikuti sprite="..."
+
+# laporan: karakter di chart yang file XML-nya tidak ditemukan
+ketemu = {f for root, _, files in jalan_semua()
+          if "characters" in root.split(os.sep) for f in files}
+for c in sorted(chart.values()):
+    if c + ".xml" not in ketemu:
+        print("TIDAK DITEMUKAN:", c + ".xml (abaikan jika karakter bawaan)")

@@ -1,31 +1,29 @@
 #pragma header
-// Versi ringan untuk HP kelas bawah
 uniform float iTime;
 
-float SCurve(float value, float amount, float correction) {
-    float curve;
-    if (value < 0.5) curve = pow(value, amount) * pow(2.0, amount) * 0.5;
-    else curve = 1.0 - pow(max(1.0 - value, 0.0), amount) * pow(2.0, amount) * 0.5;
-    return pow(curve, correction);
+float sCurve(float v, float a) {
+    float k = pow(2.0, a) * 0.5;
+    if (v < 0.5) return pow(v, a) * k;
+    return 1.0 - pow(1.0 - v, a) * k;
 }
-
-vec3 contrastS(vec3 c) {
-    return vec3(SCurve(c.r, 3.0, 1.0), SCurve(c.g, 4.0, 0.7), SCurve(c.b, 2.6, 0.6));
+// warna dengan chromatic aberration, 3 sampel
+vec3 aberration(float amount) {
+    vec2 uv = openfl_TextureCoordv;
+    vec2 d = uv - 0.5;
+    vec2 ab = amount * d * d * d;
+    return vec3(
+        flixel_texture2D(bitmap, uv - ab).r,
+        flixel_texture2D(bitmap, uv).g,
+        flixel_texture2D(bitmap, uv + ab).b) * 0.9;
+}
+vec3 grade(vec3 c) {
+    c = clamp(c, 0.0, 1.0);
+    return vec3(sCurve(c.r, 3.0), pow(sCurve(c.g, 4.0), 0.7), pow(sCurve(c.b, 2.6), 0.6)) * 0.9;
+}
+float margin() {
+    return step(0.1, openfl_TextureCoordv.y) * step(openfl_TextureCoordv.y, 0.9);
 }
 
 void main() {
-    vec2 uv = openfl_TextureCoordv;
-    if (uv.y < 0.1 || uv.y > 0.9) {
-        gl_FragColor = vec4(0.0, 0.0, 0.0, 1.0);
-        return;
-    }
-    vec2 d = uv - 0.5;
-    vec2 ab = 0.02 * d * d * d * 2.0;
-    vec4 tengah = flixel_texture2D(bitmap, uv);
-    vec3 color = vec3(
-        flixel_texture2D(bitmap, uv - ab).r,
-        tengah.g,
-        flixel_texture2D(bitmap, uv + ab).b
-    );
-    gl_FragColor = vec4(contrastS(color * 0.9) * 0.9, 1.0);
+    gl_FragColor = vec4(grade(aberration(0.04)) * margin(), 1.0);
 }

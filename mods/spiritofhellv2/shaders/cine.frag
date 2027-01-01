@@ -1,18 +1,16 @@
 #pragma header
-// Versi ringan untuk HP kelas bawah
+
 uniform float iTime;
 
 void main() {
-    vec2 uv = openfl_TextureCoordv;
-    vec2 d = uv - 0.5;
-    vec2 ab = 0.015 * d * d * d * 2.0;
-    vec4 tengah = flixel_texture2D(bitmap, uv);
-    vec3 color = vec3(
-        flixel_texture2D(bitmap, uv - ab).r,
-        tengah.g,
-        flixel_texture2D(bitmap, uv + ab).b
-    );
-    color *= 0.9;
-    color = color * color * (3.0 - 2.0 * color); // kurva kontras tanpa pow
-    gl_FragColor = vec4(color * 0.9, tengah.a);
+    vec4 t = flixel_texture2D(bitmap, openfl_TextureCoordv);
+    vec3 c = clamp(t.rgb * 0.9, 0.0, 1.0);
+
+    // kurva kontras tanpa if dan tanpa pow
+    vec3 m = min(c, 1.0 - c);
+    vec3 s = m * sqrt(m);
+    s.g = mix(s.g, m.g * m.g, 0.2);
+    s *= vec3(1.4142, 1.5157, 1.4142);
+
+    gl_FragColor = vec4(mix(s, 1.0 - s, step(0.5, c)) * 0.9, t.a);
 }

@@ -70,13 +70,26 @@ vec3 applyContrast(vec3 aColor, float value){
 }
 
 vec3 applyHSBCEffect(vec3 color){
-  // hanya hitung efek yang nilainya tidak nol
+
+  //Brightness
   color = color + ((brightness) / 255.0);
+
+  //Hue
   if (hue != 0.0) color = applyHueRotate(color, hue);
-  if (contrast != 0.0) color = applyContrast(color, contrast);
-  else color = clamp(color, 0.0, 1.0);
-  if (saturation != 0.0) color = applySaturation(color, saturation);
+
+  //Contrast
+  color = applyContrast(color, contrast);
+
+  //Saturation
+  color = applySaturation(color, saturation);
+
   return color;
+}
+
+vec2 hash22(vec2 p) {
+  vec3 p3 = fract(vec3(p.xyx) * vec3(.1031, .1030, .0973));
+  p3 += dot(p3, p3.yzx + 33.33);
+  return fract((p3.xx + p3.yz) * p3.zy);
 }
 
 float intensityPass(vec2 fragCoord, float curThreshold, bool useMask) {
@@ -96,6 +109,37 @@ float intensityPass(vec2 fragCoord, float curThreshold, bool useMask) {
   intensity = maskIntensity > 0.0 ? float(intensity > thr2) : float(intensity > thr);
 
   return intensity;
+}
+
+// essentially just stole this from the AngleMask shader but repurposed it to smooth
+// the threshold because without any sort of smoothing it produces horrible edges
+float antialias(vec2 fragCoord, float curThreshold, bool useMask) {
+
+  // In GLSL 100, we need to use constant loop bounds
+  // Well assume a reasonable maximum for AA_STAGES and use a fixed loop
+  // The actual number of iterations will be controlled by a condition inside
+  const int MAX_AA = 8; // This should be large enough for most uses
+
+  float AA_TOTAL_PASSES = AA_STAGES * AA_STAGES + 1.0;
+  const float AA_JITTER = 0.5;
+
+  // Run the shader multiple times with a random subpixel offset each time and average the results
+  float color = intensityPass(fragCoord, curThreshold, useMask);
+  for (int i = 0; i < MAX_AA * MAX_AA; i++) {
+    // Calculate x and y from i
+    int x = i / MAX_AA;
+    int y = i - (MAX_AA * int(i/MAX_AA)); // poor mans modulus
+
+    // Skip iterations beyond our desired AA_STAGES
+    if (float(x) >= AA_STAGES || float(y) >= AA_STAGES) {
+      continue;
+    }
+
+    vec2 offset = AA_JITTER * (2.0 * hash22(vec2(float(x), float(y))) - 1.0) / openfl_TextureSize.xy;
+    color += intensityPass(fragCoord + offset, curThreshold, useMask);
+  }
+
+  return color / AA_TOTAL_PASSES;
 }
 
 vec3 createDropShadow(vec3 col, float curThreshold, bool useMask) {
@@ -138,12 +182,6 @@ vec3 createDropShadow(vec3 col, float curThreshold, bool useMask) {
 void main()
 {
   vec4 col = texture2D(bitmap, openfl_TextureCoordv);
-
-  // piksel transparan langsung dilewati
-  if (col.a == 0.0) {
-    gl_FragColor = vec4(0.0);
-    return;
-  }
 
   vec3 unpremultipliedColor = col.a > 0.0 ? col.rgb / col.a : col.rgb;
 

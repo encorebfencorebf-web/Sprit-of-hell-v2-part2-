@@ -1,97 +1,38 @@
 #pragma header
+uniform float iTime;
+uniform bool vignetteMoving;
+uniform float glitchModifier;
 
-    uniform float iTime;
-    uniform bool vignetteOn;
-    uniform bool perspectiveOn;
-    uniform bool distortionOn;
-    uniform bool scanlinesOn;
-    uniform bool vignetteMoving;
-    uniform sampler2D noiseTex;
-    uniform float glitchModifier;
-    uniform vec3 iResolution;
-
-    float onOff(float a, float b, float c)
-    {
-    	return step(c, sin(iTime + a*cos(iTime*b)));
+void main() {
+    // layar cembung
+    vec2 uv = (openfl_TextureCoordv - 0.5) * 2.2;
+    uv *= 1.0 + uv.yx * uv.yx * vec2(0.04, 0.0625);
+    uv = (uv * 0.5 + 0.5) * 0.92 + 0.04;
+    if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) {
+        gl_FragColor = vec4(0.0);
+        return;
     }
 
-    float ramp(float y, float start, float end)
-    {
-    	float inside = step(start,y) - step(end,y);
-    	float fact = (y-start)/(end-start)*inside;
-    	return (1.-fact) * inside;
+    // garis scan dan glitch
+    uv.x -= 0.045 * clamp(cos(uv.y * 2.0 + iTime), 0.0, 1.0) * clamp(cos(uv.y * 2.0 + iTime + 4.0) * 10.0, 0.0, 1.0) * uv.x;
+    float d = uv.y - mod(iTime / 4.0, 1.0);
+    uv.x += sin(uv.y * 10.0 + iTime) * 0.04 * step(0.3, sin(iTime + 4.0 * cos(iTime * 4.0)))
+            * (1.0 + cos(iTime * 80.0)) / (1.0 + 20.0 * d * d) * glitchModifier;
+    float shift = 0.4 * step(0.9, sin(iTime + 2.0 * cos(iTime * 3.0)))
+            * (sin(iTime) * sin(iTime * 20.0) + 0.5 + 0.1 * sin(iTime * 200.0) * cos(iTime));
+    uv.y = mod(uv.y + shift * glitchModifier, 1.0);
 
-    }
+    vec3 g = flixel_texture2D(bitmap, uv + vec2(0.019, -0.02)).rgb;
+    vec3 c = vec3(
+        flixel_texture2D(bitmap, uv + vec2(0.001, 0.001)).r,
+        flixel_texture2D(bitmap, uv + vec2(0.0, -0.002)).g,
+        flixel_texture2D(bitmap, uv + vec2(-0.002, 0.0)).b) + 0.05 + g * vec3(0.08, 0.05, 0.08);
+    c = clamp(c * (0.6 + 0.4 * c), 0.0, 1.0);
 
-    vec4 getVideo(vec2 uv)
-      {
-      	vec2 look = uv;
-        	float window = 1./(1.+20.*(look.y-mod(iTime/4.,1.))*(look.y-mod(iTime/4.,1.)));
-        	look.x = look.x + (sin(look.y*10. + iTime)/50.*onOff(4.,4.,.3)*(1.+cos(iTime*80.))*window)*(glitchModifier*2.);
-        	float vShift = 0.4*onOff(2.,3.,.9)*(sin(iTime)*sin(iTime*20.) +
-        										 (0.5 + 0.1*sin(iTime*200.)*cos(iTime)));
-        	look.y = mod(look.y + vShift*glitchModifier, 1.);
+    float amt = vignetteMoving ? 3.0 + 0.3 * sin(iTime + 5.0 * cos(iTime * 5.0)) : 1.0;
+    vec2 q = uv - 0.5;
+    c *= (1.0 - amt * q.y * q.y) * (1.0 - amt * q.x * q.x);
 
-      	vec4 video = flixel_texture2D(bitmap,look);
-
-      	return video;
-      }
-
-    vec2 screenDistort(vec2 uv)
-    {
-
-        uv = (uv - 0.5) * 2.0;
-      	uv *= 1.1;
-      	uv.x *= 1.0 + pow((abs(uv.y) / 5.0), 2.0);
-      	uv.y *= 1.0 + pow((abs(uv.x) / 4.0), 2.0);
-      	uv  = (uv / 2.0) + 0.5;
-      	uv =  uv *0.92 + 0.04;
-      	return uv;
-      
-    	return uv;
-    }
-    float random(vec2 uv)
-    {
-     	return fract(sin(dot(uv, vec2(15.5151, 42.2561))) * 12341.14122 * sin(iTime * 0.03));
-    }
-    vec2 scandistort(vec2 uv) {
-    	float scan1 = clamp(cos(uv.y * 2.0 + iTime), 0.0, 1.0);
-    	float scan2 = clamp(cos(uv.y * 2.0 + iTime + 4.0) * 10.0, 0.0, 1.0) ;
-    	float amount = scan1 * scan2 * uv.x;
-
-    	uv.x -= 0.05 * mix(flixel_texture2D(noiseTex, vec2(uv.x, amount)).r * amount, amount, 0.9);
-
-    	return uv;
-
-    }
-    void main()
-    {
-    	vec2 uv = openfl_TextureCoordv;
-      vec2 curUV = screenDistort(uv);
-    	uv = scandistort(curUV);
-    	vec4 video = vec4(0.0);
-      float vigAmt = 1.0;
-
-      // 3 sampel saja (semula 7); bayangan ganda diganti sedikit tambahan terang
-      vec4 vr = getVideo(vec2(uv.x+0.001, uv.y+0.001));
-      video.r = vr.x*1.08+0.05;
-      video.g = getVideo(vec2(uv.x, uv.y-0.002)).y*1.05+0.05;
-      video.b = getVideo(vec2(uv.x-0.002, uv.y)).z*1.08+0.05;
-      video.a = vr.a;
-
-      video = clamp(video*0.6+0.4*video*video*1.0,0.0,1.0);
-      if(vignetteMoving)
-    	  vigAmt = 3.+.3*sin(iTime + 5.*cos(iTime*5.));
-
-    	float vignette = (1.-vigAmt*(uv.y-.5)*(uv.y-.5))*(1.-vigAmt*(uv.x-.5)*(uv.x-.5));
-
-    	 video *= vignette;
-
-
-      gl_FragColor = mix(video,vec4(random(floor(uv * 75.))),.05);
-
-      if(curUV.x<0. || curUV.x>1. || curUV.y<0. || curUV.y>1.){
-        gl_FragColor = vec4(0,0,0,0);
-    }
-
- }
+    float n = fract(sin(dot(floor(uv * 75.0), vec2(15.5151, 42.2561))) * 12341.14122 * sin(iTime * 0.03));
+    gl_FragColor = mix(vec4(c, 1.0), vec4(n), 0.05);
+}

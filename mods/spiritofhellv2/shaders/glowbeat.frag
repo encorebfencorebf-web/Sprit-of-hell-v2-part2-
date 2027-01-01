@@ -1,20 +1,12 @@
 #pragma header
-// Versi ringan untuk HP kelas bawah
 uniform float dim;
 uniform float Size;
-
+vec4 s(float x, float y) {
+    return texture2D(bitmap, openfl_TextureCoordv + vec2(x, y) * Size / openfl_TextureSize);
+}
 void main() {
-    vec2 uv = openfl_TextureCoordv;
-    vec4 color = texture2D(bitmap, uv);
-    vec2 px = Size / openfl_TextureSize;
-
-    for (int a = 0; a < 8; a++) {
-        float d = float(a) * 0.7853981634;
-        vec2 arah = vec2(cos(d), sin(d)) * px;
-        color += texture2D(bitmap, uv + arah * 0.5) * 8.0;
-        color += texture2D(bitmap, uv + arah) * 8.0;
-    }
-
-    color /= (dim * 8.0) * 16.0 - 15.0;
-    gl_FragColor = (texture2D(bitmap, uv) / dim) + color;
+    vec4 t = s(0.0, 0.0);
+    vec4 sum = s(0.75, 0.0) + s(-0.75, 0.0) + s(0.0, 0.75) + s(0.0, -0.75)
+             + s(0.3, 0.3) + s(-0.3, 0.3) + s(0.3, -0.3) + s(-0.3, -0.3);
+    gl_FragColor = t / dim + (t + sum * 16.0) / (128.0 * dim - 15.0);
 }

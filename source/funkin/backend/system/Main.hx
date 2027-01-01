@@ -177,6 +177,12 @@ class Main extends Sprite
 		funkin.options.PlayerSettings.init();
 		funkin.savedata.FunkinSave.init();
 		Options.load();
+		#if DEBUG_MENU
+		// paksa console aktif (hapus blok ini kalau sudah selesai debugging)
+		Options.debugConsole = true;
+		if (mobile.DebugMenu.instance != null && mobile.DebugMenu.instance.floatingBtn != null)
+			mobile.DebugMenu.instance.floatingBtn.visible = true;
+		#end
 
 		FlxG.fixedTimestep = false;
 

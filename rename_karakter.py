@@ -2,7 +2,7 @@ import json, os, re
 
 CHART = os.path.join("mods", "spiritofhellv2", "songs")
 SOH = os.path.join("source", "soh_chars")
-FOLDER = ["mods", SOH, "assets"]   # tempat file karakter dicari
+FOLDER = ["mods", SOH]   # tempat file karakter dicari
 
 
 def folder_karakter(root):
@@ -43,6 +43,27 @@ def cek_chart():
         print("LAGU", path, "| ada:", ada or "-", "| tidak ada:", kurang or "-")
 
 
+def perbaiki_chart(salah, benar):
+    def ubah(blok):
+        teks = blok.group(0)
+        for s in salah:
+            teks = teks.replace(json.dumps(s), json.dumps(benar))
+        return teks
+
+    for root, _, files in os.walk(CHART):
+        for f in files:
+            if not f.lower().endswith(".json"):
+                continue
+            path = os.path.join(root, f)
+            with open(path, "rb") as fh:
+                isi = fh.read().decode("utf-8", errors="surrogateescape")
+            baru = re.sub(r'"characters"\s*:\s*\[[^\]]*\]', ubah, isi)
+            if baru != isi:
+                with open(path, "wb") as fh:
+                    fh.write(baru.encode("utf-8", errors="surrogateescape"))
+                print("CHART DIPERBAIKI:", path, "->", benar)
+
+
 def ganti(root, lama, baru):
     asal, tujuan = os.path.join(root, lama), os.path.join(root, baru)
     if lama == baru:
@@ -54,9 +75,11 @@ def ganti(root, lama, baru):
     print(asal, "->", tujuan)
 
 
-def samakan(nama):
+def samakan(nama, hanya_gambar=False):
     for root, dirs, files in jalan_semua():
         if not folder_karakter(root):
+            continue
+        if hanya_gambar and "images" not in root.split(os.sep):
             continue
         for item in files + dirs:
             stem, ext = os.path.splitext(item) if item in files else (item, "")
@@ -81,17 +104,30 @@ def baca_sprite(chart):
     return sprite
 
 
+print("Folder", SOH, "ada?", os.path.isdir(SOH))
+for root, _, files in os.walk(SOH):
+    for f in files:
+        print("  ISI:", os.path.join(root, f))
+
 cek_chart()
 chart = {}
 for kunci, ejaan in baca_chart().items():
     if len(ejaan) > 1:
-        print("CHART TIDAK KONSISTEN, perbaiki manual:", sorted(ejaan))
+        ada = {f[:-4] for _, _, files in os.walk(SOH) for f in files
+               if f.endswith(".xml")}
+        cocok = ejaan & ada
+        if len(cocok) == 1:
+            benar = cocok.pop()
+            perbaiki_chart(ejaan - {benar}, benar)
+            chart[kunci] = benar
+        else:
+            print("CHART TIDAK KONSISTEN, perbaiki manual:", sorted(ejaan))
     else:
         chart[kunci] = ejaan.pop()
 
 print("Karakter di chart:", sorted(chart.values()))
 samakan(chart)            # nama file mengikuti chart
-samakan(baca_sprite(chart))  # gambar mengikuti sprite="..."
+samakan(baca_sprite(chart), hanya_gambar=True)  # gambar mengikuti sprite="..."
 
 # laporan: karakter di chart yang file XML-nya tidak ditemukan
 ketemu = {f for root, _, files in jalan_semua()

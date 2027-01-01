@@ -18,23 +18,22 @@ function update() {
 
     if (lightMechanic && shouldFadeOut && black.alpha > 0) {
         black.alpha -= 0.001;
-        black.alpha = FlxMath.clamp(black.alpha, 0, 1);
     }
 }
 
 function onPlayerMiss(e) {
     if (lightMechanic && !e.note.isSustainNote) {
         black.alpha += 0.1;
-        black.alpha = FlxMath.clamp(black.alpha, 0, 1);
         shouldFadeOut = false;
     }
 }
 
-function onPlayerHit(note) {
-    if (lightMechanic && !note.isSustainNote) {
+function onPlayerHit(e) {
+    if (lightMechanic && !e.note.isSustainNote) {
         shouldFadeOut = true;
     }
 }
+
 function stepHit(curStep:Int) {
     switch(curStep){
         case 536:

@@ -2,13 +2,6 @@ import flixel.math.FlxAngle;
 
 importScript('data/scripts/dropshadow-effect');
 
-function postCreate() {
-
-    add(black = new FunkinSprite().makeSolid(FlxG.width, FlxG.height, 0xFF000000));
-    black.scrollFactor.set();
-    black.zoomFactor = 0;
-}
-
 function stepHit(curStep) {
     switch(curStep) {
         case 0:
@@ -64,6 +57,10 @@ function applyDropShadow(char:FlxSprite) {
 }
 
 function postCreate() {
+    add(black = new FunkinSprite().makeSolid(FlxG.width, FlxG.height, 0xFF000000));
+    black.scrollFactor.set();
+    black.zoomFactor = 0;
+
     applyDropShadow(boyfriend);
     applyDropShadow(dad);
 }

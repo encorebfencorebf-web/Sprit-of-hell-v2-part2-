@@ -5,14 +5,18 @@ var t:CustomShader = new CustomShader('cine');
 function create() camGame.addShader(t);
 
 function postCreate() {
-    var gradient = FlxGradient.createGradientFlxSprite(9500, 3000, [FlxColor.TRANSPARENT, 0xFFFF8E00, 0xFFFFF889], 5, 90, true);
+    var gradient = FlxGradient.createGradientFlxSprite(1, 600, [FlxColor.TRANSPARENT, 0xFFFF8E00, 0xFFFFF889], 1, 90, true);
+    gradient.scale.set(9500, 5);
+    gradient.updateHitbox();
     gradient.x -= 4500;
     gradient.y -= 700;
     gradient.alpha = 0.2;
     gradient.blend = 0;
     insert(members.indexOf(stage.stageSprites["black"]),gradient);
     
-    add(grad = FlxGradient.createGradientFlxSprite(5000, 2200, [FlxColor.TRANSPARENT, 0xFFFFA500, 0xFFFF0000, FlxColor.TRANSPARENT], 1, 90, true));
+    add(grad = FlxGradient.createGradientFlxSprite(1, 2200, [FlxColor.TRANSPARENT, 0xFFFFA500, 0xFFFF0000, FlxColor.TRANSPARENT], 1, 90, true));
+    grad.scale.set(5000, 1);
+    grad.updateHitbox();
     grad.x = -1500;
     grad.blend = grad.alpha = 0;
 

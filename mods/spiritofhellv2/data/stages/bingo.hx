@@ -10,7 +10,9 @@ var gradient:FlxSprite;
 function create() camGame.addShader(t);
 
 function postCreate() {
-    gradient = FlxGradient.createGradientFlxSprite(3000, 500, [FlxColor.TRANSPARENT, 0xFFFF9D2D], 1, 90, true);
+    gradient = FlxGradient.createGradientFlxSprite(1, 500, [FlxColor.TRANSPARENT, 0xFFFF9D2D], 1, 90, true);
+    gradient.scale.set(3000, 1);
+    gradient.updateHitbox();
     gradient.x -= -10;
     gradient.alpha = 0;
     gradient.blend = 0;

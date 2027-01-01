@@ -1,6 +1,5 @@
 var t = new CustomShader('cine');
 var t2 = new CustomShader('pano');
-var t2 = new CustomShader('pano');
 var lol = false;
 
 function create(){

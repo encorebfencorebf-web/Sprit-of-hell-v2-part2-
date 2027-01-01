@@ -1,6 +1,12 @@
 import json, os, re
 
-FOLDER = ["mods", "source", "assets"]   # tempat file karakter dicari
+CHART = os.path.join("mods", "spiritofhellv2", "songs")
+SOH = os.path.join("source", "soh_chars")
+FOLDER = ["mods", SOH, "assets"]   # tempat file karakter dicari
+
+
+def folder_karakter(root):
+    return root.startswith(SOH) or "characters" in root.lower().split(os.sep)
 
 
 def jalan_semua():
@@ -10,7 +16,7 @@ def jalan_semua():
 
 def baca_chart():
     nama = {}
-    for root, _, files in os.walk("mods"):
+    for root, _, files in os.walk(CHART):
         for f in files:
             if not f.lower().endswith(".json"):
                 continue
@@ -28,7 +34,7 @@ def baca_chart():
 
 def cek_chart():
     lagu = {}
-    for root, _, files in os.walk("mods"):
+    for root, _, files in os.walk(CHART):
         if os.path.basename(root).lower() == "charts":
             lagu[os.path.dirname(root)] = {f.lower() for f in files}
     for path, files in sorted(lagu.items()):
@@ -50,7 +56,7 @@ def ganti(root, lama, baru):
 
 def samakan(nama):
     for root, dirs, files in jalan_semua():
-        if "characters" not in root.lower().split(os.sep):
+        if not folder_karakter(root):
             continue
         for item in files + dirs:
             stem, ext = os.path.splitext(item) if item in files else (item, "")
@@ -89,7 +95,7 @@ samakan(baca_sprite(chart))  # gambar mengikuti sprite="..."
 
 # laporan: karakter di chart yang file XML-nya tidak ditemukan
 ketemu = {f for root, _, files in jalan_semua()
-          if "characters" in root.split(os.sep) for f in files}
+          if folder_karakter(root) for f in files}
 for c in sorted(chart.values()):
     if c + ".xml" not in ketemu:
         print("TIDAK DITEMUKAN:", c + ".xml (abaikan jika karakter bawaan)")

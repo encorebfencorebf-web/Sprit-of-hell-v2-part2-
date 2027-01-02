@@ -28,13 +28,13 @@ void main() {
         flixel_texture2D(bitmap, uv + vec2(0.001, 0.001)).r,
         flixel_texture2D(bitmap, uv + vec2(0.0, -0.002)).g,
         flixel_texture2D(bitmap, uv + vec2(-0.002, 0.0)).b) + 0.05 + g * vec3(0.08, 0.05, 0.08);
-    c = clamp(c * (0.6 + 0.4 * c), 0.0, 1.0);
+    c = clamp(c * 1.15, 0.0, 1.0); // lebih terang
 
-    float amt = vignetteMoving ? 3.0 + 0.3 * sin(iTime + 5.0 * cos(iTime * 5.0)) : 1.0;
+    float amt = vignetteMoving ? 3.0 + 0.3 * sin(iTime + 5.0 * cos(iTime * 5.0)) : 0.4; // pinggiran tidak terlalu gelap
     vec2 q = uv - 0.5;
     float vig = (1.0 - amt * q.y * q.y) * (1.0 - amt * q.x * q.x);
     c *= vig;
-    alpha = clamp(alpha * (0.6 + 0.4 * alpha), 0.0, 1.0) * vig;
+    alpha *= vig;
 
     float n = fract(sin(dot(floor(uv * 75.0), vec2(15.5151, 42.2561))) * 12341.14122 * sin(iTime * 0.03));
     gl_FragColor = mix(vec4(c, alpha), vec4(n), 0.05);

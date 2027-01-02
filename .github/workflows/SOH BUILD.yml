@@ -4,7 +4,7 @@ on:
   workflow_call:
 
 permissions:
-  contents: write
+  contents: read
 
 env:
   HXCPP_COMPILE_CACHE: ${{ github.workspace }}/.hxcpp_cache
@@ -128,19 +128,15 @@ jobs:
           path: build.log
           if-no-files-found: warn
 
-      - name: Uploading artifact (entire build)
-        uses: actions/upload-artifact@v4
-        with:
-          name: Codename Engine Android
-          path: export/**/*.apk
-          if-no-files-found: error
-
-      # APK dirilis di repo ini sendiri (tanpa repository/token)
+      # APK dirilis ke repo download (public), source tetap di repo ini
       - name: Publish The Release
         uses: softprops/action-gh-release@v2
         with:
+          repository: encorebfencorebf-web/Soh-Download-
+          token: ${{ secrets.RILIS_TOKEN }}
           name: "Spirit of Hell v2 Part 2 Port"
           tag_name: "spirit-of-hell-v2-part2"
           prerelease: false
+          fail_on_unmatched_files: true
           files: |
             export/**/*.apk

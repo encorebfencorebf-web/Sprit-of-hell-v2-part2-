@@ -1,24 +1,42 @@
-name: Ambil Script HX
+name: Pasang Fix SOH
 on:
   workflow_dispatch:
-
+permissions:
+  contents: write
 jobs:
-  ambil:
+  pasang:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          sparse-checkout: mods
 
-      - name: Kumpulkan file .hx
+      - name: Ekstrak zip ke mods
         run: |
-          mkdir hasil
-          find mods -type f -iname '*.hx' \( -ipath '*/data/*' -o -ipath '*/songs/*' \) \
-            -exec cp --parents -t hasil {} +
-          find hasil -type f | sort
+          python3 - <<'PY'
+          import os, zipfile
+          akar = "mods/spiritofhellv2"
+          assert os.path.isdir(akar), "folder mod tidak ditemukan"
+          lama = {}
+          for r, _, fs in os.walk(akar):
+              for f in fs:
+                  lama.setdefault(f, []).append(os.path.join(r, f))
+          with zipfile.ZipFile("spiritofhell_fix.zip") as z:
+              for i in z.infolist():
+                  p = i.filename
+                  if i.is_dir() or not p.startswith(akar + "/") or ".." in p:
+                      continue
+                  tujuan, ada = p, lama.get(os.path.basename(p), [])
+                  if not os.path.exists(p) and len(ada) == 1:
+                      tujuan = ada[0]
+                  print("GANTI" if os.path.exists(tujuan) else "BARU ", tujuan)
+                  os.makedirs(os.path.dirname(tujuan), exist_ok=True)
+                  with open(tujuan, "wb") as out:
+                      out.write(z.read(i))
+          PY
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: script-hx
-          path: hasil
-          if-no-files-found: error
+      - name: Commit dan push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A mods
+          git diff --cached --quiet || git commit -m "Pasang fix SOH"
+          git push

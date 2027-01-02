@@ -1,24 +1,17 @@
 import flixel.text.FlxTextBorderStyle;
-import flixel.util.FlxAxes;
-import flixel.addons.display.FlxBackdrop;
-import flixel.FlxSprite;
 var hud = importScript("data/scripts/mazin");
 var subtitleTxt:FlxText;
 
-var d = new CustomShader('hi');
 
 function postCreate() {
 
-        if (Options.gameplayShaders) {
-            camGame.addShader(d);
-            camHUD.addShader(d);
-        }
-
-    FlxG.cameras.add(camSubtitle = new FlxCamera(), false).bgColor = FlxColor.TRANSPARENT;
+    // shader hanya di camGame, dan hanya dibuat kalau shader aktif
+    if (Options.gameplayShaders)
+        camGame.addShader(new CustomShader('hi'));
 
     subtitleTxt = new FlxText(0, 500, FlxG.width, null).setFormat(Paths.font("HUD.ttf"), 20, 0xFFFFFFFF, "center", FlxTextBorderStyle.OUTLINE, 0xFF5C5C5C);
     subtitleTxt.borderSize = 2;
-    subtitleTxt.camera = camSubtitle;
+    subtitleTxt.camera = camHUD; // tanpa kamera tambahan
     add(subtitleTxt);
 
     boyfriend.alpha = 1;
@@ -35,7 +28,7 @@ function stepHit(curStep:Int) {
         case 1584:
             boyfriend.alpha = 0;
             for (oldBG in [stage.stageSprites["frontmajin"], stage.stageSprites["majin"], stage.stageSprites["bluetree"], stage.stageSprites["majin2"], stage.stageSprites["majinground"], stage.stageSprites["bluemajin"]])
-                oldBG.alpha = 0;
+                oldBG.kill(); // tidak dipakai lagi
             for (newBG in [stage.stageSprites["bluebg2"]])
                 newBG.alpha = 1;
             stage.stageSprites["bluemajin2"].scale.set(1.7, 1.7);

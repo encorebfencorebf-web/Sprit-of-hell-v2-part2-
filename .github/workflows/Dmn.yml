@@ -1,0 +1,24 @@
+name: Ambil Script HX
+on:
+  workflow_dispatch:
+
+jobs:
+  ambil:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: mods
+
+      - name: Kumpulkan file .hx
+        run: |
+          mkdir hasil
+          find mods -type f -iname '*.hx' \( -ipath '*/data/*' -o -ipath '*/songs/*' \) \
+            -exec cp --parents -t hasil {} +
+          find hasil -type f | sort
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: script-hx
+          path: hasil
+          if-no-files-found: error

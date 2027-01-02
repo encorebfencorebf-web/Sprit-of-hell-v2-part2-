@@ -23,6 +23,7 @@ void main() {
     uv.y = mod(uv.y + shift * glitchModifier, 1.0);
 
     vec3 g = flixel_texture2D(bitmap, uv + vec2(0.019, -0.02)).rgb;
+    float alpha = flixel_texture2D(bitmap, uv).a;
     vec3 c = vec3(
         flixel_texture2D(bitmap, uv + vec2(0.001, 0.001)).r,
         flixel_texture2D(bitmap, uv + vec2(0.0, -0.002)).g,
@@ -31,8 +32,10 @@ void main() {
 
     float amt = vignetteMoving ? 3.0 + 0.3 * sin(iTime + 5.0 * cos(iTime * 5.0)) : 1.0;
     vec2 q = uv - 0.5;
-    c *= (1.0 - amt * q.y * q.y) * (1.0 - amt * q.x * q.x);
+    float vig = (1.0 - amt * q.y * q.y) * (1.0 - amt * q.x * q.x);
+    c *= vig;
+    alpha = clamp(alpha * (0.6 + 0.4 * alpha), 0.0, 1.0) * vig;
 
     float n = fract(sin(dot(floor(uv * 75.0), vec2(15.5151, 42.2561))) * 12341.14122 * sin(iTime * 0.03));
-    gl_FragColor = mix(vec4(c, 1.0), vec4(n), 0.05);
+    gl_FragColor = mix(vec4(c, alpha), vec4(n), 0.05);
 }

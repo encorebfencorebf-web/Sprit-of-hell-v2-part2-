@@ -23,7 +23,7 @@
 	<dad x="-1192" camxoffset="600" y="226" camyoffset="50" scale="2.2"/>
 	<sprite x="-378.81" y="-286.87" sprite="neige" scale="14.751351" name="neige"/>
 	<sprite x="-994.73" y="356.99" sprite="vent" scale="7.499542" name="vent"/>
-	<solid x="-4084" y="-1772" width="7560" color="0x000000" height="7440" name="black">
+	<solid x="-4084" y="-1772" width="1" color="0x000000" height="1" name="black">
 		
 		
 		<property type="float" value="1" name="alpha"/>

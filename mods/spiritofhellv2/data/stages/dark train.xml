@@ -10,7 +10,7 @@
 	<sprite x="-1966" scrolly="1.15" sprite="light" y="804" scale="4.5" alpha="0.1" name="light" scrollx="1.15"/>
 	<sprite x="-2013" scrolly="1.15" sprite="lamp" y="389" scale="4.5" name="lamp" scrollx="1.15"/>
 	<sprite x="-2343" y="-16" sprite="blacksonk" alpha="0" scale="3" name="blacksonk"/>
-	<solid x="-6394" y="-2707" width="10000000" height="12000" color="#000000" name="black">
+	<solid x="-6394" y="-2707" width="1" height="1" color="#000000" name="black">
 		
 		
 		

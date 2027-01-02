@@ -7,7 +7,7 @@
 	<sprite x="-1101" sprite="exe shit/red ground" y="933" scale="1.4" alpha="0" name="red ground"/>
 	<bf camxoffset="350" x="-220" scale="1.3" y="465"/>
 	<dad camxoffset="125" x="-361" scale="1.6" y="366"/>
-	<solid x="-2125" y="-1103" width="7560" color="0x000000" height="7440" name="black">
+	<solid x="-2125" y="-1103" width="1" color="0x000000" height="1" name="black">
 		
 		
 		<property type="float" value="1" name="alpha"/>

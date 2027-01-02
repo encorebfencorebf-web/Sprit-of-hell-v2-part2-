@@ -57,7 +57,7 @@
 	
 	</sprite>
 	<sprite x="-1705" y="-835" sprite="bloody hill/blacksonk" alpha="0" scale="1.45" name="blacksonk"/>
-	<solid x="-1600" y="-1800" width="7560" name="black" height="7440" color="0x000000">
+	<solid x="-1600" y="-1800" width="1" name="black" height="1" color="0x000000">
 		
 		
 		<property type="float" value="1" name="alpha"/>

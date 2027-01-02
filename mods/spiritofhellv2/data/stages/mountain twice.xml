@@ -8,7 +8,7 @@
 	<gf x="-1800" scale="6.5"/>
 	<bf camxoffset="-1400" x="325" camyoffset="-330" y="876" scale="1.68"/>
 	<dad scale="2.2" x="-1084" camyoffset="50" y="748"/>
-	<solid x="-4266" y="-3019" width="8000" height="8000" color="#000000" name="black">
+	<solid x="-4266" y="-3019" width="1" height="1" color="#000000" name="black">
 		
 		
 		<property type="float" value="1" name="alpha"/>

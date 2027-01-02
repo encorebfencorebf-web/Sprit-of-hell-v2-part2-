@@ -94,7 +94,7 @@
 	
 	</sprite>
 
-    <solid name="black" x="-1600" y="-600" width="7560" height="7440" color="0x000000">
+    <solid name="black" x="-1600" y="-600" width="1" height="1" color="0x000000">
 		<property name="alpha" type="float" value="1" />
 		
 	</solid>

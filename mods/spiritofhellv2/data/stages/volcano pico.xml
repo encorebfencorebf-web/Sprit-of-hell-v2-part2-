@@ -15,7 +15,7 @@
 	<sprite x="-1245" y="-409" sprite="ground" alpha="0" scale="3" name="ground"/>
 	<bf camxoffset="-400" x="890" camyoffset="-50" y="-10" scale="5"/>
 	<dad x="-1689" camxoffset="500" y="14" camyoffset="50" scale="3.8"/>
-	<solid x="-4906" y="-2560" width="10000" name="black" color="#000000" height="12000">
+	<solid x="-4906" y="-2560" width="1" name="black" color="#000000" height="1">
 		
 		
 		

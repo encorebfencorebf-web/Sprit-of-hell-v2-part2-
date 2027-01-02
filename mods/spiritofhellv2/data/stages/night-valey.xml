@@ -9,7 +9,7 @@
 	<sprite scale="2.5" x="1448" y="831" sprite="nightground" name="nightground"/>
 
 
-	<solid name="effect"  color="#391974" width="7000" height="3000" scroll="0" x= "0" y="500">
+	<solid name="effect"  color="#391974" width="1" height="1" scroll="0" x= "0" y="500">
 		<property name="blend" type="int" value="9"></property>
 		<property type="Float" name="alpha" value="0"/>
 	</solid>
@@ -29,7 +29,7 @@
 	<bf x="3916" y="1990" camyoffset="-250" camxoffset="-1250" scrollx="1.7" scrolly="1.2" />
 	<combo/>
 
-    <solid name="black" x="-1600" y="-600" width="7560" height="7440" color="0x000000">
+    <solid name="black" x="-1600" y="-600" width="1" height="1" color="0x000000">
 		<property name="alpha" type="float" value="1" />
 		
 	</solid>

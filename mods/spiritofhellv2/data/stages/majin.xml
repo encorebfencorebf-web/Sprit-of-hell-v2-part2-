@@ -11,7 +11,7 @@
 	<bf x="-906" camxoffset="200" flip="false" y="468" scale="1.2"/>
 	<dad scale="1.45" x="1084" camxoffset="-500" y="405"/>
 	<sprite x="-1043" scrolly="1.5" sprite="frontmajin" y="-348" scale="0.95" name="frontmajin" scrollx="1.5"/>
-	<solid x="-4906" y="-2560" width="10000" name="black" color="#000000" height="12000">
+	<solid x="-4906" y="-2560" width="1" name="black" color="#000000" height="1">
 		
 		
 		

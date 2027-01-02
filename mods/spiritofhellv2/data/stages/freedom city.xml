@@ -16,7 +16,7 @@
 	<bf x="656" camxoffset="-300" y="415" camyoffset="-290" scale="3.2"/>
 	<dad x="-1542" camxoffset="400" y="419" camyoffset="-200" scale="1.5"/>
 
-	<solid x="-1600" y="-1800" width="7560" color="0x000000" height="7440" name="black">
+	<solid x="-1600" y="-1800" width="1" color="0x000000" height="1" name="black">
 		
 		
 		<property type="float" name="alpha" value="1"/>

@@ -5,23 +5,20 @@ import flixel.text.FlxTextFormat;
 import openfl.geom.ColorTransform;
 
 var fond:FlxSprite;
+// cukup satu latar warna (gambar kecil yang diperbesar)
 function postCreate(){
     for (event in PlayState.SONG.events){
-
-        if(event.name == "soh effect"){
-            var bgcol = event.params[3];
-            fond = new FlxSprite();
-            fond.makeGraphic(FlxG.width+2000, FlxG.height+2000, FlxColor.bgcol);
+        if (event.name == "soh effect"){
+            fond = new FunkinSprite().makeSolid(FlxG.width + 2000, FlxG.height + 2000, FlxColor.WHITE);
             fond.screenCenter();
             fond.scrollFactor.set();
-            if (gf != null)
-                insert(members.indexOf(gf), fond);
-            else
-                insert(members.indexOf(dad), fond);
+            insert(members.indexOf(gf != null ? gf : dad), fond);
             fond.alpha = 0;
-            } 
+            break;
         }
+    }
 }
+
 function onEvent(eventEvent) {
     if (eventEvent.event.name == "soh effect") {
         var enable = eventEvent.event.params[0];
@@ -49,4 +46,4 @@ function onEvent(eventEvent) {
                 gf.colorTransform = new ColorTransform();
         }
     }
-}7
+}

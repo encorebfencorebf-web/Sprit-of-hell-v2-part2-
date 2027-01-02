@@ -4,21 +4,15 @@ public var video: FlxVideoSprite;
 var vidList:Map<String, FlxVideoSprite> = [];
 var autoPause = true;
 
+// siapkan video sekali saja, TANPA diputar dulu
 function postCreate(){
-    var events = PlayState.SONG.events;
-
-    for (i in events)
+    for (i in PlayState.SONG.events)
     {
-        if (i.name == "video event") {
-            var vidName = i.params[0];
-            var video = new FlxVideoSprite(0, 0);
-            video.load(Assets.getPath(Paths.video(vidName)), [':no-audio']);
-            video.play();
-            video.visible = false;
-            add(video);
-        }
+        if (i.name == "video event" && vidList.get(i.params[0]) == null)
+            makeVid(i.params[2], i.params[3], i.params[0], !i.params[9]);
     }
 }
+
 //create the video
 function makeVid(x, y, vidName, noAudio){
     var video = new FlxVideoSprite(x, y);
@@ -46,6 +40,7 @@ function onEvent(eventEvent) {
 
         
         video = vidList.get(vidName);
+        if (video != null) video.setPosition(x, y);
         if (video == null) {
             video = makeVid(x, y, vidName, !audio);
         }

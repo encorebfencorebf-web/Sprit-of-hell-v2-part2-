@@ -4,6 +4,13 @@ var subtitleTxt:FlxText;
 
 
 function postCreate() {
+    // layar hitam dibuat pas layar, menempel di kamera (tidak ikut gerak/zoom)
+    var blk = stage.stageSprites["black"];
+    blk.scale.set(FlxG.width + 200, FlxG.height + 200);
+    blk.updateHitbox();
+    blk.setPosition(-100, -100);
+    blk.scrollFactor.set();
+    blk.zoomFactor = 0;
 
     // shader hanya di camGame, dan hanya dibuat kalau shader aktif
     if (Options.gameplayShaders)

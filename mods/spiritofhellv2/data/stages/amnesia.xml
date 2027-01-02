@@ -11,7 +11,7 @@
 		
 	
 	</sprite>
-	<solid x="-4906" y="-2560" width="10000" name="black" color="#000000" height="12000">
+	<solid x="-4906" y="-2560" width="1" name="black" color="#000000" height="1">
 		
 		
 		
